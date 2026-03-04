@@ -1,0 +1,26 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+;with CustomerPOA As (
+SELECT 
+LEFT(Visit.VisitCode,3) area_code, 
+Customer.CustomerCode customer_code,
+Customer.CustomerName customer_name
+FROM Subject with (nolock)
+INNER JOIN Answer with (nolock) ON Subject.SubjectId = Answer.Answer_SubjectId 
+INNER JOIN Question with (nolock) ON Answer.Answer_QuestionId = Question.QuestionId 
+INNER JOIN VisitActivity with (nolock) ON Answer.Answer_VisitActivityId = VisitActivity.VisitActivityId 
+INNER JOIN Visit with (nolock) ON VisitActivity.VisitActivity_VisitId = Visit.VisitId 
+INNER JOIN Customer WITH (NOLOCK) ON Visit.Visit_CustomerId = Customer.CustomerId
+where  Answer.AnswerValue ='1' AND questioncode='POABV1' AND answermoddate BETWEEN @startjob AND @endjob
+)
+
+select area_code, customer_code,
+Users.dbo.ShiftString(CONCAT(Users.dbo.ReverseString(substring(customer_code,1,2)), substring(customer_code,3,2), Users.dbo.ReverseString(substring(customer_code,5,2)), Users.dbo.ReverseString(substring(customer_code,7,2)), Users.dbo.ReverseString(substring(customer_code,9,2)))) AS partner_customer_code,
+customer_name
+from CustomerPOA

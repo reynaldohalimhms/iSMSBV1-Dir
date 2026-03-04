@@ -1,0 +1,90 @@
+2025-08-25 15:25:23.8577 Info Starting Job BV1-PICKUP - pickup_po_product JobId: f606b1f92dfb47f3ad43fc47eceb2134 => pickup_po_product
+2025-08-25 15:25:24.7684 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 15:25:24.7787 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:23:01
+2025-08-25 15:25:24.7787 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 15:25:24.7787 Info ---------Collection data pickup_po_product---------------
+2025-08-25 15:25:25.7142 Info Collect data found pickup_po_product 1123
+2025-08-25 15:25:25.7142 Info Converting po_product_2_20250825152300.csv to csv...
+2025-08-25 15:25:25.7142 Info Convert po_product_2_20250825152300.csv to csv done
+2025-08-25 15:25:25.7475 Info End Job BV1-PICKUP - pickup_po_product JobId: f606b1f92dfb47f3ad43fc47eceb2134. Duration 1 seconds
+2025-08-25 15:25:25.7475 Info =====================================================
+2025-08-25 15:33:34.8069 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 5edea2b37d644451a023f726e7287050 => pickup_po_product
+2025-08-25 15:33:35.5722 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 15:33:35.5801 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:31:24
+2025-08-25 15:33:35.5801 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 15:33:35.5801 Info ---------Collection data pickup_po_product---------------
+2025-08-25 15:33:36.6710 Info Collect data found pickup_po_product 1123
+2025-08-25 15:33:36.6710 Info Converting po_product_2_20250825153123.csv to csv...
+2025-08-25 15:33:36.6710 Info Convert po_product_2_20250825153123.csv to csv done
+2025-08-25 15:33:36.7220 Info End Job BV1-PICKUP - pickup_po_product JobId: 5edea2b37d644451a023f726e7287050. Duration 1 seconds
+2025-08-25 15:33:36.7220 Info =====================================================
+2025-08-25 15:45:24.0772 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 6d72390a1a2a42bc999eabd90a1d6670 => pickup_po_product
+2025-08-25 15:45:24.8796 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 15:45:24.8796 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:44:48
+2025-08-25 15:45:24.8796 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 15:45:24.8796 Info ---------Collection data pickup_po_product---------------
+2025-08-25 15:45:25.6094 Info Collect data found pickup_po_product 2
+2025-08-25 15:45:25.6094 Info Converting po_product_2_20250825154447.csv to csv...
+2025-08-25 15:45:25.6094 Info Convert po_product_2_20250825154447.csv to csv done
+2025-08-25 15:45:25.6266 Info End Job BV1-PICKUP - pickup_po_product JobId: 6d72390a1a2a42bc999eabd90a1d6670. Duration 1 seconds
+2025-08-25 15:45:25.6266 Info =====================================================
+2025-08-25 15:49:34.8826 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 242108dbd7c24c6c8d8bfcf7d7d23d8d => pickup_po_product
+2025-08-25 15:49:35.5451 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 15:49:35.5451 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:49:05
+2025-08-25 15:49:35.5451 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 15:49:35.5451 Info ---------Collection data pickup_po_product---------------
+2025-08-25 15:49:36.3714 Info Collect data found pickup_po_product 2
+2025-08-25 15:49:36.3714 Info Converting po_product_2_20250825154905.csv to csv...
+2025-08-25 15:49:36.3714 Info Convert po_product_2_20250825154905.csv to csv done
+2025-08-25 15:49:36.3878 Info End Job BV1-PICKUP - pickup_po_product JobId: 242108dbd7c24c6c8d8bfcf7d7d23d8d. Duration 1 seconds
+2025-08-25 15:49:36.3878 Info =====================================================
+2025-08-25 15:52:53.0926 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 7dd8011c127646418a17b3169f1b366f => pickup_po_product
+2025-08-25 15:52:53.6916 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 15:52:53.7021 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:52:24
+2025-08-25 15:52:53.7021 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 15:52:53.7021 Info ---------Collection data pickup_po_product---------------
+2025-08-25 15:52:54.4666 Info Collect data found pickup_po_product 2
+2025-08-25 15:52:54.4666 Info Converting po_product_2_20250825155224.csv to csv...
+2025-08-25 15:52:54.4666 Info Convert po_product_2_20250825155224.csv to csv done
+2025-08-25 15:52:54.4666 Info End Job BV1-PICKUP - pickup_po_product JobId: 7dd8011c127646418a17b3169f1b366f. Duration 1 seconds
+2025-08-25 15:52:54.4666 Info =====================================================
+2025-08-25 16:00:00.1093 Info Starting Job BV1-PICKUP - pickup_po_product JobId: a6b575ed5a1b4ba8946971cf61170767 => pickup_po_product
+2025-08-25 16:00:00.7532 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 16:00:00.7532 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:59:30
+2025-08-25 16:00:00.7620 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 16:00:00.7620 Info ---------Collection data pickup_po_product---------------
+2025-08-25 16:00:01.4432 Info Collect data found pickup_po_product 2
+2025-08-25 16:00:01.4432 Info Converting po_product_2_20250825155929.csv to csv...
+2025-08-25 16:00:01.4601 Info Convert po_product_2_20250825155929.csv to csv done
+2025-08-25 16:00:01.4662 Info End Job BV1-PICKUP - pickup_po_product JobId: a6b575ed5a1b4ba8946971cf61170767. Duration 1 seconds
+2025-08-25 16:00:01.4662 Info =====================================================
+2025-08-25 16:07:50.5607 Info Starting Job BV1-PICKUP - pickup_po_product JobId: c2e3eb77ae364c9487230ea3672dac64 => pickup_po_product
+2025-08-25 16:07:51.2836 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 16:07:51.2931 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:07:21
+2025-08-25 16:07:51.2931 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 16:07:51.2931 Info ---------Collection data pickup_po_product---------------
+2025-08-25 16:07:52.0576 Info Collect data found pickup_po_product 2
+2025-08-25 16:07:52.0576 Info Converting po_product_2_20250825160721.csv to csv...
+2025-08-25 16:07:52.0576 Info Convert po_product_2_20250825160721.csv to csv done
+2025-08-25 16:07:52.0725 Info End Job BV1-PICKUP - pickup_po_product JobId: c2e3eb77ae364c9487230ea3672dac64. Duration 1 seconds
+2025-08-25 16:07:52.0725 Info =====================================================
+2025-08-25 16:16:34.6582 Info Starting Job BV1-PICKUP - pickup_po_product JobId: c9545c6f5a794bd78c6a07179ff54482 => pickup_po_product
+2025-08-25 16:16:35.3530 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 16:16:35.3586 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:16:03
+2025-08-25 16:16:35.3586 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 16:16:35.3586 Info ---------Collection data pickup_po_product---------------
+2025-08-25 16:16:36.0324 Info Collect data found pickup_po_product 2
+2025-08-25 16:16:36.0324 Info Converting po_product_2_20250825161603.csv to csv...
+2025-08-25 16:16:36.0475 Info Convert po_product_2_20250825161603.csv to csv done
+2025-08-25 16:16:36.0475 Info End Job BV1-PICKUP - pickup_po_product JobId: c9545c6f5a794bd78c6a07179ff54482. Duration 1 seconds
+2025-08-25 16:16:36.0475 Info =====================================================
+2025-08-25 16:18:52.9168 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 26d8b2feda47489f929d89cb5b1d3ba5 => pickup_po_product
+2025-08-25 16:18:53.6165 Info ----------pickup_po_product::Query for CSV----------
+2025-08-25 16:18:53.6165 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:18:23
+2025-08-25 16:18:53.6242 Info ----------pickup_po_product::Query for CSV Done----------
+2025-08-25 16:18:53.6242 Info ---------Collection data pickup_po_product---------------
+2025-08-25 16:18:54.2917 Info Collect data found pickup_po_product 2
+2025-08-25 16:18:54.2917 Info Converting po_product_2_20250825161823.csv to csv...
+2025-08-25 16:18:54.2917 Info Convert po_product_2_20250825161823.csv to csv done
+2025-08-25 16:18:54.2917 Info End Job BV1-PICKUP - pickup_po_product JobId: 26d8b2feda47489f929d89cb5b1d3ba5. Duration 1 seconds
+2025-08-25 16:18:54.2917 Info =====================================================

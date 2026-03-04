@@ -1,0 +1,31 @@
+2025-01-21 08:04:37.0660 Info ------Start Job------
+2025-01-21 08:04:38.1156 Info extract file:transaction_7744_20250116190547.zip
+2025-01-21 08:04:38.1733 Info ----------------------READ FILE ZIP transaction_7744_20250116190547.zip---------------------
+2025-01-21 08:04:45.7921 Info 1. insert csv sales order:PMN
+2025-01-21 08:04:46.7201 Info 1. insert csv sales order :PMN done. total data 1
+2025-01-21 08:04:46.7201 Info 2. insert csv sales order product:PMN
+2025-01-21 08:04:46.7201 Info 2. insert csv sales order product PMN done. total data 0
+2025-01-21 08:04:46.7201 Info 3. insert csv sales order movement :PMN
+2025-01-21 08:04:46.7201 Info 3. insert csv sales order movement :PMN done. total data 0
+2025-01-21 08:04:46.7201 Info 4. insert csv sales order movement product:PMN
+2025-01-21 08:04:46.7251 Info 4. insert csv sales order movement product :PMN done. total data 0
+2025-01-21 08:04:46.7251 Info 5. insert csv sales order invoice :PMN
+2025-01-21 08:04:48.2781 Info 5. insert csv sales order invoice :PMN done. total data 1
+2025-01-21 08:04:48.2781 Info 6. insert csv sales order invoice product :PMN
+2025-01-21 08:04:48.2781 Info 6. insert csv sales order invoice product :PMN done. total data 0
+2025-01-21 08:04:48.2781 Info 7. insert csv payment :PMN
+2025-01-21 08:04:49.1581 Info 7. insert csv payment :PMN done. total data 1
+2025-01-21 08:04:49.1581 Info 8. insert csv invoice payment :PMN
+2025-01-21 08:04:50.0248 Info 8. insert csv invoice payment :PMN done. total data 1
+2025-01-21 08:04:50.0248 Info 9. insert csv invoice credit note: PMN
+2025-01-21 08:04:50.0248 Info 9. insert csv invoice credit note PMN done. total data 0
+2025-01-21 08:04:50.0248 Info 10. insert csv purchase order:PMN
+2025-01-21 08:04:50.0248 Info 10. insert csv purchase order PMN done. total data 0
+2025-01-21 08:04:50.0398 Info 11. insert csv purchase order product:PMN
+2025-01-21 08:04:50.0398 Info 11. insert csv purchase order product PMN done. total data 0
+2025-01-21 08:04:50.0398 Info 12. insert csv purchase order movement:PMN
+2025-01-21 08:04:50.0398 Info 12. insert csv purchase order movement PMN done. total data 0
+2025-01-21 08:04:50.0398 Info 13. insert csv purchase order credit note:PMN
+2025-01-21 08:04:50.0398 Info 13. insert csv purchase order credit note PMN done. total data 0
+2025-01-21 08:04:50.0398 Info 14. insert csv purchase order credit note product:PMN
+2025-01-21 08:04:50.0398 Info 14. insert csv purchase order credit note product PMN done. total data 0

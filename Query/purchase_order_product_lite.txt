@@ -1,0 +1,41 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) = '1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+IF EXISTS(
+	SELECT
+	TOP 1 1 FROM PurchaseOrder
+	LEFT JOIN CreditNote cn on purchaseorder.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+	WHERE
+	((PurchaseOrder.PurchaseOrderModDate > @startjob AND (@endjob IS NULL OR PurchaseOrder.PurchaseOrderModDate <= @endjob)) OR (cn.CreditNoteModDate > @startjob AND (@endjob IS NULL OR cn.CreditNoteModDate <= @endjob)))
+	AND (RTRIM(PurchaseOrder.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(PurchaseOrder.PurchaseOrderReferenceNumber,1)='O') 
+)
+BEGIN
+	SELECT
+	DISTINCT
+	rtrim(PurchaseOrder.PurchaseOrderCode) as purchase_order_code,
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(PurchaseOrderProduct.PurchaseOrderProductNetAmountDocCur) as price,
+	rtrim(PurchaseOrderProduct.PurchaseOrderProductQuantity) as quantity,
+	rtrim(por.ayo_po_code) as ayo_po_code,
+	convert(VARCHAR,PurchaseOrderProduct.PurchaseOrderProductModDate,120) as updated_at
+	FROM
+	PurchaseOrder 
+	LEFT JOIN [ISMSINTDB_ID].dbo.iSMSBV1_PurchaseOrderResult por on por.purchase_order_id =  PurchaseOrder.PurchaseOrderId 
+	LEFT JOIN CreditNote cn on purchaseorder.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+	INNER JOIN PurchaseOrderProduct ON PurchaseOrder.PurchaseOrderId = PurchaseOrderProduct.PurchaseOrderProduct_PurchaseOrderId
+	INNER JOIN ProductConversionRule WITH (NOLOCK) ON PurchaseOrderProduct.PurchaseOrderProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId
+	INNER JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId
+	WHERE
+	((PurchaseOrder.PurchaseOrderModDate > @startjob AND (@endjob IS NULL OR PurchaseOrder.PurchaseOrderModDate <= @endjob)) OR (cn.CreditNoteModDate > @startjob AND (@endjob IS NULL OR cn.CreditNoteModDate <= @endjob)))
+	AND (RTRIM(PurchaseOrder.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(PurchaseOrder.PurchaseOrderReferenceNumber,1)='O') 
+	AND PurchaseOrder.PurchaseOrderStatus = 'C'
+END
+ELSE
+BEGIN
+	SELECT '' purchase_order_code,'' product_code,'' price,'' quantity,'' ayo_po_code,'' updated_at WHERE 1=0
+END

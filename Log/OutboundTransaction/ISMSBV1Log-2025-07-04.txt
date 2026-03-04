@@ -1,0 +1,87 @@
+2025-07-04 10:57:14.2563 Info -------------------------------------Running parallel job for data transaction e3eab7bcbb87474e8f1db09a76c92114-------------------------------------
+2025-07-04 10:57:20.3821 Info task sales_order
+2025-07-04 10:57:27.7715 Info task sales_order Done
+2025-07-04 10:57:27.7715 Info task sales_order_product
+2025-07-04 10:57:31.9733 Info task sales_order_product Done
+2025-07-04 10:57:31.9733 Info task sales_order_invoice
+2025-07-04 10:57:34.6726 Info task sales_order_invoice Done
+2025-07-04 10:57:34.6726 Info task sales_order_invoice_product
+2025-07-04 10:57:37.5604 Info task sales_order_invoice_product Done
+2025-07-04 10:57:37.5604 Info task sales_order_movement
+2025-07-04 10:57:40.1250 Info task sales_order_movement Done
+2025-07-04 10:57:40.1250 Info task sales_order_movement_product
+2025-07-04 10:57:41.2850 Info task sales_order_movement_product Done
+2025-07-04 10:57:41.2850 Info task purchase_order
+2025-07-04 10:57:47.8614 Info task purchase_order Done
+2025-07-04 10:57:47.8614 Info task purchase_order_product
+2025-07-04 10:57:49.4758 Info task purchase_order_product Done
+2025-07-04 10:57:49.4914 Info task purchase_order_credit_note
+2025-07-04 10:57:50.8315 Info task purchase_order_credit_note Done
+2025-07-04 10:57:50.8315 Info task purchase_order_credit_note_product
+2025-07-04 10:57:52.2437 Info task purchase_order_credit_note_product Done
+2025-07-04 10:57:52.2482 Info task purchase_order_movement
+2025-07-04 10:57:53.2494 Info task purchase_order_movement Done
+2025-07-04 10:57:53.2659 Info task purchase_order_movement_product
+2025-07-04 10:57:54.4313 Info task purchase_order_movement_product Done
+2025-07-04 10:57:54.4492 Info task payment
+2025-07-04 10:57:59.7647 Info task payment Done
+2025-07-04 10:57:59.7867 Info task invoice_payment
+2025-07-04 10:59:03.8935 Info task invoice_payment Done
+2025-07-04 10:59:03.9083 Info task invoice_credit_note
+2025-07-04 10:59:12.4543 Info task invoice_credit_note Done
+2025-07-04 10:59:28.2819 Info Is Upload S3: True
+2025-07-04 10:59:28.2819 Info Upload to S3 started
+2025-07-04 13:38:45.5063 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10908_20250704105713.zip Success.
+2025-07-04 13:38:46.7003 Info ✅ Process Upload transaction_10908_20250704105713.zip to S3 Success
+2025-07-04 13:38:49.4759 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10908_20250704105713.zip Success.
+2025-07-04 13:38:49.5679 Info ✅ Process Upload transaction_10908_20250704105713.zip to S3 Success
+2025-07-04 13:38:53.3595 Info Upload to S3 Completed
+2025-07-04 13:40:29.3716 Info delete temp file csv invoice_credit_note_10908_20250704105713.csv
+2025-07-04 13:40:29.3716 Info delete temp file csv invoice_payment_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv payment_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv po_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv po_credit_note_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv po_credit_note_product_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv po_movement_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv po_movement_product_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv po_product_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv so_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv so_invoice_10908_20250704105713.csv
+2025-07-04 13:40:29.3757 Info delete temp file csv so_invoice_product_10908_20250704105713.csv
+2025-07-04 13:40:29.3946 Info delete temp file csv so_movement_10908_20250704105713.csv
+2025-07-04 13:40:29.3946 Info delete temp file csv so_movement_product_10908_20250704105713.csv
+2025-07-04 13:40:29.3946 Info delete temp file csv so_product_10908_20250704105713.csv
+2025-07-04 13:40:29.3946 Info delete temp file csv transaction_10908_20250704105713.zip
+2025-07-04 13:40:29.3946 Info exec so_10908_20250704105713.csv in 7.2939766 seconds
+2025-07-04 13:40:29.4049 Info exec so_product_10908_20250704105713.csv in 4.1450963 seconds
+2025-07-04 13:40:29.4049 Info exec so_invoice_10908_20250704105713.csv in 2.6515686 seconds
+2025-07-04 13:40:29.4049 Info exec so_invoice_product_10908_20250704105713.csv in 2.8323598 seconds
+2025-07-04 13:40:29.4049 Info exec so_movement_10908_20250704105713.csv in 2.5114203 seconds
+2025-07-04 13:40:29.4049 Info exec so_movement_product_10908_20250704105713.csv in 1.1021507 seconds
+2025-07-04 13:40:29.4049 Info exec po_10908_20250704105713.csv in 6.5285309 seconds
+2025-07-04 13:40:29.4049 Info exec po_product_10908_20250704105713.csv in 1.5768077 seconds
+2025-07-04 13:40:29.4049 Info exec po_credit_note_10908_20250704105713.csv in 1.3078162 seconds
+2025-07-04 13:40:29.4049 Info exec po_credit_note_product_10908_20250704105713.csv in 1.3470501 seconds
+2025-07-04 13:40:29.4049 Info exec po_movement_10908_20250704105713.csv in 0.95226 seconds
+2025-07-04 13:40:29.4049 Info exec po_movement_product_10908_20250704105713.csv in 1.1396328 seconds
+2025-07-04 13:40:29.4049 Info exec payment_10908_20250704105713.csv in 5.2754634 seconds
+2025-07-04 13:40:29.4049 Info exec invoice_payment_10908_20250704105713.csv in 64.089648 seconds
+2025-07-04 13:40:29.4049 Info exec invoice_credit_note_10908_20250704105713.csv in 8.5297753 seconds
+2025-07-04 13:40:29.4049 Info exec transaction_10908_20250704105713.zip in 9795.0769899 seconds
+2025-07-04 13:40:34.1661 Info job data transaction. data found
+2025-07-04 13:40:34.1661 Info sales_order total data : 4
+2025-07-04 13:40:34.1661 Info sales_order_product total data : 8
+2025-07-04 13:40:34.1661 Info sales_order_invoice total data : 3
+2025-07-04 13:40:34.1661 Info sales_order_invoice_product total data : 7
+2025-07-04 13:40:34.1661 Info sales_order_movement total data : 9
+2025-07-04 13:40:34.1661 Info sales_order_movement_product total data : 12
+2025-07-04 13:40:34.1661 Info purchase_order total data : 6
+2025-07-04 13:40:34.1661 Info purchase_order_product total data : 17
+2025-07-04 13:40:34.1792 Info purchase_order_credit_note total data : 5
+2025-07-04 13:40:34.1792 Info purchase_order_credit_note_product total data : 15
+2025-07-04 13:40:34.1792 Info purchase_order_movement total data : 7
+2025-07-04 13:40:34.1792 Info purchase_order_movement_product total data : 12
+2025-07-04 13:40:34.1792 Info payment total data : 3
+2025-07-04 13:40:34.1792 Info invoice_payment total data : 3
+2025-07-04 13:40:34.1792 Info invoice_credit_note total data : 1
+2025-07-04 13:40:34.1862 Info -------------------------------------Running parallel job for data transaction e3eab7bcbb87474e8f1db09a76c92114 done. total duration 9799 seconds-------------------------------------

@@ -1,0 +1,9 @@
+2025-01-17 08:41:37.2563 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 8eca9219eb904de1a2e24adf6316d097 => purchase_order_movement
+2025-01-17 08:41:37.8548 Info ----------purchase_order_movement::Query for CSV----------
+2025-01-17 08:41:37.8548 Info ----------purchase_order_movement::Query for CSV Done----------
+2025-01-17 08:41:37.8548 Info ---------Collection data purchase_order_movement---------------
+2025-01-17 08:41:38.1469 Info Collect data purchase_order_movement not found
+2025-01-17 08:41:38.1469 Info Converting po_movement_9441_20250117084118.csv to csv...
+2025-01-17 08:41:38.1469 Info Convert po_movement_9441_20250117084118.csv to csv done
+2025-01-17 08:41:38.1620 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 8eca9219eb904de1a2e24adf6316d097. Duration 0 seconds
+2025-01-17 08:41:38.1620 Info =====================================================

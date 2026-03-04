@@ -1,0 +1,13 @@
+taskname;tablename;columnlog_header;columnlog_product;
+sales_order_product;salesorder_product;0;1;
+sales_order_invoice_product;invoice_product;1;2;
+sales_order_movement_product;movement_product;1;2;
+purchase_order_product;purchaseorder_product;0;1;
+purchase_order_credit_note_product;creditnote_product;1;2;
+purchase_order_movement_product;movement_product;1;4;
+pickupsales_order_product;salesorder_product;0;1;
+pickupsales_order_invoice_product;invoice_product;1;2;
+pickupsales_order_movement_product;movement_product;1;2;
+pickuppurchase_order_product;purchaseorder_product;0;1;
+pickuppurchase_order_credit_note_product;creditnote_product;1;2;
+pickup_purchase_order_movement_product;movement_product;1;4;

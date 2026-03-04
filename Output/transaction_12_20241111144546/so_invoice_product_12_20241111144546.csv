@@ -1,0 +1,4 @@
+sales_order_code,invoice_code,product_code,sales_order_quantity,net_amount,ayo_so_code,ayo_invoice_code,updated_at
+"TEW0301072","TEW0300776","BGS1208700R4","1600","13147200.0000","","","2024-11-11 14:41:01"
+"TEW0301071","TEW0300775","BGS1208700R4","1600","13147200.0000","","","2024-11-11 14:41:02"
+"TEW0301044","TEW0300748","BGS1208700R4","800","6573600.0000","","","2024-11-11 14:41:02"

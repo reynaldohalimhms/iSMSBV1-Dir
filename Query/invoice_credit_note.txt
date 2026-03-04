@@ -1,0 +1,49 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+IF EXISTS(
+SELECT TOP 1 1
+FROM
+	CreditNote INNER JOIN 
+	CreditNoteInvoice ON CreditNoteId = CreditNoteInvoice_CreditNoteId INNER JOIN 
+	Invoice ON CreditNoteInvoice.CreditNoteInvoice_InvoiceId = InvoiceId 
+where 
+	 (
+		(CreditNoteInvoice.CreditNoteInvoiceModDate > @startjob AND (@endjob IS NULL OR CreditNoteInvoice.CreditNoteInvoiceModDate <= @endjob )) OR
+		(CreditNote.CreditNoteModDate > @startjob AND (@endjob IS NULL OR CreditNote.CreditNoteModDate <= @endjob )) OR
+		(Invoice.InvoiceModDate > @startjob AND (@endjob IS NULL OR Invoice.InvoiceModDate <= @endjob ))
+	)
+)
+BEGIN 
+	SELECT
+		distinct
+		rtrim(i.InvoiceCode) as invoice_code,
+		rtrim(CreditNote.CreditNoteCode) as credit_note_code,
+		rtrim(CreditNoteInvoice.CreditNoteInvoiceAmountDocCur) as allocated_amount,
+		CONVERT(VARCHAR,CreditNoteInvoice.CreditNoteInvoiceModDate,	120) as updated_at
+	FROM
+		CreditNote
+	INNER JOIN CreditNoteInvoice ON CreditNote.CreditNoteId = CreditNoteInvoice.CreditNoteInvoice_CreditNoteId
+	INNER JOIN Invoice i on i.InvoiceId = creditnoteinvoice.CreditNoteInvoice_InvoiceId
+	INNER JOIN PurchaseOrder po on po.PurchaseOrderId = CreditNote.CreditNote_PurchaseOrderId
+	WHERE
+		 (
+				(CreditNoteInvoice.CreditNoteInvoiceModDate > @startjob AND (@endjob IS NULL OR CreditNoteInvoice.CreditNoteInvoiceModDate <= @endjob )) OR
+				(CreditNote.CreditNoteModDate > @startjob AND (@endjob IS NULL OR CreditNote.CreditNoteModDate <= @endjob )) OR
+				(i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob ))
+			)
+		AND LEFT(CreditNote.CreditNoteLegalNumber  ,1) in ('B','C','O') 
+		AND
+		(
+			(RTRIM(po.PurchaseOrderStatus) = 'E' AND RTRIM(CreditNote.CreditNoteStatus) = 'I') 	OR
+			(RTRIM(po.PurchaseOrderStatus) = 'X' AND RTRIM(CreditNote.CreditNoteStatus) in ('X')) OR
+			RTRIM(po.PurchaseOrderStatus) = 'C'
+		)  
+END
+ELSE 
+BEGIN
+	SELECT '' invoice_code,'' credit_note_code,'' allocated_amount,'' updated_at WHERE 1=0
+END

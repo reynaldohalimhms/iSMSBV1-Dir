@@ -1,0 +1,13 @@
+2025-11-17 08:32:29.5584 Info Starting Job BV1-VENDOR-CUSTOMER -  JobId: e8d68ab4d189420ea17777c29871a828 => 
+2025-11-17 08:35:07.6709 Error c:\args\bv1\Config\bv1_db_user.txt file does not exists.
+2025-11-17 08:35:44.9371 Info ----------::Query for CSV----------
+2025-11-17 08:36:49.0827 Info ----------::Query for CSV Done----------
+2025-11-17 08:36:50.0946 Info ---------Collection data ---------------
+2025-11-17 08:38:23.3138 Info Starting Job BV1-VENDOR-CUSTOMER -  JobId: 3eb77c0b3ecd4d908e9e81a223b8f50a => 
+2025-11-17 08:39:50.6793 Info Starting Job BV1-VENDOR-CUSTOMER -  JobId: 884ed31778e945fe8029216dfb7f9ec8 => 
+2025-11-17 08:40:54.5151 Info ----------::Query for CSV----------
+2025-11-17 08:41:11.9483 Info Query from The database : Users is processing. Filter Date Start:2025-11-17 08:32:33, Filter Date End:2025-11-17 08:39:48
+2025-11-17 08:41:16.5991 Info ----------::Query for CSV Done----------
+2025-11-17 08:41:17.0164 Info ---------Collection data ---------------
+2025-11-17 08:50:42.7272 Info Collect data from  complete.
+2025-11-17 08:51:24.7117 Info Collect data found  1159211

@@ -1,0 +1,82 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all data base on filter job
+------------------------------------------------------------
+SELECT DISTINCT so.SalesOrderId as SalesOrderId
+INTO #ChangedDataFilter
+FROM SalesOrder so WITH (NOLOCK)
+WHERE so.SalesOrderModDate > @startjob AND so.SalesOrderModDate <= @endjob
+UNION
+SELECT DISTINCT m.Movement_SalesOrderId as SalesOrderId
+From Movement m WITH (NOLOCK)
+Where m.MovementModDate > @startjob AND m.MovementModDate <= @endjob
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('movement', 'movementproduct') and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+	    RTRIM(ismlj.sales_order_code) 							AS sales_order_code, 
+	    rtrim(m.MovementCode) 									as movement_code, 
+		RTRIM(Product.ProductCode) 								AS product_code, 
+	    RTRIM(MovementProduct.MovementProductQuantity) 			AS movement_quantity,
+	    CONVERT(VARCHAR,MovementProduct.MovementProductModDate ,120)  as updated_at,
+		ismlj.updated_at										as job_updated_at
+     FROM 
+	     MovementProduct WITH (NOLOCK)
+  		 JOIN ProductConversionRule WITH (NOLOCK) ON MovementProduct.MovementProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId 
+		 JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 
+		 JOIN MovementProductList WITH (NOLOCK) ON MovementProduct.MovementProduct_MovementProductListId = MovementProductList.MovementProductListId 
+		 JOIN MovementEndPoint WITH (NOLOCK) ON MovementProductList.MovementProductListId = MovementEndPoint.MovementEndPoint_MovementProductListId 
+	 	 JOIN Movement m WITH (NOLOCK) ON MovementEndPoint.MovementEndPointId = m.MovementFrom_MovementEndPointId  
+	 	 JOIN SalesOrder so WITH (NOLOCK) On so.SalesOrderId = m.Movement_SalesOrderId 
+	 	 JOIN #ChangedDataFilter d On d.SalesOrderId = so.SalesOrderId
+	 	 JOIN ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob ismlj WITH (NOLOCK) ON ismlj.sales_order_code = so.SalesOrderCode
+	 WHERE 
+	 isnull(plant_code, '') <> '' and (isnull(sales_order_code, '') <> '' and ISNULL(purchase_order_code, '') = '') AND ISNULL(movement_type_code, '') <> ''
+)
+select 
+sales_order_code,movement_code,product_code,movement_quantity,updated_at
+from Base b
+LEFT JOIN #LogAgg ilog on ilog.transaction_code = b.movement_code
+WHERE 
+ilog.transaction_code IS NULL
+OR (
+	NOT EXISTS ( 
+		SELECT TOP 1 1 
+		FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK)
+		WHERE last_updated_at between @startjob_log and @endjob_log and log.transaction_code = b.movement_code 
+		AND log.transaction_type IN ('movement', 'movementproduct')	)
+OR ilog.last_updated_at < b.job_updated_at)
+OR NOT EXISTS (
+	SELECT TOP 1 1 
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK)
+	WHERE log.transaction_code = b.sales_order_code AND log.transaction_type IN ('salesorder')
+)
+group by sales_order_code,movement_code,product_code,movement_quantity,updated_at

@@ -1,0 +1,176 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+IF EXISTS(
+select top (1) 1  from salesorder so with (nolock)
+inner join movement m with (nolock) on so.salesorderid = m.movement_salesorderid
+LEFT JOIN [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob ismlj WITH (NOLOCK) on ismlj.movement_code = m.MovementCode 
+WHERE
+    ((RTRIM(so.SalesOrderStatus) in ('E', 'S') AND RTRIM(m.MovementStatus) in ('E','X')) OR
+    (RTRIM(so.SalesOrderStatus) = 'X' AND RTRIM(m.MovementStatus) in ('R','X')))
+    AND ((so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)) OR (ismlj.modified_at > @startjob AND (@endjob IS NULL OR ismlj.modified_at <= @endjob)))
+    AND LEFT(so.salesorderreferencenumber,1) IN ('B','C','O')
+)
+BEGIN
+      ;with CustomerGSRMapping as (
+      select distinct CustomerCode,Courier,MappingStatus, ModDate, PlantCode from [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.CustomerGSRMapping WITH (nolock) where MappingStatus = 1 and area = substring(db_name(),14,3)
+      ),
+      CustomerOOTMapping as (
+      select CustomerCode,ValidFrom,ValidTo, VehiclePlateNumber from [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.customerOOTMapping WITH (nolock) where mappingstatus = 'A' and validfrom <= convert(date,getdate()) and validto >= convert(date,getdate())
+      ),
+      CustomerLastGSRMapping as (
+      select distinct CustomerCode,Courier,MappingStatus, ModDate, PlantCode from [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.Last_CustomerGSRMapping WITH (nolock) where MappingStatus = 1 and area = substring(db_name(),14,3)
+      ),
+      SalesOrderMovement as (
+      SELECT
+      RTRIM(Movement.MovementCode) AS movement_code,
+      rtrim(so.SalesOrderCode) as sales_order_code,
+      rtrim(Customer.CustomerCode) as customer_code,
+      case 
+      when WMS.PlantCode is null 
+      then 
+        case when
+        (select ParameterValue from ISMSINTDB_$$AREACODE$$_P1.dbo.iSMSPIMapping ismsmapping WITH (nolock)
+        where ParameterCode = 'AREAPLANT' and ismsmapping.DDMSiteCode = WMS.DDMSiteCode ) is NULL 
+        then ''
+        ELSE 
+        (select ParameterValue from ISMSINTDB_$$AREACODE$$_P1.dbo.iSMSPIMapping ismsmapping WITH (nolock)
+        where ParameterCode = 'AREAPLANT' and ismsmapping.DDMSiteCode = WMS.DDMSiteCode ) 
+        end
+      else ISNULL(CONVERT(NVARCHAR(4),RTRIM(WMS.PlantCode)),'') end as plant_code, 
+      CASE
+        when wms.CustomerTypeCode = 'AGENT' THEN 
+        case
+          when wms.Description = 'REWARD' then
+          case when wms.JourneyStatus = 'X' then 'REWARD-X'
+          else 'REWARD'
+          end
+          when left(wms.BPPBNumber ,2 )= 'BO'   then
+          case when wms.JourneyStatus = 'X' then 'PRE ORDER-EZD-X'
+          else 'PRE ORDER-EZD'
+          end
+          when left(wms.BPPBNumber ,2 )= 'PO'  then
+          case when wms.JourneyStatus = 'X' then 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)+'-EZD-X'
+          else 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)+'-EZD'
+          end
+        end 
+        when wms.Sloc in ( 1040,1041,1042) then
+        case 
+          when wms.MovementTypeCode in ('LOADTOVAN','UNLOADFRVAN') then
+          case 
+            when wms.TrxType = 'CORR ADD' and  wms.sloc in (1040) THEN CONVERT(NVARCHAR(25),'ADDITIONAL') 
+            when wms.TrxType = 'CORR MIN' and  wms.sloc in (1040) THEN CONVERT(NVARCHAR(25),'CORRECTION') 
+            when wms.TrxType = 'DOWNLOAD' and  wms.sloc in (1040) THEN CONVERT(NVARCHAR(25),'UNLOADFRVAN') 
+            when wms.TrxType = 'DOWNLOAD' and  wms.sloc in (1042) THEN CONVERT(NVARCHAR(25),'RET ORDER-D') 
+            WHEN wms.TrxType IS NULL THEN CONVERT(NVARCHAR(25),MovementTypeCode) 
+            ELSE CONVERT(NVARCHAR(25),wms.TrxType) --initial
+          end
+          when wms.Description = 'REWARD' then 
+          case when wms.JourneyStatus = 'X' then 'REWARD-X'
+          else 'REWARD'
+          end
+          when left(wms.BPPBNumber ,2 )= 'BO'  then
+          case when wms.JourneyStatus = 'X' then 'PRE ORDER-X'
+          else 'PRE ORDER'
+          end
+          when left(wms.BPPBNumber ,2 )= 'PO'  then
+          case when wms.JourneyStatus = 'X' then 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)+'-X'
+          else 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)
+          end
+        end
+        when wms.Sloc = 1050 and wms.CustomerTypeCode not in ('GT','LAMPHOP','MT')  then
+        case 
+          when wms.Description = 'REWARD' then 
+          case when wms.JourneyStatus = 'X' then 'REWARD-X'
+          else 'REWARD'
+          end
+          when left(BPPBNumber ,2 )= 'BO'   then
+          case when JourneyStatus = 'X' then 'PRE ORDER-OOT-X'
+          else 'PRE ORDER-OOT'
+          end
+          when left(wms.BPPBNumber ,2 )= 'PO'  then
+          case when wms.JourneyStatus = 'X' then 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)+'-OOT-X'
+          else 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)+ '-OOT'
+          end
+        end       
+        when wms.Sloc = 1050 and wms.CustomerTypeCode  in ('GT','LAMPHOP','MT')  then
+        case
+          when wms.Description = 'REWARD' then
+          case when wms.JourneyStatus = 'X' then 'REWARD-X'
+          else 'REWARD'
+          end
+          when left(wms.BPPBNumber ,2 )= 'BO'   then
+          case when wms.JourneyStatus = 'X' then 'PRE ORDER-X'
+          else 'PRE ORDER'
+          end
+          when left(wms.BPPBNumber ,2 )= 'PO'  then
+          case when wms.JourneyStatus = 'X' then 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)+'-X'
+          else 'RET ORDER-'+rtrim(wms.MovementEndPointStockStatus)
+          end
+        end
+        else ''
+      END AS movement_type_code,
+      case 
+          when wms.Sloc = 1050 and wms.CustomerTypeCode  in ('GT','LAMPHOP','MT') THEN 
+          CASE 
+            WHEN (gsrLastmap.Courier IS NOT NULL and gsrmap.Courier = 'DUMMY') THEN gsrLastmap.Courier -- RMS
+            WHEN gsrLastmap.Courier IS NULL AND (gsrmap.Courier <> 'DUMMY' AND gsrmap.Courier IS NOT NULL) THEN gsrmap.Courier --RODD
+            ELSE '' -- otherwise get courier from table temp_wms_csv_histoical and temp_wms_csv_histoical_resent usually from cancellation or late posting
+          END 
+        when wms.Sloc = 1050 and wms.CustomerTypeCode  not in ('GT','LAMPHOP','MT')  then  isnull(gswmap.VehiclePlateNumber ,'') -- oot
+        else '' end -- not pre order movement 
+      as courier,
+      FORMAT(Movement.MovementDate,'yyyy-MM-dd') as movement_date,
+      rtrim(Movement.MovementStatus) as movement_status,
+      rtrim(ISNULL(CancellationReason.CancellationReasonDescription, '')) as cancellation_reason,
+      CONVERT(VARCHAR,Movement.MovementModDate,120) as updated_at,
+      ROW_NUMBER() OVER (PARTITION BY Movement.MovementCode  ORDER BY wms.LastUpdateDate DESC) AS RowNum
+      FROM
+      Movement WITH (NOLOCK)
+      INNER JOIN SalesOrder so WITH (NOLOCK) ON
+      Movement.Movement_SalesOrderId = so.SalesOrderId 
+      LEFT JOIN ISMSINTDB_$$AREACODE$$_P1.dbo.WMS_Inventory_BPPB_Temp wms WITH (NOLOCK) on wms.MovementCode = movement.MovementCode 
+      OUTER APPLY (
+        select TOP 1 * from CustomerGSRMapping zx WITH (nolock)
+        where CASE WHEN CHARINDEX('-',WMS.MovementTypeCode,1) > 0 THEN SUBSTRING(WMS.MovementTypeCode, 1, CHARINDEX('-',WMS.MovementTypeCode,1)-1) END = zx.CustomerCode	
+        order by ModDate desc
+      ) gsrmap 
+      OUTER APPLY (
+        select TOP 1 * from CustomerOOTMapping zy WITH (nolock)
+        where CASE WHEN CHARINDEX('-',WMS.MovementTypeCode,1) > 0 THEN SUBSTRING(WMS.MovementTypeCode, 1, CHARINDEX('-',WMS.MovementTypeCode,1)-1) END = zy.CustomerCode	
+      ) gswmap 
+      OUTER APPLY (
+        select TOP 1 * from CustomerLastGSRMapping zx WITH (nolock)
+        where CASE WHEN CHARINDEX('-',WMS.MovementTypeCode,1) > 0 THEN SUBSTRING(WMS.MovementTypeCode, 1, CHARINDEX('-',WMS.MovementTypeCode,1)-1) END = zx.CustomerCode	
+        order by ModDate desc
+      ) gsrLastmap 
+      --inner join Invoice i WITH (NOLOCK) on so.SalesOrderId = i.Invoice_SalesOrderId
+      INNER JOIN Customer WITH (NOLOCK) ON so.SalesOrder_CustomerId = Customer.CustomerId
+      INNER JOIN CustomerType ct WITH (NOLOCK) ON ct.CustomerTypeId = Customer.Customer_CustomerTypeId
+      INNER JOIN SalesOrderProduct sop WITH (NOLOCK) ON so.SalesOrderId = sop.SalesOrderProduct_SalesOrderId
+      INNER JOIN ProductConversionRule pcr WITH (NOLOCK) ON sop.SalesOrderProduct_ProductConversionRuleId = pcr.ProductConversionRuleId
+	  INNER JOIN Product p WITH (NOLOCK) ON pcr.ProductConversionRule_ProductId = p.ProductId
+	  INNER JOIN ProductManufacturer pm WITH (NOLOCK) ON p.Product_ProductManufacturerId = pm.ProductManufacturerId
+      LEFT JOIN CancellationReason WITH (NOLOCK) ON Movement.Movement_CancellationReasonId = CancellationReason.CancellationReasonId
+      LEFT JOIN [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob ismlj WITH (NOLOCK) on ismlj.movement_code = Movement.MovementCode 
+      WHERE
+      (
+      (RTRIM(so.SalesOrderStatus) in ('E', 'S') AND RTRIM(Movement.MovementStatus) in ('E','X')) OR
+      (RTRIM(so.SalesOrderStatus) = 'X' AND RTRIM(Movement.MovementStatus) in ('R','X')) 
+      )
+      AND ((so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)) OR (ismlj.modified_at > @startjob AND (@endjob IS NULL OR ismlj.modified_at <= @endjob)))
+      AND RTRIM(pm.ProductManufacturerCode) NOT IN ('HMS', 'PMI')--LEFT(so.salesorderreferencenumber,1) IN ('B','C','O') 
+      --AND LEFT(i.InvoiceLegalNumber,1) in ('B','C','O') 
+      )
+
+
+      INSERT INTO [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp(movement_code,sales_order_code,customer_code,plant_code,movement_type_code,courier,movement_date,movement_status,cancellation_reason,updated_at)
+      SELECT DISTINCT movement_code,sales_order_code,customer_code,plant_code,movement_type_code,courier,movement_date,movement_status,cancellation_reason,updated_at
+      FROM SalesOrderMovement
+      where RowNum=1
+END
+

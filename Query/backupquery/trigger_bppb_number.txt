@@ -1,0 +1,26 @@
+INSERT INTO ISMSINTDB_ID.dbo.iSMSBV1_BPPB_Number(journey_code,bppb_number,status_journey,log_moddate)
+	 select
+	j.JourneyCode journey_code,
+	 (
+	select
+		top 1 CONCAT('HH', RTRIM(p.PositionCode), RTRIM(our.JourneyCode))
+	from
+		Journey our with (nolock)
+	inner join HHDownloadPositionJourney x with (nolock) on
+		x.HHDownloadPositionID = i.HHDownloadPositionID
+	where
+		our.JourneyId = x.JourneyId
+		and x.FirstJourneyStatus = 1
+	 ) as bppb_number,
+	hp.FirstJourneyStatus status_journey,
+	hp.HHDownloadPositionModDate log_moddate
+from
+	HHDownloadPositionJourney hp WITH (NOLOCK)
+INNER JOIN HHDownloadPosition i WITH (NOLOCK) on
+	i.HHDownloadPositionID = hp.HHDownloadPositionID
+INNER JOIN [Position] p WITH (NOLOCK) on
+	p.PositionId = i.HHDownloadPosition_PositionId
+INNER JOIN Journey j WITH (NOLOCK) ON
+	j.JourneyId = hp.JourneyId
+order by
+	i.HHDownloadPositionModDate desc

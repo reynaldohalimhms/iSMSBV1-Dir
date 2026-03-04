@@ -1,0 +1,23 @@
+2025-01-14 11:32:30.7401 Info Starting Job BV1-TRANSACTION - sales_order JobId: 2faf7c49344d4dca89e75c295742c583 => sales_order
+2025-01-14 11:37:35.3385 Info Starting Job BV1-TRANSACTION - sales_order JobId: 37719d61d6e041e1baf1923e0435ea75 => sales_order
+2025-01-14 11:37:44.2047 Info ----------sales_order::Query for CSV----------
+2025-01-14 11:38:15.9082 Info Starting Job BV1-TRANSACTION - sales_order JobId: 7f23cb34376742f29817e23dcf57065a => sales_order
+2025-01-14 11:38:25.0236 Info ----------sales_order::Query for CSV----------
+2025-01-14 11:38:47.8941 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:38:12
+2025-01-14 11:39:35.2235 Info ----------sales_order::Query for CSV Done----------
+2025-01-14 11:39:35.5288 Info ---------Collection data sales_order---------------
+2025-01-14 11:40:10.3130 Info Collect data found sales_order 2
+2025-01-14 11:40:25.3968 Info Converting so_9438_20250114113812.csv to csv...
+2025-01-14 11:41:04.8591 Info Convert so_9438_20250114113812.csv to csv done
+2025-01-14 11:41:29.6646 Info End Job BV1-TRANSACTION - sales_order JobId: 7f23cb34376742f29817e23dcf57065a. Duration 190 seconds
+2025-01-14 11:41:29.8997 Info =====================================================
+2025-01-14 11:47:20.2338 Info Starting Job BV1-TRANSACTION - sales_order JobId: e0daa8f987624dbd8f2f7d7add92c8c0 => sales_order
+2025-01-14 11:47:20.8721 Info ----------sales_order::Query for CSV----------
+2025-01-14 11:47:20.8721 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:47:16
+2025-01-14 11:47:20.8721 Info ----------sales_order::Query for CSV Done----------
+2025-01-14 11:47:20.8795 Info ---------Collection data sales_order---------------
+2025-01-14 11:47:23.3078 Info Collect data found sales_order 2
+2025-01-14 11:47:23.3078 Info Converting so_9438_20250114114716.csv to csv...
+2025-01-14 11:47:23.3078 Info Convert so_9438_20250114114716.csv to csv done
+2025-01-14 11:47:23.3234 Info End Job BV1-TRANSACTION - sales_order JobId: e0daa8f987624dbd8f2f7d7add92c8c0. Duration 3 seconds
+2025-01-14 11:47:23.3234 Info =====================================================

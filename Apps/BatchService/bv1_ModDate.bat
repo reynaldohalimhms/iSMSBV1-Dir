@@ -1,0 +1,1 @@
+E:\SSISFiles\iSMSBV1\Apps\AppService\isms-bv1.exe updatemoddate --dbconnection=E:\SSISFiles\iSMSBV1\Config\bv1_update_config.csv --fileupload=E:\SSISFiles\iSMSBV1\DataSourceModDate --logger=E:\SSISFiles\iSMSBV1\Config\NLog_moddate.config

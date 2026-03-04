@@ -1,0 +1,87 @@
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+
+print CONCAT(@startjob_log, ' ',@endjob_log)
+ 
+;WITH IncompleteLogs AS (
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('salesorder','salesorderproduct') 
+	and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+	
+	UNION 
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('purchaseorder','purchaseorderproduct') 
+	and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+	
+	UNION 
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('invoice','invoiceproduct') 
+	and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+	
+	UNION 
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('receipt') 
+	and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+), 
+tInvoice AS (
+	SELECT InvoiceId, InvoiceCode,InvoiceModDate,InvoiceLegalNumber,Invoice_SalesOrderId FROM Invoice WITH (NOLOCK) 
+	WHERE Invoice.InvoiceModDate > @startjob AND Invoice.InvoiceModDate <= @endjob
+	AND LEFT(Invoice.InvoiceLegalNumber ,1) in ('B','C','O') 
+),
+tReceipt AS (
+	select ReceiptId, ReceiptCode,ReceiptModDate,ReceiptLegalNumber,ReceiptState
+	FROM Receipt WITH (NOLOCK)
+	WHERE Receipt.ReceiptModDate > @startjob AND Receipt.ReceiptModDate <= @endjob
+	AND LEFT(Receipt.ReceiptLegalNumber ,1) in ('B','C','O') 
+	AND Receipt.ReceiptState IN ('I','X')
+),
+tReceiptInvoice as (
+	SELECT * FROM ReceiptInvoice WITH (NOLOCK) 
+	where ReceiptInvoice.ReceiptInvoiceModDate > @startjob AND ReceiptInvoice.ReceiptInvoiceModDate <= @endjob
+),
+tSalesOrder as (
+	SELECT SalesOrderId, SalesOrderCode, SalesOrderModDate FROM SalesOrder WITH (NOLOCK)
+	WHERE SalesOrder.SalesOrderModDate > @startjob AND SalesOrder.SalesOrderModDate <= @endjob
+),
+LatestTransactions AS (
+	SELECT 
+	DISTINCT
+	rtrim(Invoice.InvoiceCode) as invoice_code, 
+	rtrim(Receipt.ReceiptCode) as receipt_code, 
+	rtrim(ReceiptInvoice.ReceiptInvoiceInvoiceAmountDocCur) as allocated_amount, 
+	CONVERT(VARCHAR,ReceiptInvoice.ReceiptInvoiceModDate,120) as updated_at,
+	Invoice.InvoiceModDate,SalesOrder.SalesOrderModDate,Receipt.ReceiptModDate 
+	FROM  tInvoice Invoice 
+	INNER JOIN tSalesOrder SalesOrder ON SalesOrder.SalesOrderId = Invoice.Invoice_SalesOrderId
+	INNER JOIN tReceiptInvoice ReceiptInvoice ON Invoice.InvoiceId = ReceiptInvoice.ReceiptInvoice_InvoiceId 
+	INNER JOIN tReceipt Receipt ON ReceiptInvoice.ReceiptInvoice_ReceiptId = Receipt.ReceiptId 
+	LEFT JOIN IncompleteLogs ilog on ilog.transaction_code = Invoice.InvoiceCode OR ilog.transaction_code = Receipt.ReceiptCode
+	WHERE	
+	ilog.transaction_code IS NULL
+	OR (NOT EXISTS ( 
+		SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+		and log.transaction_code = Invoice.InvoiceCode OR log.transaction_code = Receipt.ReceiptCode
+		and log.transaction_type IN ('invoice','invoiceproduct','receipt')	
+	)
+	OR ilog.last_updated_at < invoice.InvoiceModDate
+	OR ilog.last_updated_at < Receipt.ReceiptModDate)
+)
+select * from LatestTransactions

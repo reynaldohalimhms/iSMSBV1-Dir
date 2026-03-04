@@ -1,0 +1,2 @@
+sales_order_code,salesman_code,salesman_name,bppb_number,sales_type,customer_code,sales_point_code,area_code,sales_order_date,delivery_date,price_list_code,sales_order_net_amount,sales_order_status,cancellation_reason,confirmation_no_block_customer,sales_order_ipad_order_id,sales_order_booking_id,approval_status,ayo_so_code,updated_at
+"TEW0300912","0AD2BA032D7DA513CAF46DB3715FB9E3","Ayu Humairoh","","HHPSSAMEDAY","TEG0003689","SPKW","SLSTEW","2024-11-11 00:00:00","2024-11-11 00:00:00","SLSWS578","821700.0000","C","","","","","A","","2024-11-11 10:52:59"

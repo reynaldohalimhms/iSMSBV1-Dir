@@ -1,0 +1,4 @@
+job_name;file_upload;file_backup;bucket_name;prefix;delete_s3file;
+bv1-upload_dn;C:\args\BV1\Upload\DN;C:\args\BV1\backup\Upload\DN;src-export-misi-qa;next_gen/bv1/outbound/vendor/delivery_note;0;
+bv1-upload_trans_vendor;C:\args\BV1\Upload\TransactionVendor;C:\args\BV1\backup\Upload\TransactionVendor;src-export-misi-qa;next_gen/bv1/outbound/vendor/transaction;1;
+bv1-upload_trans_hms;C:\args\BV1\Upload\TransactionHms;C:\args\BV1\backup\Upload\TransactionHms;src-export-misi-qa;next_gen/bv1/outbound/hms/transaction;1;

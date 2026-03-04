@@ -1,0 +1,37 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT
+	RTRIM(Product.ProductCode) AS product_code,
+	rtrim(UnitOfMeasure.UnitOfMeasureCode) as unit_of_measure_code,
+	ProductConversionRule.ProductConversionRuleFactor as stick_conversion_factor,
+	CASE
+		WHEN ProductConversionRule.ProductConversionRuleIsSalesUnit = 0 THEN '0'
+		ELSE '1'
+	END as sales_unit ,
+	CASE 
+		WHEN UnitOfMeasure.UnitOfMeasureVisibilityTo  IS NULL OR UnitOfMeasure.UnitOfMeasureVisibilityTo >= GETDATE() THEN 'A'
+		ELSE 'I'
+	END	product_uom_status,
+	CONVERT(VARCHAR,Product.ProductModDate,120) AS updated_at
+	 
+FROM
+	Product WITH (NOLOCK)
+INNER JOIN ProductManufacturer WITH (NOLOCK) ON
+	Product.Product_ProductManufacturerId = ProductManufacturer.ProductManufacturerId
+INNER JOIN ProductConversionRule WITH (NOLOCK) ON
+	Product.ProductId = ProductConversionRule.ProductConversionRule_ProductId
+INNER JOIN UnitOfMeasure WITH (NOLOCK) ON
+	ProductConversionRule.ProductConversionRule_UnitOfMeasureId = UnitOfMeasure.UnitOfMeasureId
+WHERE
+	(ProductManufacturer.ProductManufacturerCode = 'SCL') 
+	AND (Product.ProductSaleable = 1)
+	AND (Product.ProductModDate > @startjob AND (@endjob IS NULL OR Product.ProductModDate <= @endjob)) 
+ORDER BY
+	Product.ProductCode,
+	ProductConversionRuleFactor

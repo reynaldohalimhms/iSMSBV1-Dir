@@ -1,0 +1,44 @@
+2024-12-11 10:06:43.5712 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: eccc696d44304657befda1d54e8c0695 => sales_order_movement
+2024-12-11 10:10:17.3800 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 7f06aab942784abca821566477af5363 => sales_order_movement
+2024-12-11 10:12:24.1464 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 1453d7fa88e04bedb375589062e1e9b1 => sales_order_movement
+2024-12-11 10:12:39.8894 Info ----------Generate temp table data----------
+2024-12-11 10:14:12.5353 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 6910e604ebc14f958c8a5d138862e217 => sales_order_movement
+2024-12-11 10:14:25.0489 Info ----------Generate temp table data----------
+2024-12-11 10:15:05.3557 Info ----------Generate temp table data done----------
+2024-12-11 10:18:01.8782 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 4587fe94262945f9a0f62a3c45f82c84 => sales_order_movement
+2024-12-11 10:18:09.7650 Info ----------Generate temp table data----------
+2024-12-11 10:18:12.4354 Info ----------Generate temp table data done----------
+2024-12-11 10:18:42.4970 Info ----------sales_order_movement::Query for CSV----------
+2024-12-11 10:21:16.8037 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: c7dfcd7ab5624b2485b1a608c5e6fec5 => sales_order_movement
+2024-12-11 10:21:20.2760 Info ----------Generate temp table data----------
+2024-12-11 10:21:22.2250 Info ----------Generate temp table data done----------
+2024-12-11 10:21:33.9632 Info ----------sales_order_movement::Query for CSV----------
+2024-12-11 10:25:10.1771 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: ef6219ebfc364190a191bb731d44b130 => sales_order_movement
+2024-12-11 10:25:18.6888 Info ----------Generate temp table data----------
+2024-12-11 10:25:20.7583 Info ----------Generate temp table data done----------
+2024-12-11 10:25:40.2911 Info ----------sales_order_movement::Query for CSV----------
+2024-12-11 10:25:50.1454 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-11 10:25:50.3883 Info ---------Collection data sales_order_movement---------------
+2024-12-11 10:28:03.1930 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 67068895beac4778a01954b56f3a6ebc => sales_order_movement
+2024-12-11 10:28:07.5031 Info ----------Generate temp table data----------
+2024-12-11 10:28:09.6598 Info ----------Generate temp table data done----------
+2024-12-11 10:28:40.5567 Info ----------sales_order_movement::Query for CSV----------
+2024-12-11 10:28:43.9353 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-11 10:28:44.7953 Info ---------Collection data sales_order_movement---------------
+2024-12-11 10:32:03.5341 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 29e95bc6c2cd470692f6272d139288d2 => sales_order_movement
+2024-12-11 10:32:58.0257 Info ----------Generate temp table data----------
+2024-12-11 10:33:05.7598 Info ----------Generate temp table data done----------
+2024-12-11 10:33:17.4619 Info ----------sales_order_movement::Query for CSV----------
+2024-12-11 10:33:26.5445 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-11 10:33:26.8302 Info ---------Collection data sales_order_movement---------------
+2024-12-11 10:37:17.4416 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 8434221b270b4da38e0d8f1a1b763301 => sales_order_movement
+2024-12-11 10:37:21.7905 Info ----------Generate temp table data----------
+2024-12-11 10:37:23.5653 Info ----------Generate temp table data done----------
+2024-12-11 10:37:36.3494 Info ----------sales_order_movement::Query for CSV----------
+2024-12-11 10:37:37.6792 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-11 10:37:37.8465 Info ---------Collection data sales_order_movement---------------
+2024-12-11 10:37:49.3563 Info Collect data sales_order_movement not found
+2024-12-11 10:38:08.3900 Info Converting so_movement_9389_20241211103639.csv to csv...
+2024-12-11 10:38:10.5610 Info Convert so_movement_9389_20241211103639.csv to csv done
+2024-12-11 10:38:21.1543 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-11 10:38:35.0264 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------

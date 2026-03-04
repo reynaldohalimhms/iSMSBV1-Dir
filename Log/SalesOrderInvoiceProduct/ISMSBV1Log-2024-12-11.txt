@@ -1,0 +1,121 @@
+2024-12-11 10:06:41.3425 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: eccc696d44304657befda1d54e8c0695 => sales_order_invoice_product
+2024-12-11 10:06:43.1334 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:06:43.1334 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:06:23
+2024-12-11 10:06:43.1334 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:06:43.1334 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:06:43.5264 Info Collect data sales_order_invoice_product not found
+2024-12-11 10:06:43.5264 Info Converting so_invoice_product_9389_20241211100620.csv to csv...
+2024-12-11 10:06:43.5264 Info Convert so_invoice_product_9389_20241211100620.csv to csv done
+2024-12-11 10:06:43.5355 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: eccc696d44304657befda1d54e8c0695. Duration 0 seconds
+2024-12-11 10:06:43.5355 Info =====================================================
+2024-12-11 10:10:14.8778 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 7f06aab942784abca821566477af5363 => sales_order_invoice_product
+2024-12-11 10:10:16.7753 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:10:16.7753 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:09:10
+2024-12-11 10:10:16.7753 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:10:16.7753 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:10:17.3691 Info Collect data sales_order_invoice_product not found
+2024-12-11 10:10:17.3691 Info Converting so_invoice_product_9389_20241211100906.csv to csv...
+2024-12-11 10:10:17.3691 Info Convert so_invoice_product_9389_20241211100906.csv to csv done
+2024-12-11 10:10:17.3800 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 7f06aab942784abca821566477af5363. Duration 2 seconds
+2024-12-11 10:10:17.3800 Info =====================================================
+2024-12-11 10:12:20.1296 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 1453d7fa88e04bedb375589062e1e9b1 => sales_order_invoice_product
+2024-12-11 10:12:23.7451 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:12:23.7451 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:11:53
+2024-12-11 10:12:23.7451 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:12:23.7451 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:12:24.1265 Info Collect data sales_order_invoice_product not found
+2024-12-11 10:12:24.1291 Info Converting so_invoice_product_9389_20241211101150.csv to csv...
+2024-12-11 10:12:24.1291 Info Convert so_invoice_product_9389_20241211101150.csv to csv done
+2024-12-11 10:12:24.1291 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 1453d7fa88e04bedb375589062e1e9b1. Duration 4 seconds
+2024-12-11 10:12:24.1291 Info =====================================================
+2024-12-11 10:14:09.3629 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 6910e604ebc14f958c8a5d138862e217 => sales_order_invoice_product
+2024-12-11 10:14:11.2811 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:14:11.2875 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:13:48
+2024-12-11 10:14:11.2875 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:13:48
+2024-12-11 10:14:11.2875 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:13:48
+2024-12-11 10:14:11.3038 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:13:48
+2024-12-11 10:14:11.3038 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:14:11.3038 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:14:12.5275 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:14:12.5275 Info Converting so_invoice_product_9389_20241211101346.csv to csv...
+2024-12-11 10:14:12.5275 Info Convert so_invoice_product_9389_20241211101346.csv to csv done
+2024-12-11 10:14:12.5353 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 6910e604ebc14f958c8a5d138862e217. Duration 3 seconds
+2024-12-11 10:14:12.5353 Info =====================================================
+2024-12-11 10:17:57.3934 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 4587fe94262945f9a0f62a3c45f82c84 => sales_order_invoice_product
+2024-12-11 10:17:59.4312 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:17:59.4312 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:17:37
+2024-12-11 10:17:59.4312 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:17:37
+2024-12-11 10:17:59.4403 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:17:37
+2024-12-11 10:17:59.4403 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:17:37
+2024-12-11 10:17:59.4403 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:17:59.4403 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:18:01.8463 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:18:01.8504 Info Converting so_invoice_product_9389_20241211101734.csv to csv...
+2024-12-11 10:18:01.8504 Info Convert so_invoice_product_9389_20241211101734.csv to csv done
+2024-12-11 10:18:01.8626 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 4587fe94262945f9a0f62a3c45f82c84. Duration 4 seconds
+2024-12-11 10:18:01.8626 Info =====================================================
+2024-12-11 10:21:12.4730 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: c7dfcd7ab5624b2485b1a608c5e6fec5 => sales_order_invoice_product
+2024-12-11 10:21:15.2302 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:21:15.2302 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:20:51
+2024-12-11 10:21:15.2302 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:20:51
+2024-12-11 10:21:15.2373 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:20:51
+2024-12-11 10:21:15.2373 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:20:51
+2024-12-11 10:21:15.2373 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:21:15.2373 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:21:16.7594 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:21:16.7594 Info Converting so_invoice_product_9389_20241211102047.csv to csv...
+2024-12-11 10:21:16.7738 Info Convert so_invoice_product_9389_20241211102047.csv to csv done
+2024-12-11 10:21:16.7930 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: c7dfcd7ab5624b2485b1a608c5e6fec5. Duration 4 seconds
+2024-12-11 10:21:16.7930 Info =====================================================
+2024-12-11 10:25:06.2069 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: ef6219ebfc364190a191bb731d44b130 => sales_order_invoice_product
+2024-12-11 10:25:08.5372 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:25:08.5372 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:24:35
+2024-12-11 10:25:08.5372 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:24:35
+2024-12-11 10:25:08.5372 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:24:35
+2024-12-11 10:25:08.5372 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:24:35
+2024-12-11 10:25:08.5515 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:25:08.5515 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:25:10.1604 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:25:10.1604 Info Converting so_invoice_product_9389_20241211102433.csv to csv...
+2024-12-11 10:25:10.1604 Info Convert so_invoice_product_9389_20241211102433.csv to csv done
+2024-12-11 10:25:10.1604 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: ef6219ebfc364190a191bb731d44b130. Duration 3 seconds
+2024-12-11 10:25:10.1604 Info =====================================================
+2024-12-11 10:27:59.0663 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 67068895beac4778a01954b56f3a6ebc => sales_order_invoice_product
+2024-12-11 10:28:01.6220 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:28:01.6220 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:27:35
+2024-12-11 10:28:01.6220 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:27:35
+2024-12-11 10:28:01.6313 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:27:35
+2024-12-11 10:28:01.6313 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:27:35
+2024-12-11 10:28:01.6313 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:28:01.6313 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:28:03.1697 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:28:03.1697 Info Converting so_invoice_product_9389_20241211102733.csv to csv...
+2024-12-11 10:28:03.1771 Info Convert so_invoice_product_9389_20241211102733.csv to csv done
+2024-12-11 10:28:03.1771 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 67068895beac4778a01954b56f3a6ebc. Duration 4 seconds
+2024-12-11 10:28:03.1771 Info =====================================================
+2024-12-11 10:31:55.4745 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 29e95bc6c2cd470692f6272d139288d2 => sales_order_invoice_product
+2024-12-11 10:32:02.1728 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:32:02.1753 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:31:29
+2024-12-11 10:32:02.1753 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:31:29
+2024-12-11 10:32:02.1753 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:31:29
+2024-12-11 10:32:02.1753 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:31:29
+2024-12-11 10:32:02.1753 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:32:02.1753 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:32:03.5236 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:32:03.5236 Info Converting so_invoice_product_9389_20241211103126.csv to csv...
+2024-12-11 10:32:03.5236 Info Convert so_invoice_product_9389_20241211103126.csv to csv done
+2024-12-11 10:32:03.5341 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 29e95bc6c2cd470692f6272d139288d2. Duration 8 seconds
+2024-12-11 10:32:03.5341 Info =====================================================
+2024-12-11 10:37:13.6451 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 8434221b270b4da38e0d8f1a1b763301 => sales_order_invoice_product
+2024-12-11 10:37:16.1785 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-12-11 10:37:16.1785 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:36:42
+2024-12-11 10:37:16.1936 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:36:42
+2024-12-11 10:37:16.1936 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:36:42
+2024-12-11 10:37:16.1936 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-11 10:36:42
+2024-12-11 10:37:16.2088 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-12-11 10:37:16.2088 Info ---------Collection data sales_order_invoice_product---------------
+2024-12-11 10:37:17.4372 Info Collect data found sales_order_invoice_product 52
+2024-12-11 10:37:17.4372 Info Converting so_invoice_product_9389_20241211103639.csv to csv...
+2024-12-11 10:37:17.4416 Info Convert so_invoice_product_9389_20241211103639.csv to csv done
+2024-12-11 10:37:17.4416 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 8434221b270b4da38e0d8f1a1b763301. Duration 3 seconds
+2024-12-11 10:37:17.4416 Info =====================================================

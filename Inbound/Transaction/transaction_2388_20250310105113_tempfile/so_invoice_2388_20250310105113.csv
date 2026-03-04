@@ -1,0 +1,2 @@
+invoice_code,sales_order_code,sales_type,invoice_legal_number,customer_code,invoice_issue_date,invoice_due_date,price_list_code,invoice_net_amount,status,cancellation_reason,ayo_so_code,ayo_invoice_code,updated_at
+"INCD52061078","SOCD52061078","HHSALES","BSUB016457091","SUB0030673","2025-02-21 00:00:00","2025-02-21 00:00:00","TESPRICELIST","103950.0000","I","","","","2025-03-10 10:48:31"

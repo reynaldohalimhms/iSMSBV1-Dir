@@ -1,0 +1,44 @@
+DECLARE @ErrorLogCsv TABLE (
+    [file_name] [varchar](50),
+	exec_start datetime,
+	exec_end datetime,
+	msg varchar(max)
+);
+ 
+DECLARE @ErrorMessage varchar(max);
+DECLARE @start_job datetime = GETDATE(); 
+DECLARE @filename varchar(40)
+SET @filename = '$$FILENANME$$'
+
+BEGIN TRY
+	BEGIN TRANSACTION
+	
+	UPDATE plp
+	SET plp.PriceListProductPrice = pr.pricer
+	plp.PriceListProductModUserId = 'EA8DA450-4564-4359-9D08-DCDB3591AD16'
+	plp.PriceListProductModUserDate = Getdate()
+	from PriceListProduct plp WITH (NOLOCK)
+	INNER JOIN PriceList pl2 WITH (NOLOCK) on plp.PriceListProduct_PriceListId  = plp.PriceListProduct_PriceListId 
+	INNER JOIN ProductConversionRule pcr WITH (NOLOCK) on pcr.ProductConversionRuleId = plp.PriceListProduct_ProductConversionRuleId 
+	INNER JOIN Product p WITH (NOLOCK) on p.ProductId = pcr.ProductConversionRule_ProductId 
+	INNER JOIN PriceCategoryPriceList pcpl WITH (NOLOCK) on pcpl.PriceCategoryPriceList_PriceListId  = pl2.PriceListId 
+	INNER JOIN PriceCategoryType pct WITH (NOLOCK) on pct.PriceCategoryTypeId  = pcpl.PriceCategoryPriceList_PriceCategoryTypeId 
+	INNER JOIN ISMSINTDB_ID.dbo.iSMSBV1_PriceListRaw pr on pr.product_code = p.ProductCode
+	AND pr.price_category_type = RTRIM(pct.PriceCategoryTypeCode) AND CONVERT(DATE,pr.start_active_date) = CONVERT(DATE,pl2.PriceListDate)
+	WHERE pl2.PriceListStatus = 'O'
+	--insert into @ErrorLogCsv([file_name],exec_start,exec_end,msg) values(@filename,@start_job,GETDATE(),@ErrorMessage);
+	COMMIT TRANSACTION
+	
+END TRY
+BEGIN CATCH
+	SET @ErrorMessage = ERROR_MESSAGE();
+	insert into @ErrorLogCsv([file_name],exec_start,exec_end,msg) values(@filename,@start_job,GETDATE(),@ErrorMessage);
+
+	IF @@TRANCOUNT > 0
+	BEGIN
+		PRINT 'ROLLBACK TRANSACTION'
+		print @ErrorMessage
+		ROLLBACK TRANSACTION;
+	END;		 
+END CATCH;
+select * from @ErrorLogCsv

@@ -1,0 +1,5 @@
+UPDATE t
+SET t.modified_at = GETDATE(), t.interface_status=1
+FROM ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob t
+inner join ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp s on s.movement_code = t.movement_code 
+where t.interface_status=0 and isnull(s.plant_code,'') <> ''

@@ -1,0 +1,31 @@
+2025-02-06 11:18:45.8063 Info ------Start Job------
+2025-02-06 11:18:46.6850 Info extract file:transaction_7114_20250113192549 3.zip
+2025-02-06 11:20:57.6378 Info ----------------------READ FILE ZIP transaction_7114_20250113192549 3.zip---------------------
+2025-02-06 11:21:06.3663 Info 1. insert csv sales order:JO3
+2025-02-06 11:21:07.4116 Info 1. insert csv sales order :JO3 done. total data 1
+2025-02-06 11:21:07.4116 Info 2. insert csv sales order product:JO3
+2025-02-06 11:21:07.4116 Info 2. insert csv sales order product JO3 done. total data 0
+2025-02-06 11:21:07.4116 Info 3. insert csv sales order movement :JO3
+2025-02-06 11:21:07.4116 Info 3. insert csv sales order movement :JO3 done. total data 0
+2025-02-06 11:21:07.4116 Info 4. insert csv sales order movement product:JO3
+2025-02-06 11:21:07.4264 Info 4. insert csv sales order movement product :JO3 done. total data 0
+2025-02-06 11:21:07.4264 Info 5. insert csv sales order invoice :JO3
+2025-02-06 11:21:07.4264 Info 5. insert csv sales order invoice :JO3 done. total data 0
+2025-02-06 11:21:07.4264 Info 6. insert csv sales order invoice product :JO3
+2025-02-06 11:21:07.4264 Info 6. insert csv sales order invoice product :JO3 done. total data 0
+2025-02-06 11:21:07.4264 Info 7. insert csv payment :JO3
+2025-02-06 11:21:27.8790 Info 7. insert csv payment :JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 8. insert csv invoice payment :JO3
+2025-02-06 11:21:27.8971 Info 8. insert csv invoice payment :JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 9. insert csv invoice credit note: JO3
+2025-02-06 11:21:27.8971 Info 9. insert csv invoice credit note JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 10. insert csv purchase order:JO3
+2025-02-06 11:21:27.8971 Info 10. insert csv purchase order JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 11. insert csv purchase order product:JO3
+2025-02-06 11:21:27.8971 Info 11. insert csv purchase order product JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 12. insert csv purchase order movement:JO3
+2025-02-06 11:21:27.8971 Info 12. insert csv purchase order movement JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 13. insert csv purchase order credit note:JO3
+2025-02-06 11:21:27.8971 Info 13. insert csv purchase order credit note JO3 done. total data 0
+2025-02-06 11:21:27.8971 Info 14. insert csv purchase order credit note product:JO3
+2025-02-06 11:21:27.9086 Info 14. insert csv purchase order credit note product JO3 done. total data 0

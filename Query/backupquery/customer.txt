@@ -1,0 +1,109 @@
+TRUNCATE table Users.dbo.iSMSBV1_Customer;
+INSERT INTO Users.dbo.iSMSBV1_Customer([customer_code], [customer_name], [customer_registered_name], [customer_type_code], [customer_type_description], [contact_name], [customer_address], [trade_category_code], [customer_is_credit], [geographical_x], [geographical_y], [customer_bank_account_name_1], [customer_bank_account_number_1], [customer_bank_account_name_2], [customer_bank_account_number_2], [customer_bank_account_name_3], [customer_bank_account_number_3], [customer_bank_account_name_4], [customer_bank_account_number_4], [customer_bank_account_name_5], [customer_bank_account_number_5], [customer_cluster], [customer_is_preorder], [customer_is_pkp], [identification_number], [customer_tax_number], [customer_address_city], [territory_code], [district_code], [sales_point_code], [area_code], [salesman_code], [salesman_name], [sales_price_category_type_code], [purchase_price_category_type_code], [status], [updated_at])
+SELECT
+DISTINCT
+rtrim(Customer.CustomerCode) as customer_code,  
+replace(replace(replace(rtrim(rtrim(Customer.CustomerName)),'"',''),'’', ''),'‘', '') as customer_name,  
+replace(replace(replace(rtrim(rtrim(Customer.CustomerRegisteredName)),'"',''),'’', ''),'‘', '') as customer_registered_name, 
+rtrim(CustomerType.CustomerTypeCode) as customer_type_code, 
+rtrim(CustomerType.CustomerTypeDescription) as customer_type_description, 
+CASE
+	WHEN LatestContactOwner.contact_name is not NULL
+	THEN replace(replace(replace(rtrim(rtrim(ISNULL(LatestContactOwner.contact_name,''))),'"',''),'’', ''),'‘', '')
+	ELSE
+	replace(replace(replace(rtrim(rtrim(ISNULL(LatestContactOther.contact_name,''))),'"',''),'’', ''),'‘', '')
+END
+ as contact_name,
+replace(rtrim(ISNULL(rtrim(CustomerAddress.AddressLine01) + ' ' + rtrim(CustomerAddress.AddressLine02) + ' ' +  rtrim(CustomerAddress.AddressLine03),'')),'"','') as customer_address,
+rtrim(TradeCategory.TradeCategoryCode) as trade_category_code, 
+CASE
+	WHEN (rtrim(CustomerType.CustomerTypeCode) = 'GT') THEN 0
+	ELSE CONVERT(INT,rtrim(Customer.CustomerIsCreditCustomer))
+END
+as customer_is_credit, 
+rtrim(CustomerAddress.AddressGeographicalX) as geographical_x,
+rtrim(CustomerAddress.AddressGeographicalY) as geographical_y,
+rtrim(ISNULL(Customer.CustomerBankAccountName1,'')) as customer_bank_account_name_1,  
+rtrim(ISNULL(Customer.CustomerBankAccountNumber1,'')) as customer_bank_account_number_1,  
+rtrim(ISNULL(Customer.CustomerBankAccountName2,'')) as customer_bank_account_name_2,  
+rtrim(ISNULL(Customer.CustomerBankAccountNumber2,'')) as customer_bank_account_number_2,  
+rtrim(ISNULL(Customer.CustomerBankAccountName3,'')) as customer_bank_account_name_3,  
+rtrim(ISNULL(Customer.CustomerBankAccountNumber3,'')) as customer_bank_account_number_3,  
+rtrim(ISNULL(Customer.CustomerBankAccountName4,'')) as customer_bank_account_name_4,  
+rtrim(ISNULL(Customer.CustomerBankAccountNumber4,'')) as customer_bank_account_number_4,  
+rtrim(ISNULL(Customer.CustomerBankAccountName5,'')) as customer_bank_account_name_5,  
+rtrim(ISNULL(Customer.CustomerBankAccountNumber5,'')) as customer_bank_account_number_5,
+CASE 
+	WHEN rtrim(InternalClassificationLevel.InternalClassificationLevelCode) = 'SRC' THEN 'REGULAR' 
+	WHEN (rtrim(CustomerType.CustomerTypeCode) = 'MT' AND ISNULL(CustomerKADC.CustomerCode, '') <> '') THEN 'MTKADC'
+	WHEN (rtrim(CustomerType.CustomerTypeCode) = 'MT') THEN 'MT'
+	ELSE rtrim(InternalClassificationLevel.InternalClassificationLevelCode) 
+END
+as customer_cluster, 
+CONVERT(INT,rtrim(Customer.CustomerPreOrder)) as customer_is_preorder, 
+CONVERT(INT,rtrim(customer.CustomerIsPKP)) as customer_is_pkp, 
+CASE
+	WHEN LatestContactOwner.contact_name is not NULL
+	THEN rtrim(ISNULL(LatestContactOwner.ContactIDNumber,'')) 
+	ELSE
+	rtrim(ISNULL(LatestContactOther.ContactIDNumber,'')) 
+END
+ as identification_number,
+rtrim(Customer.CustomerTaxNumber) as customer_tax_number,
+rtrim(CustomerAddress.AddressCity) as customer_address_city,
+rtrim(GeoTreeArea.GeoTreeAreaCode) as territory_code, 
+rtrim(GeoTreeArea_1.GeoTreeAreaCode) AS district_code, 
+rtrim(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,  
+rtrim(GeoTreeArea_3.GeoTreeAreaCode) AS area_code,  
+RTRIM(isnull(CONVERT(VARCHAR(32),HASHBYTES('MD5', UserAccount.UserAccountcode),2),'')) AS salesman_code,
+RTRIM(isnull(Employee.EmployeeFirstName+' '+Employee.EmployeeLastName,'')) AS salesman_name, 
+rtrim(PriceCategoryType.PriceCategoryTypeCode) as sales_price_category_type_code, 
+rtrim(PriceCategoryType_1.PriceCategoryTypeCode)  as purchase_price_category_type_code, 
+'N' [status],
+CONVERT(VARCHAR(19), Customer.CustomerModDate, 120) updated_at
+FROM Customer WITH (NOLOCK)
+	OUTER APPLY(
+		SELECT
+			TOP 1
+			ca.CustomerAddressId, ca.CustomerAddress_AddressId, Address.AddressCity, Address.AddressLine01, Address.AddressLine02, Address.AddressLine03, Address.AddressGeographicalX, Address.AddressGeographicalY 
+		FROM CustomerAddress ca WITH (NOLOCK) 
+		INNER JOIN Address WITH (NOLOCK) ON ca.CustomerAddress_AddressId  = Address.AddressId 
+		where ca.CustomerAddress_CustomerId  = Customer.CustomerId 
+		ORDER BY ca.CustomerAddressModDate  DESC
+	) CustomerAddress
+	INNER JOIN CustomerType WITH (NOLOCK) ON Customer.Customer_CustomerTypeId = CustomerType.CustomerTypeId 
+	INNER JOIN TradeCategory WITH (NOLOCK) ON Customer.Customer_TradeCategoryId = TradeCategory.TradeCategoryId 
+	INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON Customer.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+	INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+	INNER JOIN GeoTreeArea WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId 
+	INNER JOIN GeoTreeArea AS GeoTreeArea_1 WITH (NOLOCK) ON GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId 
+	INNER JOIN GeoTreeArea AS GeoTreeArea_2 WITH (NOLOCK) ON GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId 
+	INNER JOIN GeoTreeArea AS GeoTreeArea_3 WITH (NOLOCK) ON GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId
+	LEFT JOIN PositionGeoTreeArea ON GeoTreeArea.GeoTreeAreaId = PositionGeoTreeArea.PositionGeoTreeArea_GeoTreeAreaId
+	LEFT JOIN [Position] WITH (NOLOCK) ON PositionGeoTreeArea.PositionGeoTreeArea_PositionId = Position.PositionId
+	LEFT JOIN Employee WITH (NOLOCK) ON Position.Position_EmployeeId = Employee.EmployeeId
+	LEFT JOIN UserAccount WITH (NOLOCK) ON Employee.Employee_UserAccountId = UserAccount.UserAccountId
+	INNER JOIN PriceCategoryType WITH (NOLOCK) ON Customer.Customer_PriceCategoryTypeId = PriceCategoryType.PriceCategoryTypeId 
+	INNER JOIN PriceCategoryType AS PriceCategoryType_1 WITH (NOLOCK) ON Customer.CustomerPurchase_PriceCategoryTypeId = PriceCategoryType_1.PriceCategoryTypeId 
+	LEFT OUTER JOIN InternalClassificationLevel WITH (NOLOCK) ON Customer.Customer_InternalClassificationLevelId = InternalClassificationLevel.InternalClassificationLevelId
+	LEFT JOIN USERS.dbo.CustomerKADC WITH (NOLOCK) ON Customer.CustomerCode = CustomerKADC.CustomerCode
+	OUTER APPLY(
+	SELECT
+		TOP 1
+		c.Contact_CustomerId,
+		c.ContactIDNumber,
+		c.ContactFirstName + ' ' + c.ContactLastName AS contact_name
+	FROM Contact c WITH (NOLOCK) where c.Contact_CustomerId = Customer.CustomerId and c.ContactTitle ='OWNER' ORDER BY c.ContactModDate DESC
+) LatestContactOwner
+OUTER APPLY(
+	SELECT
+		TOP 1
+		c.Contact_CustomerId,
+		c.ContactIDNumber,
+		c.ContactFirstName + ' ' + c.ContactLastName AS contact_name
+	FROM Contact c WITH (NOLOCK) where c.Contact_CustomerId = Customer.CustomerId and c.ContactTitle <> 'OWNER' ORDER BY c.ContactModDate DESC
+) LatestContactOther
+WHERE (Customer.CustomerStatus = 'A')  
+AND (GeoTree.GeoTreeCode = 'SALESTREE')
+and rtrim(CustomerType.CustomerTypeCode) <> 'RRP'
+AND (RIGHT(RTRIM(GeoTreeArea_3.GeoTreeAreaCode),3) IN ('TEG', 'TEW', 'SRG', 'SRW'));

@@ -1,0 +1,39 @@
+SELECT
+DISTINCT
+	'' AS national_code,
+	'' as national_description,
+	'' AS zone_code,
+	''  AS zone_description,
+	'' AS regional_code,
+	''  AS regional_description,
+	RTRIM(GeoTreeArea_3.GeoTreeAreaCode)  as area_code,
+	RTRIM(GeoTreeArea_3.GeoTreeAreaDescription)  AS area_description,
+	RTRIM(GeoTreeArea_4.GeoTreeAreaCode) AS sales_point_code,
+	RTRIM(GeoTreeArea_4.GeoTreeAreaDescription)  AS sales_point_description,
+	''  AS district_code,
+	''  AS district_description,
+	''  AS territory_code,
+	''  AS territory_description,
+	GeoTreeArea_4.GeoTreeAreaModDate updated_at
+FROM
+	dbo.GeoTreeArea WITH (NOLOCK)
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_1 WITH (NOLOCK) ON
+	dbo.GeoTreeArea.GeoTreeAreaId = GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_2 WITH (NOLOCK) ON
+	GeoTreeArea_1.GeoTreeAreaId = GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTree WITH (NOLOCK) ON
+	dbo.GeoTreeArea.GeoTreeArea_GeoTreeId = dbo.GeoTree.GeoTreeId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_3 WITH (NOLOCK) ON
+	GeoTreeArea_2.GeoTreeAreaId = 
+GeoTreeArea_3.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_4 WITH (NOLOCK) ON
+	GeoTreeArea_3.GeoTreeAreaId = GeoTreeArea_4.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_5 WITH (NOLOCK) ON
+	GeoTreeArea_4.GeoTreeAreaId = GeoTreeArea_5.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_6 WITH (NOLOCK) ON
+	GeoTreeArea_5.GeoTreeAreaId = GeoTreeArea_6.GeoTreeArea_GeoTreeAreaId
+WHERE
+	(dbo.GeoTree.GeoTreeCode = 'salestree')
+order by
+	area_code,
+	sales_point_code

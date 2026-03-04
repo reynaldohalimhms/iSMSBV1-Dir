@@ -1,0 +1,145 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, 1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+ 
+
+;WITH DataTransaction AS (
+SELECT
+	so.SalesOrderId,
+	so.SalesOrderCode,
+	so.SalesOrderOrderDate,
+	so.SalesOrderDeliveryDate,
+	so.SalesOrderNetAmountDocCur,
+	so.SalesOrderStatus,
+	so.SalesOrderConfirmationNumberBlockedCustomer,
+	so.SalesOrder_IpadOrderID,
+	so.SalesOrder_BookingID,
+	so.SalesOrder_VisitId,
+	so.SalesOrder_SalesTypeId,
+	so.SalesOrder_CustomerId,
+	so.SalesOrder_PriceListId,
+	so.SalesOrder_CancellationReasonId,
+	so.SalesOrderModDate,
+	i.InvoiceModDate,
+	i.InvoiceCode
+FROM
+	SalesOrder so
+LEFT JOIN Invoice i ON
+	i.Invoice_SalesOrderId = so.SalesOrderId
+WHERE
+	so.SalesOrderStatus IN ('E', 'X', 'S', 'C', 'I')
+	AND LEFT(so.SalesOrderReferenceNumber, 1) IN ('B', 'C', 'O')
+	AND ((so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)) OR (i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)))
+),
+IncompleteLogs AS (
+	SELECT transaction_code, max(last_updated_at) last_updated_at
+	FROM
+		ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE
+		transaction_type IN ('salesorder', 'salesorderproduct')
+		and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY
+		transaction_code,transaction_type
+	HAVING
+	COUNT(transaction_type) >= 2
+),
+LatestTransactions AS (
+SELECT
+	so.SalesOrderCode, 
+	so.SalesOrderOrderDate,
+	so.SalesOrderDeliveryDate,
+	so.SalesOrderNetAmountDocCur,
+	so.SalesOrderStatus,
+	so.SalesOrderConfirmationNumberBlockedCustomer,
+	so.SalesOrder_IpadOrderID,
+	so.SalesOrder_BookingID,
+	so.SalesOrder_VisitId,
+	so.SalesOrder_SalesTypeId,
+	so.SalesOrder_CustomerId,
+	so.SalesOrder_PriceListId,
+	so.SalesOrder_CancellationReasonId,
+	so.SalesOrderModDate,
+	so.InvoiceModDate,
+	ilog.transaction_code AS incomplete_log
+FROM
+	DataTransaction so
+LEFT JOIN IncompleteLogs ilog ON ilog.transaction_code = so.SalesOrderCode
+WHERE
+	ilog.transaction_code IS NULL
+	OR (NOT EXISTS (
+		SELECT 	1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log
+		and log.transaction_code = so.SalesOrderCode AND log.transaction_type IN ('salesorder', 'salesorderproduct')
+	)
+	OR ilog.last_updated_at < so.SalesOrderModDate)
+)
+-- SELECT FINAL DATA
+SELECT
+	DISTINCT
+RTRIM(t.SalesOrderCode) AS sales_order_code,
+	RTRIM(ISNULL(CONVERT(VARCHAR(32), HASHBYTES('MD5', UserAccount.UserAccountcode), 2), '')) AS salesman_code,
+	RTRIM(ISNULL(Employee.EmployeeFirstName + ' ' + Employee.EmployeeLastName, '')) AS salesman_name,
+	CASE
+		WHEN st.SalesTypeCode = 'HHSALES' THEN RTRIM(ISNULL(wms.bppb_number, ''))
+		ELSE RTRIM('')
+	END AS bppb_number,
+	RTRIM(st.SalesTypeCode) AS sales_type,
+	RTRIM(c.CustomerCode) AS customer_code,
+	RTRIM(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,
+	RTRIM(GeoTreeArea_3.GeoTreeAreaCode) AS area_code,
+	FORMAT(t.SalesOrderOrderDate, 'yyyy-MM-dd') AS sales_order_date,
+	FORMAT(t.SalesOrderDeliveryDate, 'yyyy-MM-dd') AS delivery_date,
+	RTRIM(pl.PriceListCode) AS price_list_code,
+	RTRIM(t.SalesOrderNetAmountDocCur) AS sales_order_net_amount,
+	RTRIM(t.SalesOrderStatus) AS sales_order_status,
+	RTRIM(ISNULL(cr.CancellationReasonDescription, '')) AS cancellation_reason,
+	RTRIM(ISNULL(t.SalesOrderConfirmationNumberBlockedCustomer, '')) AS confirmation_no_block_customer,
+	RTRIM(ISNULL(t.SalesOrder_IpadOrderID, '')) AS sales_order_ipad_order_id,
+	RTRIM(ISNULL(t.SalesOrder_BookingID, '')) AS sales_order_booking_id,
+	RTRIM('') AS approval_status,
+	sor.ayo_so_code AS ayo_so_code,
+	CONVERT(VARCHAR, t.SalesOrderModDate, 120) AS updated_at
+FROM
+	LatestTransactions t
+INNER JOIN SalesType st WITH (NOLOCK) ON
+	t.SalesOrder_SalesTypeId = st.SalesTypeId
+INNER JOIN Customer c WITH (NOLOCK) ON
+	c.CustomerId = t.SalesOrder_CustomerId
+INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON
+	c.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId
+INNER JOIN GeoTree WITH (NOLOCK) ON
+	CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId
+INNER JOIN GeoTreeArea WITH (NOLOCK) ON
+	CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId
+INNER JOIN GeoTreeArea AS GeoTreeArea_1 WITH (NOLOCK) ON
+	GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId
+INNER JOIN GeoTreeArea AS GeoTreeArea_2 WITH (NOLOCK) ON
+	GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId
+INNER JOIN GeoTreeArea AS GeoTreeArea_3 WITH (NOLOCK) ON
+	GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId
+INNER JOIN PriceList pl WITH (NOLOCK) ON pl.PriceListId = t.SalesOrder_PriceListId
+LEFT JOIN Visit WITH (NOLOCK) ON t.SalesOrder_VisitId = Visit.VisitId
+LEFT JOIN Journey WITH (NOLOCK) ON Visit.Visit_JourneyId = Journey.JourneyId
+LEFT JOIN Employee WITH (NOLOCK) ON Journey.Journey_EmployeeId = Employee.EmployeeId
+LEFT JOIN UserAccount WITH (NOLOCK) ON Employee.Employee_UserAccountId = UserAccount.UserAccountId
+OUTER APPLY (
+	SELECT
+		TOP 1 x.bppb_number,x.log_moddate
+	FROM
+		ISMSINTDB_ID.dbo.iSMSBV1_BPPB_Number x WITH (NOLOCK)
+	WHERE
+		x.journey_code = Journey.JourneyCode
+	ORDER BY
+		x.log_moddate DESC
+) wms
+LEFT JOIN CancellationReason cr WITH (NOLOCK) ON cr.CancellationReasonId = t.SalesOrder_CancellationReasonId
+LEFT JOIN ISMSINTDB_ID.dbo.iSMSBV1_SalesOrderResult sor ON sor.sales_order_code = t.SalesOrderCode
+WHERE
+	GeoTree.GeoTreeCode = 'SALESTREE'

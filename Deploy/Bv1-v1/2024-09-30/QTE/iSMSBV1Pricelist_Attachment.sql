@@ -1,0 +1,1 @@
+select start_active_date,price_category_code,product_code,price from iSMSBV1_PriceListRaw order by start_active_date desc

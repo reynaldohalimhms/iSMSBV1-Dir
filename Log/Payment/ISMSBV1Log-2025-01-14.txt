@@ -1,0 +1,10 @@
+2025-01-14 11:47:36.8988 Info Starting Job BV1-TRANSACTION - payment JobId: e0daa8f987624dbd8f2f7d7add92c8c0 => payment
+2025-01-14 11:47:37.5235 Info ----------payment::Query for CSV----------
+2025-01-14 11:47:37.5235 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:47:16
+2025-01-14 11:47:37.5235 Info ----------payment::Query for CSV Done----------
+2025-01-14 11:47:37.5235 Info ---------Collection data payment---------------
+2025-01-14 11:47:38.1966 Info Collect data found payment 1
+2025-01-14 11:47:38.1966 Info Converting payment_9438_20250114114716.csv to csv...
+2025-01-14 11:47:38.1966 Info Convert payment_9438_20250114114716.csv to csv done
+2025-01-14 11:47:38.2062 Info End Job BV1-TRANSACTION - payment JobId: e0daa8f987624dbd8f2f7d7add92c8c0. Duration 1 seconds
+2025-01-14 11:47:38.2062 Info =====================================================

@@ -1,0 +1,45 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+IF EXISTS(
+	SELECT TOP 1 1
+	FROM  Invoice WITH (NOLOCK)
+	INNER JOIN ReceiptInvoice WITH (NOLOCK) ON Invoice.InvoiceId = ReceiptInvoice.ReceiptInvoice_InvoiceId 
+	INNER JOIN Receipt WITH (NOLOCK) ON ReceiptInvoice.ReceiptInvoice_ReceiptId = Receipt.ReceiptId
+	WHERE 
+	(ReceiptInvoice.ReceiptInvoiceModDate > @startjob AND (@endjob IS NULL OR ReceiptInvoice.ReceiptInvoiceModDate <= @endjob )) OR
+	(Receipt.ReceiptModDate > @startjob AND (@endjob IS NULL OR Receipt.ReceiptModDate <= @endjob )) OR 
+	(Invoice.InvoiceModDate > @startjob AND (@endjob IS NULL OR Invoice.InvoiceModDate <= @endjob ))
+)
+BEGIN
+	SELECT 
+	distinct
+	rtrim(Invoice.InvoiceCode) as invoice_code, 
+	rtrim(Receipt.ReceiptCode) as receipt_code, 
+	rtrim(ReceiptInvoice.ReceiptInvoiceInvoiceAmountDocCur) as allocated_amount, 
+	CONVERT(VARCHAR,ReceiptInvoice.ReceiptInvoiceModDate,120) as updated_at
+	FROM  Invoice
+	INNER JOIN ReceiptInvoice ON Invoice.InvoiceId = ReceiptInvoice.ReceiptInvoice_InvoiceId 
+	INNER JOIN Receipt ON ReceiptInvoice.ReceiptInvoice_ReceiptId = Receipt.ReceiptId 
+	--INNER JOIN SalesOrder so on invoice.Invoice_SalesOrderId =so.SalesOrderId 
+	WHERE 
+	 (
+		(ReceiptInvoice.ReceiptInvoiceModDate > @startjob AND (@endjob IS NULL OR ReceiptInvoice.ReceiptInvoiceModDate <= @endjob )) OR
+		(Receipt.ReceiptModDate > @startjob AND (@endjob IS NULL OR Receipt.ReceiptModDate <= @endjob )) OR 
+		(Invoice.InvoiceModDate > @startjob AND (@endjob IS NULL OR Invoice.InvoiceModDate <= @endjob ))
+	)
+	AND LEFT(Invoice.InvoiceLegalNumber ,1) in ('B','C','O') 
+	AND LEFT(Receipt.ReceiptLegalNumber ,1) in ('B','C','O') 
+	AND Receipt.ReceiptState IN ('I','X')
+	-- (((so.SalesOrderStatus) ='E' AND (Receipt.ReceiptState) = 'I') OR
+	-- ((so.SalesOrderStatus) ='S' AND (Receipt.ReceiptState) = 'O') OR
+	-- ((so.SalesOrderStatus) ='I' AND (Receipt.ReceiptState) = 'I') OR
+	-- (so.SalesOrderStatus) ='C'  OR ((so.SalesOrderStatus) ='X' AND (Receipt.ReceiptState) = 'X'))
+END
+ELSE
+BEGIN
+	SELECT '' invoice_code,'' receipt_code,'' allocated_amount,'' updated_at WHERE 1=0
+END

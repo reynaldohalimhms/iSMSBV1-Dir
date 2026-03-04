@@ -1,0 +1,578 @@
+2025-03-03 11:36:28.7019 Info -------------------------------------Running parallel job for data transaction 8d263bd65e4546dabd7e59847292c486-------------------------------------
+2025-03-03 11:36:33.5538 Error Job : The specified key is not a valid size for this algorithm.
+2025-03-03 11:38:00.8680 Info -------------------------------------Running parallel job for data transaction 68dea90d479041369e3a7d660d935690-------------------------------------
+2025-03-03 11:38:47.6240 Info -------------------------------------Running parallel job for data transaction a4e4d9964a504764b689c70b3b636d5e-------------------------------------
+2025-03-03 11:38:51.4601 Error Job : The specified key is not a valid size for this algorithm.
+2025-03-03 11:39:13.0889 Info -------------------------------------Running parallel job for data transaction 33f84ea185eb4a0b9896deb4adeb93ba-------------------------------------
+2025-03-03 11:42:04.6818 Error Job : The specified key is not a valid size for this algorithm.
+2025-03-03 11:42:22.2607 Info -------------------------------------Running parallel job for data transaction d68f2ba7e74b4bd181a7daa10bd7c9bf-------------------------------------
+2025-03-03 11:43:12.8109 Info -------------------------------------Running parallel job for data transaction 34ac349f5cbf440abc8c1bf1583d9400-------------------------------------
+2025-03-03 11:43:41.6473 Info task 
+2025-03-03 11:43:41.6690 Error Logger file  does not exist.
+2025-03-03 11:43:41.6690 Info Starting Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400 => 
+2025-03-03 11:43:42.0651 Error  Error: The path is not of a legal form.
+2025-03-03 11:43:42.0651 Info End Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400. Duration 0 seconds
+2025-03-03 11:43:42.0651 Info =====================================================
+2025-03-03 11:43:42.0651 Info task  Done
+2025-03-03 11:43:42.0820 Info task 
+2025-03-03 11:43:42.0820 Error Logger file  does not exist.
+2025-03-03 11:43:42.0820 Info Starting Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400 => 
+2025-03-03 11:43:42.4143 Error  Error: The path is not of a legal form.
+2025-03-03 11:43:42.4143 Info End Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400. Duration 0 seconds
+2025-03-03 11:43:42.4143 Info =====================================================
+2025-03-03 11:43:42.4143 Info task  Done
+2025-03-03 11:43:42.4143 Info task 
+2025-03-03 11:43:42.4143 Error Logger file  does not exist.
+2025-03-03 11:43:42.4143 Info Starting Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400 => 
+2025-03-03 11:43:42.7639 Error  Error: The path is not of a legal form.
+2025-03-03 11:43:42.7639 Info End Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400. Duration 0 seconds
+2025-03-03 11:43:42.7639 Info =====================================================
+2025-03-03 11:43:42.7639 Info task  Done
+2025-03-03 11:43:42.7639 Info task 
+2025-03-03 11:43:42.7639 Error Logger file  does not exist.
+2025-03-03 11:43:42.7639 Info Starting Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400 => 
+2025-03-03 11:43:43.1062 Error  Error: The path is not of a legal form.
+2025-03-03 11:43:43.1062 Info End Job  -  JobId: 34ac349f5cbf440abc8c1bf1583d9400. Duration 0 seconds
+2025-03-03 11:43:43.1062 Info =====================================================
+2025-03-03 11:43:43.1062 Info task  Done
+2025-03-03 11:44:17.9398 Info exec transaction_reconciliation_17_20250303114311.zip in 63.610577 seconds
+2025-03-03 11:44:30.0897 Info job data transaction. no data found
+2025-03-03 11:44:31.5630 Error Job Error
+2025-03-03 11:45:46.0465 Info -------------------------------------Running parallel job for data transaction 07d687c0915b4d108fafbda3c975d7d4-------------------------------------
+2025-03-03 11:45:59.2439 Info task 
+2025-03-03 11:45:59.2754 Error Logger file  does not exist.
+2025-03-03 11:46:01.4553 Info Starting Job  -  JobId: 07d687c0915b4d108fafbda3c975d7d4 => 
+2025-03-03 11:46:48.6114 Info -------------------------------------Running parallel job for data transaction d7a2e9aa928b43e7b855605dc99ccc8d-------------------------------------
+2025-03-03 11:47:15.5347 Info task sales_order_reconciliation
+2025-03-03 11:47:15.5557 Error Logger file C:\args\BV1\Config\NLog_sales_order_reconciliation.config does not exist.
+2025-03-03 11:47:18.9334 Info Starting Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d => sales_order_reconciliation
+2025-03-03 11:47:19.6259 Info ----------sales_order_reconciliation::Query for CSV----------
+2025-03-03 11:47:19.6259 Info Query from The database : SMSIndonesia_JO3_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:46:48
+2025-03-03 11:47:19.6259 Info ----------sales_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:47:19.6259 Info ---------Collection data sales_order_reconciliation---------------
+2025-03-03 11:47:21.6304 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_JO3_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-transaction_reconciliation::Cannot open database "SMSIndonesia_JO3_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-03-03 11:47:21.6304 Info Collect data sales_order_reconciliation not found
+2025-03-03 11:47:21.6304 Info Converting so_reconciliation_17_20250303114639.csv to csv...
+2025-03-03 11:47:21.6304 Info Convert so_reconciliation_17_20250303114639.csv to csv done
+2025-03-03 11:47:21.6469 Info End Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d. Duration 2 seconds
+2025-03-03 11:47:21.6469 Info =====================================================
+2025-03-03 11:47:21.6469 Info task sales_order_reconciliation Done
+2025-03-03 11:47:21.6469 Info task purchase_order_reconciliation
+2025-03-03 11:47:21.6469 Error Logger file C:\args\BV1\Config\NLog_purchase_order_reconciliation.config does not exist.
+2025-03-03 11:47:21.6469 Info Starting Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d => purchase_order_reconciliation
+2025-03-03 11:47:22.3205 Info ----------purchase_order_reconciliation::Query for CSV----------
+2025-03-03 11:47:22.3205 Info Query from The database : SMSIndonesia_JO3_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:46:48
+2025-03-03 11:47:22.3367 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_JO3_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-transaction_reconciliation::Cannot open database "SMSIndonesia_JO3_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-03-03 11:47:22.3367 Info ----------purchase_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:47:22.3367 Info ---------Collection data purchase_order_reconciliation---------------
+2025-03-03 11:47:22.3367 Info Collect data purchase_order_reconciliation not found
+2025-03-03 11:47:22.3367 Info Converting po_reconciliation_17_20250303114639.csv to csv...
+2025-03-03 11:47:22.3367 Info Convert po_reconciliation_17_20250303114639.csv to csv done
+2025-03-03 11:47:22.3367 Info End Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d. Duration 0 seconds
+2025-03-03 11:47:22.3437 Info =====================================================
+2025-03-03 11:47:22.3437 Info task purchase_order_reconciliation Done
+2025-03-03 11:47:22.3437 Info task receipt_reconciliation
+2025-03-03 11:47:22.3437 Error Logger file C:\args\BV1\Config\NLog_receipt_reconciliation.config does not exist.
+2025-03-03 11:47:22.3437 Info Starting Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d => receipt_reconciliation
+2025-03-03 11:47:22.9945 Info ----------receipt_reconciliation::Query for CSV----------
+2025-03-03 11:47:23.0006 Info Query from The database : SMSIndonesia_JO3_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:46:48
+2025-03-03 11:47:23.0006 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_JO3_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-transaction_reconciliation::Cannot open database "SMSIndonesia_JO3_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-03-03 11:47:23.0006 Info ----------receipt_reconciliation::Query for CSV Done----------
+2025-03-03 11:47:23.0006 Info ---------Collection data receipt_reconciliation---------------
+2025-03-03 11:47:23.0006 Info Collect data receipt_reconciliation not found
+2025-03-03 11:47:23.0006 Info Converting receipt_reconciliation_17_20250303114639.csv to csv...
+2025-03-03 11:47:23.0006 Info Convert receipt_reconciliation_17_20250303114639.csv to csv done
+2025-03-03 11:47:23.0006 Info End Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d. Duration 0 seconds
+2025-03-03 11:47:23.0006 Info =====================================================
+2025-03-03 11:47:23.0283 Info task receipt_reconciliation Done
+2025-03-03 11:47:23.0283 Info task stock_reconciliation
+2025-03-03 11:47:23.0283 Error Logger file C:\args\BV1\Config\NLog_stock_reconciliation.config does not exist.
+2025-03-03 11:47:23.0283 Info Starting Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d => stock_reconciliation
+2025-03-03 11:47:23.7612 Info ----------stock_reconciliation::Query for CSV----------
+2025-03-03 11:47:23.7612 Info Query from The database : SMSIndonesia_JO3_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:46:48
+2025-03-03 11:47:23.7765 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_JO3_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-transaction_reconciliation::Cannot open database "SMSIndonesia_JO3_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-03-03 11:47:23.7765 Info ----------stock_reconciliation::Query for CSV Done----------
+2025-03-03 11:47:23.7765 Info ---------Collection data stock_reconciliation---------------
+2025-03-03 11:47:23.7765 Info Collect data stock_reconciliation not found
+2025-03-03 11:47:23.7765 Info Converting stock_reconciliation_17_20250303114639.csv to csv...
+2025-03-03 11:47:23.7765 Info Convert stock_reconciliation_17_20250303114639.csv to csv done
+2025-03-03 11:47:23.7765 Info End Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: d7a2e9aa928b43e7b855605dc99ccc8d. Duration 0 seconds
+2025-03-03 11:47:23.7765 Info =====================================================
+2025-03-03 11:47:23.7765 Info task stock_reconciliation Done
+2025-03-03 11:49:08.3161 Info -------------------------------------Running parallel job for data transaction 39c6e9c33ea441b68411db5cde229327-------------------------------------
+2025-03-03 11:49:14.5344 Info task sales_order_reconciliation
+2025-03-03 11:49:14.5641 Error Logger file C:\args\BV1\Config\NLog_sales_order_reconciliation.config does not exist.
+2025-03-03 11:49:14.5641 Info Starting Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327 => sales_order_reconciliation
+2025-03-03 11:49:15.2168 Info ----------sales_order_reconciliation::Query for CSV----------
+2025-03-03 11:49:15.2168 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2168 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2168 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2280 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2280 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2280 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2280 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2390 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:15.2390 Info ----------sales_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:49:15.2390 Info ---------Collection data sales_order_reconciliation---------------
+2025-03-03 11:49:17.8968 Info Collect data sales_order_reconciliation not found
+2025-03-03 11:49:17.8968 Info Converting so_reconciliation_17_20250303114907.csv to csv...
+2025-03-03 11:49:17.8968 Info Convert so_reconciliation_17_20250303114907.csv to csv done
+2025-03-03 11:49:17.9124 Info End Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327. Duration 3 seconds
+2025-03-03 11:49:17.9124 Info =====================================================
+2025-03-03 11:49:17.9124 Info task sales_order_reconciliation Done
+2025-03-03 11:49:17.9124 Info task purchase_order_reconciliation
+2025-03-03 11:49:17.9124 Error Logger file C:\args\BV1\Config\NLog_purchase_order_reconciliation.config does not exist.
+2025-03-03 11:49:17.9124 Info Starting Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327 => purchase_order_reconciliation
+2025-03-03 11:49:18.5714 Info ----------purchase_order_reconciliation::Query for CSV----------
+2025-03-03 11:49:18.5714 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5714 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5714 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5714 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5714 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5782 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5782 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5782 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:18.5782 Info ----------purchase_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:49:18.5782 Info ---------Collection data purchase_order_reconciliation---------------
+2025-03-03 11:49:24.3732 Info Collect data purchase_order_reconciliation not found
+2025-03-03 11:49:24.3732 Info Converting po_reconciliation_17_20250303114907.csv to csv...
+2025-03-03 11:49:24.3752 Info Convert po_reconciliation_17_20250303114907.csv to csv done
+2025-03-03 11:49:24.3752 Info End Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327. Duration 6 seconds
+2025-03-03 11:49:24.3752 Info =====================================================
+2025-03-03 11:49:24.3752 Info task purchase_order_reconciliation Done
+2025-03-03 11:49:24.3752 Info task receipt_reconciliation
+2025-03-03 11:49:24.3752 Error Logger file C:\args\BV1\Config\NLog_receipt_reconciliation.config does not exist.
+2025-03-03 11:49:24.3752 Info Starting Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327 => receipt_reconciliation
+2025-03-03 11:49:25.0276 Info ----------receipt_reconciliation::Query for CSV----------
+2025-03-03 11:49:25.0276 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0276 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0276 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0276 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0355 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0355 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0355 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0355 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:25.0355 Info ----------receipt_reconciliation::Query for CSV Done----------
+2025-03-03 11:49:25.0355 Info ---------Collection data receipt_reconciliation---------------
+2025-03-03 11:49:25.8936 Info Collect data receipt_reconciliation not found
+2025-03-03 11:49:25.8936 Info Converting receipt_reconciliation_17_20250303114907.csv to csv...
+2025-03-03 11:49:25.8936 Info Convert receipt_reconciliation_17_20250303114907.csv to csv done
+2025-03-03 11:49:25.9104 Info End Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327. Duration 1 seconds
+2025-03-03 11:49:25.9104 Info =====================================================
+2025-03-03 11:49:25.9104 Info task receipt_reconciliation Done
+2025-03-03 11:49:25.9104 Info task stock_reconciliation
+2025-03-03 11:49:25.9104 Error Logger file C:\args\BV1\Config\NLog_stock_reconciliation.config does not exist.
+2025-03-03 11:49:25.9104 Info Starting Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327 => stock_reconciliation
+2025-03-03 11:49:26.5590 Info ----------stock_reconciliation::Query for CSV----------
+2025-03-03 11:49:26.5590 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5590 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-03-03 11:36:28, Filter Date End:2025-03-03 11:49:08
+2025-03-03 11:49:26.5629 Info ----------stock_reconciliation::Query for CSV Done----------
+2025-03-03 11:49:26.5629 Info ---------Collection data stock_reconciliation---------------
+2025-03-03 11:49:26.9098 Info Collect data stock_reconciliation not found
+2025-03-03 11:49:26.9098 Info Converting stock_reconciliation_17_20250303114907.csv to csv...
+2025-03-03 11:49:26.9098 Info Convert stock_reconciliation_17_20250303114907.csv to csv done
+2025-03-03 11:49:26.9098 Info End Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: 39c6e9c33ea441b68411db5cde229327. Duration 1 seconds
+2025-03-03 11:49:26.9098 Info =====================================================
+2025-03-03 11:49:26.9098 Info task stock_reconciliation Done
+2025-03-03 11:50:08.5233 Info delete temp file csv po_reconciliation_17_20250303114907.csv
+2025-03-03 11:50:08.7384 Info delete temp file csv receipt_reconciliation_17_20250303114907.csv
+2025-03-03 11:50:08.9518 Info delete temp file csv so_reconciliation_17_20250303114907.csv
+2025-03-03 11:50:09.1759 Info delete temp file csv stock_reconciliation_17_20250303114907.csv
+2025-03-03 11:50:14.3528 Info exec so_reconciliation_17_20250303114907.csv in 3.348316 seconds
+2025-03-03 11:50:14.3528 Info exec po_reconciliation_17_20250303114907.csv in 6.4628115 seconds
+2025-03-03 11:50:14.3528 Info exec receipt_reconciliation_17_20250303114907.csv in 1.5098594 seconds
+2025-03-03 11:50:14.3528 Info exec stock_reconciliation_17_20250303114907.csv in 1.0038652 seconds
+2025-03-03 11:50:14.3528 Info exec transaction_reconciliation_17_20250303114907.zip in 63.5831695 seconds
+2025-03-03 11:50:45.9500 Info job data transaction. no data found
+2025-03-03 11:51:24.2195 Info -------------------------------------Running parallel job for data transaction 25650bda290b40c6a0607a45a9a528d5-------------------------------------
+2025-03-03 11:51:53.1805 Info task sales_order_reconciliation
+2025-03-03 11:51:53.1968 Error Logger file C:\args\BV1\Config\NLog_sales_order_reconciliation.config does not exist.
+2025-03-03 11:51:53.1968 Info Starting Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5 => sales_order_reconciliation
+2025-03-03 11:51:53.8585 Info ----------sales_order_reconciliation::Query for CSV----------
+2025-03-03 11:51:53.8585 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8585 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8585 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8585 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8585 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8748 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8748 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8748 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:53.8748 Info ----------sales_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:51:53.8748 Info ---------Collection data sales_order_reconciliation---------------
+2025-03-03 11:51:57.2086 Info Collect data sales_order_reconciliation not found
+2025-03-03 11:51:57.2086 Info Converting so_reconciliation_17_20250303115123.csv to csv...
+2025-03-03 11:51:57.2086 Info Convert so_reconciliation_17_20250303115123.csv to csv done
+2025-03-03 11:51:57.2216 Info End Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5. Duration 4 seconds
+2025-03-03 11:51:57.2216 Info =====================================================
+2025-03-03 11:51:57.2216 Info task sales_order_reconciliation Done
+2025-03-03 11:51:57.2216 Info task purchase_order_reconciliation
+2025-03-03 11:51:57.2216 Error Logger file C:\args\BV1\Config\NLog_purchase_order_reconciliation.config does not exist.
+2025-03-03 11:51:57.2216 Info Starting Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5 => purchase_order_reconciliation
+2025-03-03 11:51:57.8696 Info ----------purchase_order_reconciliation::Query for CSV----------
+2025-03-03 11:51:57.8696 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8696 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8696 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8696 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8696 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8852 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8852 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8852 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:51:57.8852 Info ----------purchase_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:51:57.8852 Info ---------Collection data purchase_order_reconciliation---------------
+2025-03-03 11:52:03.2341 Info Collect data found purchase_order_reconciliation 3
+2025-03-03 11:52:03.2341 Info Converting po_reconciliation_17_20250303115123.csv to csv...
+2025-03-03 11:52:03.2341 Info Convert po_reconciliation_17_20250303115123.csv to csv done
+2025-03-03 11:52:03.2341 Info End Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5. Duration 6 seconds
+2025-03-03 11:52:03.2341 Info =====================================================
+2025-03-03 11:52:03.2341 Info task purchase_order_reconciliation Done
+2025-03-03 11:52:03.2341 Info task receipt_reconciliation
+2025-03-03 11:52:03.2341 Error Logger file C:\args\BV1\Config\NLog_receipt_reconciliation.config does not exist.
+2025-03-03 11:52:03.2341 Info Starting Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5 => receipt_reconciliation
+2025-03-03 11:52:03.9029 Info ----------receipt_reconciliation::Query for CSV----------
+2025-03-03 11:52:03.9029 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9029 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9029 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9029 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9029 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9126 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9126 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9126 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:03.9126 Info ----------receipt_reconciliation::Query for CSV Done----------
+2025-03-03 11:52:03.9126 Info ---------Collection data receipt_reconciliation---------------
+2025-03-03 11:52:04.8829 Info Collect data found receipt_reconciliation 2
+2025-03-03 11:52:04.8829 Info Converting receipt_reconciliation_17_20250303115123.csv to csv...
+2025-03-03 11:52:04.8927 Info Convert receipt_reconciliation_17_20250303115123.csv to csv done
+2025-03-03 11:52:04.8927 Info End Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5. Duration 1 seconds
+2025-03-03 11:52:04.8927 Info =====================================================
+2025-03-03 11:52:04.8927 Info task receipt_reconciliation Done
+2025-03-03 11:52:04.8927 Info task stock_reconciliation
+2025-03-03 11:52:04.8927 Error Logger file C:\args\BV1\Config\NLog_stock_reconciliation.config does not exist.
+2025-03-03 11:52:04.8927 Info Starting Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5 => stock_reconciliation
+2025-03-03 11:52:05.5482 Info ----------stock_reconciliation::Query for CSV----------
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:51:24
+2025-03-03 11:52:05.5482 Info ----------stock_reconciliation::Query for CSV Done----------
+2025-03-03 11:52:05.5482 Info ---------Collection data stock_reconciliation---------------
+2025-03-03 11:52:05.8967 Info Collect data found stock_reconciliation 1
+2025-03-03 11:52:05.8967 Info Converting stock_reconciliation_17_20250303115123.csv to csv...
+2025-03-03 11:52:05.8967 Info Convert stock_reconciliation_17_20250303115123.csv to csv done
+2025-03-03 11:52:05.8967 Info End Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: 25650bda290b40c6a0607a45a9a528d5. Duration 0 seconds
+2025-03-03 11:52:05.8967 Info =====================================================
+2025-03-03 11:52:05.9058 Info task stock_reconciliation Done
+2025-03-03 11:52:53.1253 Info Is Upload S3: True
+2025-03-03 11:52:57.0820 Info Call method: UploadCsvToS3Async
+2025-03-03 11:52:57.0820 Info Processing Upload next_gen/bv1/outbound/vendor/transaction_reconciliation transaction_reconciliation_17_20250303115123.zip to S3
+2025-03-03 11:52:58.2620 Error Error Upload to S3 src-export-misi-qa transaction_reconciliation_17_20250303115123.zip: User: arn:aws:iam::454418302049:user/src-s3-access-microsvc-dev is not authorized to perform: s3:PutObject on resource: "arn:aws:s3:::src-export-misi-qa/next_gen/bv1/outbound/vendor/transaction_reconciliation/transaction_reconciliation_17_20250303115123.zip" because no identity-based policy allows the s3:PutObject action.
+2025-03-03 11:52:58.2620 Info Process Upload transaction_reconciliation_17_20250303115123.zip to S3 Done
+2025-03-03 11:52:58.2620 Info Processing Upload next_gen/bv1/outbound/vendor_backup/transaction_reconciliation transaction_reconciliation_17_20250303115123.zip to S3
+2025-03-03 11:52:58.5770 Error Error Upload to S3 src-export-misi-qa transaction_reconciliation_17_20250303115123.zip: User: arn:aws:iam::454418302049:user/src-s3-access-microsvc-dev is not authorized to perform: s3:PutObject on resource: "arn:aws:s3:::src-export-misi-qa/next_gen/bv1/outbound/vendor_backup/transaction_reconciliation/transaction_reconciliation_17_20250303115123.zip" because no identity-based policy allows the s3:PutObject action.
+2025-03-03 11:52:58.5770 Info Process Upload transaction_reconciliation_17_20250303115123.zip to S3 Done
+2025-03-03 11:53:25.1076 Info delete temp file csv po_reconciliation_17_20250303115123.csv
+2025-03-03 11:53:26.5598 Info delete temp file csv receipt_reconciliation_17_20250303115123.csv
+2025-03-03 11:53:27.0750 Info delete temp file csv so_reconciliation_17_20250303115123.csv
+2025-03-03 11:53:28.8606 Info delete temp file csv stock_reconciliation_17_20250303115123.csv
+2025-03-03 11:53:35.5519 Info exec so_reconciliation_17_20250303115123.csv in 4.0036651 seconds
+2025-03-03 11:53:35.5519 Info exec po_reconciliation_17_20250303115123.csv in 6.0102584 seconds
+2025-03-03 11:53:35.5519 Info exec receipt_reconciliation_17_20250303115123.csv in 1.6481539 seconds
+2025-03-03 11:53:35.5519 Info exec stock_reconciliation_17_20250303115123.csv in 0.9972401 seconds
+2025-03-03 11:53:35.5519 Info exec transaction_reconciliation_17_20250303115123.zip in 129.4227985 seconds
+2025-03-03 11:56:38.9396 Info -------------------------------------Running parallel job for data transaction b436bf9a1aef4206ad198905353e4b39-------------------------------------
+2025-03-03 11:56:43.2984 Info task sales_order_reconciliation
+2025-03-03 11:56:43.3152 Error Logger file C:\args\BV1\Config\NLog_sales_order_reconciliation.config does not exist.
+2025-03-03 11:56:43.3152 Info Starting Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39 => sales_order_reconciliation
+2025-03-03 11:56:43.9747 Info ----------sales_order_reconciliation::Query for CSV----------
+2025-03-03 11:56:43.9903 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:43.9903 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:43.9903 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:43.9903 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:43.9903 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:44.0413 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:44.0413 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:44.0413 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:44.0413 Info ----------sales_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:56:44.0413 Info ---------Collection data sales_order_reconciliation---------------
+2025-03-03 11:56:46.6504 Info Collect data sales_order_reconciliation not found
+2025-03-03 11:56:46.6504 Info Converting so_reconciliation_17_20250303115637.csv to csv...
+2025-03-03 11:56:46.6504 Info Convert so_reconciliation_17_20250303115637.csv to csv done
+2025-03-03 11:56:46.6638 Info End Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39. Duration 3 seconds
+2025-03-03 11:56:46.6638 Info =====================================================
+2025-03-03 11:56:46.6638 Info task sales_order_reconciliation Done
+2025-03-03 11:56:46.6638 Info task purchase_order_reconciliation
+2025-03-03 11:56:46.6638 Error Logger file C:\args\BV1\Config\NLog_purchase_order_reconciliation.config does not exist.
+2025-03-03 11:56:46.6638 Info Starting Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39 => purchase_order_reconciliation
+2025-03-03 11:56:47.3205 Info ----------purchase_order_reconciliation::Query for CSV----------
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:47.3205 Info ----------purchase_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:56:47.3205 Info ---------Collection data purchase_order_reconciliation---------------
+2025-03-03 11:56:52.2024 Info Collect data found purchase_order_reconciliation 3
+2025-03-03 11:56:52.2035 Info Converting po_reconciliation_17_20250303115637.csv to csv...
+2025-03-03 11:56:52.2035 Info Convert po_reconciliation_17_20250303115637.csv to csv done
+2025-03-03 11:56:52.2035 Info End Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39. Duration 5 seconds
+2025-03-03 11:56:52.2035 Info =====================================================
+2025-03-03 11:56:52.2035 Info task purchase_order_reconciliation Done
+2025-03-03 11:56:52.2195 Info task receipt_reconciliation
+2025-03-03 11:56:52.2195 Error Logger file C:\args\BV1\Config\NLog_receipt_reconciliation.config does not exist.
+2025-03-03 11:56:52.2195 Info Starting Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39 => receipt_reconciliation
+2025-03-03 11:56:52.8837 Info ----------receipt_reconciliation::Query for CSV----------
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:52.8837 Info ----------receipt_reconciliation::Query for CSV Done----------
+2025-03-03 11:56:52.8994 Info ---------Collection data receipt_reconciliation---------------
+2025-03-03 11:56:53.6857 Info Collect data found receipt_reconciliation 2
+2025-03-03 11:56:53.6857 Info Converting receipt_reconciliation_17_20250303115637.csv to csv...
+2025-03-03 11:56:53.6857 Info Convert receipt_reconciliation_17_20250303115637.csv to csv done
+2025-03-03 11:56:53.6857 Info End Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39. Duration 1 seconds
+2025-03-03 11:56:53.6857 Info =====================================================
+2025-03-03 11:56:53.6857 Info task receipt_reconciliation Done
+2025-03-03 11:56:53.7007 Info task stock_reconciliation
+2025-03-03 11:56:53.7007 Error Logger file C:\args\BV1\Config\NLog_stock_reconciliation.config does not exist.
+2025-03-03 11:56:53.7007 Info Starting Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39 => stock_reconciliation
+2025-03-03 11:56:54.3673 Info ----------stock_reconciliation::Query for CSV----------
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:56:39
+2025-03-03 11:56:54.3673 Info ----------stock_reconciliation::Query for CSV Done----------
+2025-03-03 11:56:54.3673 Info ---------Collection data stock_reconciliation---------------
+2025-03-03 11:56:54.7214 Info Collect data found stock_reconciliation 1
+2025-03-03 11:56:54.7214 Info Converting stock_reconciliation_17_20250303115637.csv to csv...
+2025-03-03 11:56:54.7214 Info Convert stock_reconciliation_17_20250303115637.csv to csv done
+2025-03-03 11:56:54.7386 Info End Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: b436bf9a1aef4206ad198905353e4b39. Duration 1 seconds
+2025-03-03 11:56:54.7386 Info =====================================================
+2025-03-03 11:56:54.7386 Info task stock_reconciliation Done
+2025-03-03 11:57:21.7361 Info Is Upload S3: True
+2025-03-03 11:57:23.6476 Info Call method: UploadCsvToS3Async
+2025-03-03 11:57:23.6476 Info Processing Upload next_gen/bv1/outbound/vendor/transaction_reconciliation transaction_reconciliation_17_20250303115637.zip to S3
+2025-03-03 11:57:24.8283 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_reconciliation_17_20250303115637.zip Success.
+2025-03-03 11:57:24.8283 Info Process Upload transaction_reconciliation_17_20250303115637.zip to S3 Done
+2025-03-03 11:57:24.8283 Info Processing Upload next_gen/bv1/outbound/vendor_backup/transaction_reconciliation transaction_reconciliation_17_20250303115637.zip to S3
+2025-03-03 11:57:24.9637 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_reconciliation_17_20250303115637.zip Success.
+2025-03-03 11:57:24.9637 Info Process Upload transaction_reconciliation_17_20250303115637.zip to S3 Done
+2025-03-03 11:58:30.7960 Info -------------------------------------Running parallel job for data transaction db4ae06420164a3989b1b1af48b7fd82-------------------------------------
+2025-03-03 11:58:35.3955 Info task sales_order_reconciliation
+2025-03-03 11:58:35.4265 Error Logger file C:\args\BV1\Config\NLog_sales_order_reconciliation.config does not exist.
+2025-03-03 11:58:35.4265 Info Starting Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82 => sales_order_reconciliation
+2025-03-03 11:58:36.0647 Info ----------sales_order_reconciliation::Query for CSV----------
+2025-03-03 11:58:36.0647 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0647 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0647 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0812 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0812 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0812 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0812 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0948 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:36.0948 Info ----------sales_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:58:36.0948 Info ---------Collection data sales_order_reconciliation---------------
+2025-03-03 11:58:38.7290 Info Collect data sales_order_reconciliation not found
+2025-03-03 11:58:38.7290 Info Converting so_reconciliation_17_20250303115829.csv to csv...
+2025-03-03 11:58:38.7290 Info Convert so_reconciliation_17_20250303115829.csv to csv done
+2025-03-03 11:58:38.7290 Info End Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82. Duration 3 seconds
+2025-03-03 11:58:38.7290 Info =====================================================
+2025-03-03 11:58:38.7290 Info task sales_order_reconciliation Done
+2025-03-03 11:58:38.7290 Info task purchase_order_reconciliation
+2025-03-03 11:58:38.7290 Error Logger file C:\args\BV1\Config\NLog_purchase_order_reconciliation.config does not exist.
+2025-03-03 11:58:38.7290 Info Starting Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82 => purchase_order_reconciliation
+2025-03-03 11:58:39.3792 Info ----------purchase_order_reconciliation::Query for CSV----------
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3792 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:39.3942 Info ----------purchase_order_reconciliation::Query for CSV Done----------
+2025-03-03 11:58:39.3942 Info ---------Collection data purchase_order_reconciliation---------------
+2025-03-03 11:58:44.3713 Info Collect data found purchase_order_reconciliation 3
+2025-03-03 11:58:44.3877 Info Converting po_reconciliation_17_20250303115829.csv to csv...
+2025-03-03 11:58:44.3877 Info Convert po_reconciliation_17_20250303115829.csv to csv done
+2025-03-03 11:58:44.3974 Info End Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82. Duration 5 seconds
+2025-03-03 11:58:44.3974 Info =====================================================
+2025-03-03 11:58:44.3974 Info task purchase_order_reconciliation Done
+2025-03-03 11:58:44.3974 Info task receipt_reconciliation
+2025-03-03 11:58:44.3974 Error Logger file C:\args\BV1\Config\NLog_receipt_reconciliation.config does not exist.
+2025-03-03 11:58:44.3974 Info Starting Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82 => receipt_reconciliation
+2025-03-03 11:58:45.0412 Info ----------receipt_reconciliation::Query for CSV----------
+2025-03-03 11:58:45.0412 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0412 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0412 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0412 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0412 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0540 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0540 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0540 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:45.0540 Info ----------receipt_reconciliation::Query for CSV Done----------
+2025-03-03 11:58:45.0540 Info ---------Collection data receipt_reconciliation---------------
+2025-03-03 11:58:45.8703 Info Collect data found receipt_reconciliation 2
+2025-03-03 11:58:45.8703 Info Converting receipt_reconciliation_17_20250303115829.csv to csv...
+2025-03-03 11:58:45.8703 Info Convert receipt_reconciliation_17_20250303115829.csv to csv done
+2025-03-03 11:58:45.8703 Info End Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82. Duration 1 seconds
+2025-03-03 11:58:45.8745 Info =====================================================
+2025-03-03 11:58:45.8745 Info task receipt_reconciliation Done
+2025-03-03 11:58:45.8745 Info task stock_reconciliation
+2025-03-03 11:58:45.8745 Error Logger file C:\args\BV1\Config\NLog_stock_reconciliation.config does not exist.
+2025-03-03 11:58:45.8745 Info Starting Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82 => stock_reconciliation
+2025-03-03 11:58:46.5231 Info ----------stock_reconciliation::Query for CSV----------
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 11:58:30
+2025-03-03 11:58:46.5231 Info ----------stock_reconciliation::Query for CSV Done----------
+2025-03-03 11:58:46.5231 Info ---------Collection data stock_reconciliation---------------
+2025-03-03 11:58:46.8570 Info Collect data found stock_reconciliation 1
+2025-03-03 11:58:46.8570 Info Converting stock_reconciliation_17_20250303115829.csv to csv...
+2025-03-03 11:58:46.8675 Info Convert stock_reconciliation_17_20250303115829.csv to csv done
+2025-03-03 11:58:46.8675 Info End Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: db4ae06420164a3989b1b1af48b7fd82. Duration 0 seconds
+2025-03-03 11:58:46.8675 Info =====================================================
+2025-03-03 11:58:46.8675 Info task stock_reconciliation Done
+2025-03-03 11:58:49.2877 Info Is Upload S3: True
+2025-03-03 11:58:49.2877 Info Call method: UploadCsvToS3Async
+2025-03-03 11:58:49.2877 Info Processing Upload next_gen/bv1/outbound/vendor/transaction_reconciliation transaction_reconciliation_17_20250303115829.zip to S3
+2025-03-03 11:58:50.2530 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_reconciliation_17_20250303115829.zip Success.
+2025-03-03 11:58:50.2530 Info Process Upload transaction_reconciliation_17_20250303115829.zip to S3 Done
+2025-03-03 11:58:50.2530 Info Processing Upload next_gen/bv1/outbound/vendor_backup/transaction_reconciliation transaction_reconciliation_17_20250303115829.zip to S3
+2025-03-03 11:58:50.3861 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_reconciliation_17_20250303115829.zip Success.
+2025-03-03 11:58:50.3861 Info Process Upload transaction_reconciliation_17_20250303115829.zip to S3 Done
+2025-03-03 11:58:50.3861 Info delete temp file csv po_reconciliation_17_20250303115829.csv
+2025-03-03 11:58:50.3861 Info delete temp file csv receipt_reconciliation_17_20250303115829.csv
+2025-03-03 11:58:50.3861 Info delete temp file csv so_reconciliation_17_20250303115829.csv
+2025-03-03 11:58:50.3861 Info delete temp file csv stock_reconciliation_17_20250303115829.csv
+2025-03-03 11:58:50.3861 Info exec so_reconciliation_17_20250303115829.csv in 3.3012895 seconds
+2025-03-03 11:58:50.3861 Info exec po_reconciliation_17_20250303115829.csv in 5.6644009 seconds
+2025-03-03 11:58:50.3861 Info exec receipt_reconciliation_17_20250303115829.csv in 1.4676497 seconds
+2025-03-03 11:58:50.3861 Info exec stock_reconciliation_17_20250303115829.csv in 0.9891197 seconds
+2025-03-03 11:58:50.3861 Info exec transaction_reconciliation_17_20250303115829.zip in 19.5428476 seconds
+2025-03-03 11:58:52.3170 Info job data transaction. data found
+2025-03-03 11:58:52.3170 Info purchase_order_reconciliation total data : 3
+2025-03-03 11:58:52.3170 Info receipt_reconciliation total data : 2
+2025-03-03 11:58:52.3170 Info stock_reconciliation total data : 1
+2025-03-03 11:58:52.3170 Error Job Error
+2025-03-03 11:58:52.3170 Error --
+2025-03-03 11:58:52.3170 Error Job Error End
+2025-03-03 11:58:52.3170 Info -------------------------------------Running parallel job for data transaction db4ae06420164a3989b1b1af48b7fd82 done. total duration 21 seconds-------------------------------------
+2025-03-03 12:01:00.9877 Info -------------------------------------Running parallel job for data transaction 63b1f59af5e64cbcaed7457fd27e8781-------------------------------------
+2025-03-03 12:01:17.7719 Info task sales_order_reconciliation
+2025-03-03 12:01:17.8036 Error Logger file C:\args\BV1\Config\NLog_sales_order_reconciliation.config does not exist.
+2025-03-03 12:01:17.8036 Info Starting Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781 => sales_order_reconciliation
+2025-03-03 12:01:18.4521 Info ----------sales_order_reconciliation::Query for CSV----------
+2025-03-03 12:01:18.4521 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4628 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4628 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4628 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4628 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4628 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4768 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4768 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:18.4768 Info ----------sales_order_reconciliation::Query for CSV Done----------
+2025-03-03 12:01:18.4768 Info ---------Collection data sales_order_reconciliation---------------
+2025-03-03 12:01:21.1242 Info Collect data sales_order_reconciliation not found
+2025-03-03 12:01:21.1252 Info Converting so_reconciliation_17_20250303120058.csv to csv...
+2025-03-03 12:01:21.1252 Info Convert so_reconciliation_17_20250303120058.csv to csv done
+2025-03-03 12:01:21.1449 Info End Job BV1-TRANSACTION_RECONCILIATION - sales_order_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781. Duration 3 seconds
+2025-03-03 12:01:21.1449 Info =====================================================
+2025-03-03 12:01:21.1449 Info task sales_order_reconciliation Done
+2025-03-03 12:01:21.1449 Info task purchase_order_reconciliation
+2025-03-03 12:01:21.1449 Error Logger file C:\args\BV1\Config\NLog_purchase_order_reconciliation.config does not exist.
+2025-03-03 12:01:21.1449 Info Starting Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781 => purchase_order_reconciliation
+2025-03-03 12:01:21.7990 Info ----------purchase_order_reconciliation::Query for CSV----------
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:21.7990 Info ----------purchase_order_reconciliation::Query for CSV Done----------
+2025-03-03 12:01:21.7990 Info ---------Collection data purchase_order_reconciliation---------------
+2025-03-03 12:01:27.5274 Info Collect data found purchase_order_reconciliation 3
+2025-03-03 12:01:27.5274 Info Converting po_reconciliation_17_20250303120058.csv to csv...
+2025-03-03 12:01:27.5274 Info Convert po_reconciliation_17_20250303120058.csv to csv done
+2025-03-03 12:01:27.5274 Info End Job BV1-TRANSACTION_RECONCILIATION - purchase_order_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781. Duration 6 seconds
+2025-03-03 12:01:27.5274 Info =====================================================
+2025-03-03 12:01:27.5439 Info task purchase_order_reconciliation Done
+2025-03-03 12:01:27.5439 Info task receipt_reconciliation
+2025-03-03 12:01:27.5439 Error Logger file C:\args\BV1\Config\NLog_receipt_reconciliation.config does not exist.
+2025-03-03 12:01:27.5439 Info Starting Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781 => receipt_reconciliation
+2025-03-03 12:01:28.1944 Info ----------receipt_reconciliation::Query for CSV----------
+2025-03-03 12:01:28.2070 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2070 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2070 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2070 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2070 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2070 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2189 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2189 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:28.2189 Info ----------receipt_reconciliation::Query for CSV Done----------
+2025-03-03 12:01:28.2189 Info ---------Collection data receipt_reconciliation---------------
+2025-03-03 12:01:29.2716 Info Collect data found receipt_reconciliation 2
+2025-03-03 12:01:29.2716 Info Converting receipt_reconciliation_17_20250303120058.csv to csv...
+2025-03-03 12:01:29.2716 Info Convert receipt_reconciliation_17_20250303120058.csv to csv done
+2025-03-03 12:01:29.2815 Info End Job BV1-TRANSACTION_RECONCILIATION - receipt_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781. Duration 1 seconds
+2025-03-03 12:01:29.2815 Info =====================================================
+2025-03-03 12:01:29.2815 Info task receipt_reconciliation Done
+2025-03-03 12:01:29.2815 Info task stock_reconciliation
+2025-03-03 12:01:29.2815 Error Logger file C:\args\BV1\Config\NLog_stock_reconciliation.config does not exist.
+2025-03-03 12:01:29.2815 Info Starting Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781 => stock_reconciliation
+2025-03-03 12:01:29.9276 Info ----------stock_reconciliation::Query for CSV----------
+2025-03-03 12:01:29.9276 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9276 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9276 Info Query from The database : SMSIndonesia_KOE_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9276 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9276 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9381 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9381 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9381 Info Query from The database : SMSIndonesia_SUB_PRD is processing. Filter Date Start:2025-02-01 00:00:00, Filter Date End:2025-03-03 12:01:01
+2025-03-03 12:01:29.9381 Info ----------stock_reconciliation::Query for CSV Done----------
+2025-03-03 12:01:29.9381 Info ---------Collection data stock_reconciliation---------------
+2025-03-03 12:01:30.2760 Info Collect data found stock_reconciliation 1
+2025-03-03 12:01:30.2760 Info Converting stock_reconciliation_17_20250303120058.csv to csv...
+2025-03-03 12:01:30.2760 Info Convert stock_reconciliation_17_20250303120058.csv to csv done
+2025-03-03 12:01:30.2760 Info End Job BV1-TRANSACTION_RECONCILIATION - stock_reconciliation JobId: 63b1f59af5e64cbcaed7457fd27e8781. Duration 0 seconds
+2025-03-03 12:01:30.2760 Info =====================================================
+2025-03-03 12:01:30.2760 Info task stock_reconciliation Done
+2025-03-03 12:01:33.7482 Info Is Upload S3: True
+2025-03-03 12:01:35.9968 Info Call method: UploadCsvToS3Async
+2025-03-03 12:01:56.6509 Info Processing Upload next_gen/bv1/outbound/vendor/transaction_reconciliation transaction_reconciliation_17_20250303120058.zip to S3
+2025-03-03 12:02:14.3709 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_reconciliation_17_20250303120058.zip Success.
+2025-03-03 12:02:19.9180 Info Process Upload transaction_reconciliation_17_20250303120058.zip to S3 Done
+2025-03-03 12:02:23.1044 Info Processing Upload next_gen/bv1/outbound/vendor_backup/transaction_reconciliation transaction_reconciliation_17_20250303120058.zip to S3
+2025-03-03 12:02:24.7079 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_reconciliation_17_20250303120058.zip Success.
+2025-03-03 12:02:28.0171 Info Process Upload transaction_reconciliation_17_20250303120058.zip to S3 Done

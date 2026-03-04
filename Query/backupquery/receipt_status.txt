@@ -1,0 +1,9 @@
+SELECT
+	rtrim(r.ReceiptCode) receipt_code,
+	rtrim(r.ReceiptLegalNumber) receipt_legal_number,
+	rtrim(r.ReceiptState) status,
+	CONVERT(varchar,r.ReceiptModDate,120) updated_at
+from
+	dbo.Receipt r with (nolock)
+WHERE
+	r.ReceiptModDate > '$$FILTER_DATE$$'

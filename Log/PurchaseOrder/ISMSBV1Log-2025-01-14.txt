@@ -1,0 +1,18 @@
+2025-01-14 11:41:57.5541 Info Starting Job BV1-TRANSACTION - purchase_order JobId: 7f23cb34376742f29817e23dcf57065a => purchase_order
+2025-01-14 11:41:58.1825 Info ----------purchase_order::Query for CSV----------
+2025-01-14 11:41:58.1825 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:38:12
+2025-01-14 11:41:58.1825 Info ----------purchase_order::Query for CSV Done----------
+2025-01-14 11:41:58.1825 Info ---------Collection data purchase_order---------------
+2025-01-14 11:41:59.0351 Info Collect data found purchase_order 1
+2025-01-14 11:41:59.0351 Info Converting po_9438_20250114113812.csv to csv...
+2025-01-14 11:41:59.0351 Info Convert po_9438_20250114113812.csv to csv done
+2025-01-14 11:47:30.4108 Info Starting Job BV1-TRANSACTION - purchase_order JobId: e0daa8f987624dbd8f2f7d7add92c8c0 => purchase_order
+2025-01-14 11:47:31.0261 Info ----------purchase_order::Query for CSV----------
+2025-01-14 11:47:31.0261 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:47:16
+2025-01-14 11:47:31.0261 Info ----------purchase_order::Query for CSV Done----------
+2025-01-14 11:47:31.0261 Info ---------Collection data purchase_order---------------
+2025-01-14 11:47:31.7466 Info Collect data found purchase_order 1
+2025-01-14 11:47:31.7466 Info Converting po_9438_20250114114716.csv to csv...
+2025-01-14 11:47:31.7533 Info Convert po_9438_20250114114716.csv to csv done
+2025-01-14 11:47:31.7533 Info End Job BV1-TRANSACTION - purchase_order JobId: e0daa8f987624dbd8f2f7d7add92c8c0. Duration 1 seconds
+2025-01-14 11:47:31.7533 Info =====================================================

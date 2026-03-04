@@ -1,0 +1,51 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, 1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+ 
+
+;WITH IncompleteLogs AS (
+	SELECT transaction_code, max(last_updated_at) last_updated_at
+	FROM
+		ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE
+		transaction_type IN ('movement', 'movementproduct')
+		and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY
+		transaction_code,transaction_type
+	HAVING
+	COUNT(transaction_type) >= 2
+),
+LatestTransactions as (
+	select 
+	movement_code,sales_order_code,customer_code,plant_code,movement_type_code,courier,CONVERT(VARCHAR,movement_date,120) movement_date,movement_status,cancellation_reason,CONVERT(VARCHAR,updated_at,120) updated_at,
+    so.SalesOrderModDate
+	from ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob ismlj
+    INNER JOIN SalesOrder so On so.SalesOrderCode = ismlj.sales_order_code
+    LEFT JOIN IncompleteLogs ilog ON ilog.transaction_code = ismlj.movement_code
+    where 
+    (
+    	ilog.transaction_code IS NULL
+		OR (
+			NOT EXISTS (
+				SELECT 	1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log
+				and log.transaction_code = ismlj.movement_code AND log.transaction_type IN ('movement', 'movementproduct')
+			)
+			OR ilog.last_updated_at < ismlj.updated_at
+		)
+    ) 
+    AND
+	ISNULL(ismlj.plant_code,'') <> ''
+	and isnull(ismlj.movement_type_code,'') <> ''
+    AND(ISNULL(ismlj.sales_order_code,'') <> '' 
+    AND ISNULL(ismlj.purchase_order_code,'') = '')
+    AND ((ismlj.updated_at BETWEEN @startjob AND @endjob) OR (so.SalesOrderModDate BETWEEN @startjob AND @endjob))
+)
+select * from LatestTransactions

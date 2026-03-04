@@ -1,0 +1,6 @@
+DECLARE @RetentionDays int = 90;
+BEGIN
+	
+	DELETE FROM iSMSBV1_Logger where DATEDIFF(DAY,startjob_date,GETDATE()) > @RetentionDays
+	Delete from iSMSBV1_LoggerActivity where DATEDIFF(DAY,activity_startdate,GETDATE()) > @RetentionDays
+END

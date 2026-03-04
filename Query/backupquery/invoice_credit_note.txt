@@ -1,0 +1,39 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) = '1753')
+BEGIN
+	SET
+	@endjob = NULL
+END
+SELECT
+	rtrim(i.InvoiceCode) as invoice_code,
+	rtrim(CreditNote.CreditNoteCode) as credit_note_code,
+	rtrim(CreditNoteInvoice.CreditNoteInvoiceAmountDocCur) as allocated_amount,
+	CONVERT(VARCHAR,
+	CreditNoteInvoice.CreditNoteInvoiceModDate,
+	120) as updated_at
+FROM
+	CreditNote WITH (nolock)
+INNER JOIN
+  CreditNoteInvoice WITH (NOLOCK) ON
+	CreditNote.CreditNoteId = CreditNoteInvoice.CreditNoteInvoice_CreditNoteId
+INNER JOIN Invoice i WITH (NOLOCK) on
+	i.InvoiceId = creditnoteinvoice.CreditNoteInvoice_InvoiceId
+INNER JOIN PurchaseOrder po WITH (NOLOCK) on
+	po.PurchaseOrderId = CreditNote.CreditNote_PurchaseOrderId
+WHERE
+	(
+		(RTRIM(po.PurchaseOrderStatus) = 'E' AND RTRIM(CreditNote.CreditNoteStatus) = 'I') 	OR
+		(RTRIM(po.PurchaseOrderStatus) = 'X' AND RTRIM(CreditNote.CreditNoteStatus) in ('X')) OR
+		RTRIM(po.PurchaseOrderStatus) = 'C'
+	)  
+	AND (
+			(CreditNoteInvoice.CreditNoteInvoiceModDate > @startjob AND (@endjob IS NULL OR CreditNoteInvoice.CreditNoteInvoiceModDate <= @endjob )) OR
+			(CreditNote.CreditNoteModDate > @startjob AND (@endjob IS NULL OR CreditNote.CreditNoteModDate <= @endjob )) OR
+			(i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob ))
+		)
+	AND LEFT(CreditNote.CreditNoteLegalNumber  ,1) in ('B','C','O') 
+order by
+	CreditNote.CreditNoteCode desc;

@@ -1,0 +1,8 @@
+2024-11-12 12:02:14.1737 Info Read File data_update_moddate.csv
+2024-11-12 12:03:03.2927 Info Read File data_update_moddate.csv
+2024-11-12 12:03:32.3007 Info Read File data_update_moddate.csv
+2024-11-12 12:05:21.9530 Info Read File data_update_moddate.csv
+2024-11-12 12:05:22.3541 Info STARTING JOB UPDATE AREA : SRG
+2024-11-12 12:05:22.6834 Info Update SALESORDER set salesordermoddate ='2024-11-12 12:05:22' where salesordercode = 'SRG4726754'
+2024-11-12 12:05:22.6834 Info Update PurchaseOrder set purchaseordermoddate ='2024-11-12 12:05:22' where purchaseordercode = 'SRG0316260'
+2024-11-12 12:05:29.4797 Info JOB UPDATE AREA : SRG DONE

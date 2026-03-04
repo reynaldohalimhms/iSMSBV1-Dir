@@ -1,0 +1,56 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+;
+WITH IncompleteLogs AS (
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('invoice', 'invoiceproduct') and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+),
+LatestTransactions AS (
+	SELECT i.InvoiceCode, i.InvoiceLegalNumber, i.InvoiceIssueDate, i.InvoiceDueDate, i.InvoiceNetAmountDocCur, i.InvoiceStatus,
+           i.InvoiceModDate, i.Invoice_SalesOrderId, i.Invoice_PriceListId,i.Invoice_CancellationReasonId,
+           so.SalesOrderCode, so.SalesOrderId, so.SalesOrder_SalesTypeId, so.SalesOrder_CustomerId,so.SalesOrderModDate
+		FROM Invoice i 
+		INNER JOIN SalesOrder so ON i.Invoice_SalesOrderId = so.SalesOrderId 
+		INNER JOIN IncompleteLogs ilog on ilog.transaction_code = i.InvoiceCode
+		WHERE 
+		(
+	    	ilog.transaction_code IS NULL
+			OR (NOT EXISTS ( SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+			and log.transaction_code = i.InvoiceCode AND log.transaction_type IN ('invoice', 'invoiceproduct')	
+			)
+			OR ilog.last_updated_at < i.InvoiceModDate)
+    	)
+    	AND
+		(i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)) 
+		AND LEFT(i.InvoiceLegalNumber, 1) IN ('B', 'C', 'O')
+		AND (
+			(so.SalesOrderStatus = 'E' AND i.InvoiceStatus = 'I') OR
+			(so.SalesOrderStatus = 'S' AND i.InvoiceStatus = 'O') OR
+			(so.SalesOrderStatus = 'I' AND i.InvoiceStatus = 'I') OR
+			(so.SalesOrderStatus = 'C' OR (so.SalesOrderStatus = 'X' AND i.InvoiceStatus = 'X'))
+		)
+)
+SELECT 
+	RTRIM(CteInvoice.SalesOrderCode) AS sales_order_code, 
+	rtrim(CteInvoice.InvoiceCode) AS invoice_code, 
+	rtrim(Product.ProductCode) as product_code, 
+	rtrim(SalesOrderProduct.SalesOrderProductQuantity) as sales_order_quantity,
+	rtrim(SalesOrderProduct.SalesOrderProductNetAmountDocCur) as net_amount,
+	CONVERT(VARCHAR,SalesOrderProduct.SalesOrderProductModDate ,120) as updated_at
+	FROM     
+	ProductConversionRule WITH (nolock) 
+	INNER JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 
+	INNER JOIN SalesOrderProduct ON ProductConversionRule.ProductConversionRuleId = SalesOrderProduct.SalesOrderProduct_ProductConversionRuleId 
+	INNER JOIN LatestTransactions CteInvoice ON SalesOrderProduct.SalesOrderProduct_SalesOrderId = CteInvoice.SalesOrderId

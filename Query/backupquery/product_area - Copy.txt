@@ -1,0 +1,16 @@
+SELECT
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(substring(db_name(), 14, 3)) as area_code,
+	CONVERT(VARCHAR,productmoddate,	120) as updated_at
+FROM
+	Product
+INNER JOIN ProductManufacturer ON
+	Product.Product_ProductManufacturerId = ProductManufacturer.ProductManufacturerId
+INNER JOIN ProductSubFamily ON
+	Product.Product_ProductSubFamilyId = ProductSubFamily.ProductSubFamilyId
+INNER JOIN ProductFamily ON
+	Product.Product_ProductFamilyId = ProductFamily.ProductFamilyId
+where ProductManufacturercode = 'SCL'
+	and ProductHHSaleable  = 1
+order by
+	ProductCode;

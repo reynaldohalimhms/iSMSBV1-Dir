@@ -1,0 +1,21 @@
+
+SELECT  top(10)      rtrim(Customer.CustomerCode) as customer_code,  rtrim(Customer.CustomerName) as customer_name,  rtrim(Customer.CustomerRegisteredName) as customer_registered_name,  rtrim(CustomerType.CustomerTypeCode) as customer_type_code,  rtrim(InternalClassificationLevel.InternalClassificationLevelCode) as customer_classification_code, 
+                          rtrim(TradeCategory.TradeCategoryCode) as trade_category_code,  rtrim(Customer.CustomerBankAccountName1) as customer_bank_account_name,  rtrim(Customer.CustomerBankAccountNumber1) as customer_bank_account_number,  rtrim(Customer.CustomerPreOrder) as customer_is_preorder,  rtrim(Customer.CustomerIsCreditCustomer) as customer_is_credit, 
+                          '' as contact_name, rtrim(rtrim(Address.AddressLine01) + ' ' + rtrim(Address.AddressLine02) + ' ' +  rtrim(Address.AddressLine03)) as customer_address, rtrim(Address.AddressCity) as customer_address_city, rtrim(Address.AddressGeographicalX) as geographical_x, rtrim(Address.AddressGeographicalY) as geographical_y, rtrim(GeoTreeArea.GeoTreeAreaCode) as territory_code, 
+                          rtrim(GeoTreeArea_1.GeoTreeAreaCode) AS district_code,  rtrim(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,  rtrim(GeoTreeArea_3.GeoTreeAreaCode) AS area_code,  rtrim(PriceCategoryType.PriceCategoryTypeCode) as sales_price_category_type_code, 
+                          rtrim(PriceCategoryType_1.PriceCategoryTypeCode)  as purchase_price_category_type_code
+FROM            CustomerAddress INNER JOIN
+                         Customer INNER JOIN
+                         CustomerType ON Customer.Customer_CustomerTypeId = CustomerType.CustomerTypeId INNER JOIN
+                         TradeCategory ON Customer.Customer_TradeCategoryId = TradeCategory.TradeCategoryId ON CustomerAddress.CustomerAddress_CustomerId = Customer.CustomerId INNER JOIN
+                         Address ON CustomerAddress.CustomerAddress_AddressId = Address.AddressId INNER JOIN
+                         CustomerGeoTreeArea ON Customer.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId INNER JOIN
+                         GeoTree ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId INNER JOIN
+                         GeoTreeArea ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId INNER JOIN
+                         GeoTreeArea AS GeoTreeArea_1 ON GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId INNER JOIN
+                         GeoTreeArea AS GeoTreeArea_2 ON GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId INNER JOIN
+                         GeoTreeArea AS GeoTreeArea_3 ON GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId INNER JOIN
+                         PriceCategoryType ON Customer.Customer_PriceCategoryTypeId = PriceCategoryType.PriceCategoryTypeId INNER JOIN
+                         PriceCategoryType AS PriceCategoryType_1 ON Customer.CustomerPurchase_PriceCategoryTypeId = PriceCategoryType_1.PriceCategoryTypeId LEFT OUTER JOIN
+                         InternalClassificationLevel ON Customer.Customer_InternalClassificationLevelId = InternalClassificationLevel.InternalClassificationLevelId
+WHERE        (Customer.CustomerStatus = 'A') AND (CustomerAddress.CustomerAddressCode = 'MAIN') AND (GeoTree.GeoTreeCode = 'SALESTREE')

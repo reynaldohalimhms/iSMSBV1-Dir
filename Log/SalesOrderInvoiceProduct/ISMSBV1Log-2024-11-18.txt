@@ -1,0 +1,16 @@
+2024-11-18 18:09:27.7090 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 30a58e1cd2c14a6faef5c06f2b05151d => sales_order_invoice_product
+2024-11-18 18:10:40.2843 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 748082e3ec644d7d9a3782d18274ab41 => sales_order_invoice_product
+2024-11-18 18:20:23.2845 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 1e5807ed3fb845928a26b0fa00a24689 => sales_order_invoice_product
+2024-11-18 18:20:23.2845 Info ----------Query for CSV Done----------
+2024-11-18 18:20:23.2845 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:20:23.2845 Info Filter Date Start:2024-10-19 18:20:16, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:20:23.2845 Info Collection data...
+2024-11-18 18:20:23.2845 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:20:23.2845 Info Filter Date Start:2024-10-19 18:20:16, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:24:11.9587 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 866ad0315de54413853eab26bc24cf2e => sales_order_invoice_product
+2024-11-18 18:27:32.4582 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 1a47e11744fd447f8b4db1d53da84141 => sales_order_invoice_product
+2024-11-18 18:46:03.4356 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 986c2432d147423e95df3a7de39a4d00 => sales_order_invoice_product
+2024-11-18 18:46:03.4356 Info -----Process sales_order_movement------
+2024-11-18 19:25:46.7590 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b => sales_order_invoice_product
+2024-11-18 19:32:10.9603 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74 => sales_order_invoice_product
+2024-11-18 20:48:25.4715 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: b2ce716a37f74ddf929684538c754e80 => sales_order_invoice_product

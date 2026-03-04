@@ -1,0 +1,120 @@
+2025-08-25 15:20:36.8740 Info Starting Job BV1-PICKUP - pickup_so JobId: 3dbec58ffbb549bda4594fce7493aeb8 => pickup_so
+2025-08-25 15:20:37.5279 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:20:37.5279 Info Query from The database : SMSIndonesia_BDG_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5279 Info Query from The database : SMSIndonesia_BDJ_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5279 Info Query from The database : SMSIndonesia_BDW_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5410 Info Query from The database : SMSIndonesia_BJW_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5410 Info Query from The database : SMSIndonesia_JI1_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5410 Info Query from The database : SMSIndonesia_JKB_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5576 Info Query from The database : SMSIndonesia_JOG_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5576 Info Query from The database : SMSIndonesia_JOW_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5576 Info Query from The database : SMSIndonesia_MAK_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5782 Info Query from The database : SMSIndonesia_MDN_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5782 Info Query from The database : SMSIndonesia_MEW_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5782 Info Query from The database : SMSIndonesia_MNW_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5937 Info Query from The database : SMSIndonesia_PLM_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5937 Info Query from The database : SMSIndonesia_PLW_DEV is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.5937 Info Query from The database : SMSIndonesia_SBW_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.6088 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:20:29
+2025-08-25 15:20:37.6088 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:20:37.6088 Info ---------Collection data pickup_so---------------
+2025-08-25 15:22:19.4868 Info Collect data found pickup_so 182869
+2025-08-25 15:22:19.4868 Info Converting so_2_20250825152028.csv to csv...
+2025-08-25 15:22:20.7992 Info Convert so_2_20250825152028.csv to csv done
+2025-08-25 15:22:21.8349 Info End Job BV1-PICKUP - pickup_so JobId: 3dbec58ffbb549bda4594fce7493aeb8. Duration 104 seconds
+2025-08-25 15:22:21.8349 Info =====================================================
+2025-08-25 15:23:23.9839 Info Starting Job BV1-PICKUP - pickup_so JobId: f606b1f92dfb47f3ad43fc47eceb2134 => pickup_so
+2025-08-25 15:23:24.6991 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:23:24.6991 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:23:01
+2025-08-25 15:23:24.6991 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:23:24.6991 Info ---------Collection data pickup_so---------------
+2025-08-25 15:24:09.6727 Info Collect data found pickup_so 23422
+2025-08-25 15:24:09.6861 Info Converting so_2_20250825152300.csv to csv...
+2025-08-25 15:24:09.9717 Info Convert so_2_20250825152300.csv to csv done
+2025-08-25 15:24:10.1969 Info End Job BV1-PICKUP - pickup_so JobId: f606b1f92dfb47f3ad43fc47eceb2134. Duration 46 seconds
+2025-08-25 15:24:10.2029 Info =====================================================
+2025-08-25 15:31:31.4409 Info Starting Job BV1-PICKUP - pickup_so JobId: 5edea2b37d644451a023f726e7287050 => pickup_so
+2025-08-25 15:31:32.1941 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:31:32.1941 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:31:24
+2025-08-25 15:31:32.1941 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:31:32.2032 Info ---------Collection data pickup_so---------------
+2025-08-25 15:32:07.8292 Info Collect data found pickup_so 23421
+2025-08-25 15:32:07.8398 Info Converting so_2_20250825153123.csv to csv...
+2025-08-25 15:32:08.1418 Info Convert so_2_20250825153123.csv to csv done
+2025-08-25 15:32:08.4014 Info End Job BV1-PICKUP - pickup_so JobId: 5edea2b37d644451a023f726e7287050. Duration 36 seconds
+2025-08-25 15:32:08.4014 Info =====================================================
+2025-08-25 15:41:06.4332 Info Starting Job BV1-PICKUP - pickup_so JobId: 86d76a4a86d8481aaade4179e6d72550 => pickup_so
+2025-08-25 15:41:07.1195 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:41:07.1195 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-08-25 15:40:58
+2025-08-25 15:41:07.1195 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:41:07.1362 Info ---------Collection data pickup_so---------------
+2025-08-25 15:44:54.8370 Info Starting Job BV1-PICKUP - pickup_so JobId: 6d72390a1a2a42bc999eabd90a1d6670 => pickup_so
+2025-08-25 15:44:55.5594 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:44:55.5594 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:44:48
+2025-08-25 15:44:55.5594 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:44:55.5594 Info ---------Collection data pickup_so---------------
+2025-08-25 15:45:01.4744 Info Collect data found pickup_so 6
+2025-08-25 15:45:01.4744 Info Converting so_2_20250825154447.csv to csv...
+2025-08-25 15:45:01.4982 Info Convert so_2_20250825154447.csv to csv done
+2025-08-25 15:45:01.5304 Info End Job BV1-PICKUP - pickup_so JobId: 6d72390a1a2a42bc999eabd90a1d6670. Duration 6 seconds
+2025-08-25 15:45:01.5304 Info =====================================================
+2025-08-25 15:49:09.5751 Info Starting Job BV1-PICKUP - pickup_so JobId: 242108dbd7c24c6c8d8bfcf7d7d23d8d => pickup_so
+2025-08-25 15:49:10.2747 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:49:10.2910 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:49:05
+2025-08-25 15:49:10.2955 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:49:10.2955 Info ---------Collection data pickup_so---------------
+2025-08-25 15:49:15.0869 Info Collect data found pickup_so 6
+2025-08-25 15:49:15.0975 Info Converting so_2_20250825154905.csv to csv...
+2025-08-25 15:49:15.1042 Info Convert so_2_20250825154905.csv to csv done
+2025-08-25 15:49:15.1458 Info End Job BV1-PICKUP - pickup_so JobId: 242108dbd7c24c6c8d8bfcf7d7d23d8d. Duration 5 seconds
+2025-08-25 15:49:15.1520 Info =====================================================
+2025-08-25 15:52:27.6856 Info Starting Job BV1-PICKUP - pickup_so JobId: 7dd8011c127646418a17b3169f1b366f => pickup_so
+2025-08-25 15:52:28.3154 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:52:28.3253 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:52:24
+2025-08-25 15:52:28.3253 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:52:28.3253 Info ---------Collection data pickup_so---------------
+2025-08-25 15:52:33.2460 Info Collect data found pickup_so 6
+2025-08-25 15:52:33.2460 Info Converting so_2_20250825155224.csv to csv...
+2025-08-25 15:52:33.2460 Info Convert so_2_20250825155224.csv to csv done
+2025-08-25 15:52:33.2460 Info End Job BV1-PICKUP - pickup_so JobId: 7dd8011c127646418a17b3169f1b366f. Duration 5 seconds
+2025-08-25 15:52:33.2460 Info =====================================================
+2025-08-25 15:59:33.9864 Info Starting Job BV1-PICKUP - pickup_so JobId: a6b575ed5a1b4ba8946971cf61170767 => pickup_so
+2025-08-25 15:59:34.6644 Info ----------pickup_so::Query for CSV----------
+2025-08-25 15:59:34.6644 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:59:30
+2025-08-25 15:59:34.6644 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 15:59:34.6729 Info ---------Collection data pickup_so---------------
+2025-08-25 15:59:39.6835 Info Collect data found pickup_so 6
+2025-08-25 15:59:39.6835 Info Converting so_2_20250825155929.csv to csv...
+2025-08-25 15:59:39.6835 Info Convert so_2_20250825155929.csv to csv done
+2025-08-25 15:59:39.7251 Info End Job BV1-PICKUP - pickup_so JobId: a6b575ed5a1b4ba8946971cf61170767. Duration 5 seconds
+2025-08-25 15:59:39.7251 Info =====================================================
+2025-08-25 16:07:25.9103 Info Starting Job BV1-PICKUP - pickup_so JobId: c2e3eb77ae364c9487230ea3672dac64 => pickup_so
+2025-08-25 16:07:26.5638 Info ----------pickup_so::Query for CSV----------
+2025-08-25 16:07:26.5638 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:07:21
+2025-08-25 16:07:26.5638 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 16:07:26.5733 Info ---------Collection data pickup_so---------------
+2025-08-25 16:07:31.0804 Info Collect data found pickup_so 6
+2025-08-25 16:07:31.0804 Info Converting so_2_20250825160721.csv to csv...
+2025-08-25 16:07:31.0960 Info Convert so_2_20250825160721.csv to csv done
+2025-08-25 16:07:31.1314 Info End Job BV1-PICKUP - pickup_so JobId: c2e3eb77ae364c9487230ea3672dac64. Duration 5 seconds
+2025-08-25 16:07:31.1314 Info =====================================================
+2025-08-25 16:16:08.5193 Info Starting Job BV1-PICKUP - pickup_so JobId: c9545c6f5a794bd78c6a07179ff54482 => pickup_so
+2025-08-25 16:16:09.7708 Info ----------pickup_so::Query for CSV----------
+2025-08-25 16:16:09.7708 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:16:03
+2025-08-25 16:16:09.7708 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 16:16:09.7841 Info ---------Collection data pickup_so---------------
+2025-08-25 16:16:14.4458 Info Collect data found pickup_so 8
+2025-08-25 16:16:14.4495 Info Converting so_2_20250825161603.csv to csv...
+2025-08-25 16:16:14.4495 Info Convert so_2_20250825161603.csv to csv done
+2025-08-25 16:16:14.4648 Info End Job BV1-PICKUP - pickup_so JobId: c9545c6f5a794bd78c6a07179ff54482. Duration 5 seconds
+2025-08-25 16:16:14.4648 Info =====================================================
+2025-08-25 16:18:27.5500 Info Starting Job BV1-PICKUP - pickup_so JobId: 26d8b2feda47489f929d89cb5b1d3ba5 => pickup_so
+2025-08-25 16:18:28.2137 Info ----------pickup_so::Query for CSV----------
+2025-08-25 16:18:28.2137 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:18:23
+2025-08-25 16:18:28.2137 Info ----------pickup_so::Query for CSV Done----------
+2025-08-25 16:18:28.2137 Info ---------Collection data pickup_so---------------
+2025-08-25 16:18:33.2147 Info Collect data found pickup_so 8
+2025-08-25 16:18:33.2147 Info Converting so_2_20250825161823.csv to csv...
+2025-08-25 16:18:33.2147 Info Convert so_2_20250825161823.csv to csv done
+2025-08-25 16:18:33.2542 Info End Job BV1-PICKUP - pickup_so JobId: 26d8b2feda47489f929d89cb5b1d3ba5. Duration 5 seconds
+2025-08-25 16:18:33.2542 Info =====================================================

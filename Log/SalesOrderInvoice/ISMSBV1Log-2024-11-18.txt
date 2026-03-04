@@ -1,0 +1,18 @@
+2024-11-18 17:53:02.1751 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 6336760613444cadb81e82be7f33b173 => sales_order_invoice
+2024-11-18 18:04:48.9747 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 6041ca20f68644f79da376de2d5d3134 => sales_order_invoice
+2024-11-18 18:09:27.7090 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 30a58e1cd2c14a6faef5c06f2b05151d => sales_order_invoice
+2024-11-18 18:10:40.2733 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 748082e3ec644d7d9a3782d18274ab41 => sales_order_invoice
+2024-11-18 18:20:15.5817 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 1e5807ed3fb845928a26b0fa00a24689 => sales_order_invoice
+2024-11-18 18:20:15.5817 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:20:15.6031 Info Filter Date Start:2024-10-19 18:20:14, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:20:15.6031 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:20:15.6941 Info Filter Date Start:2024-10-19 18:20:14, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:20:15.8460 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:20:15.8571 Info Filter Date Start:2024-10-19 18:20:14, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:24:11.9247 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 866ad0315de54413853eab26bc24cf2e => sales_order_invoice
+2024-11-18 18:27:32.4431 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 1a47e11744fd447f8b4db1d53da84141 => sales_order_invoice
+2024-11-18 18:46:03.4104 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 986c2432d147423e95df3a7de39a4d00 => sales_order_invoice
+2024-11-18 18:46:03.4104 Info -----Process sales_order_invoice_product------
+2024-11-18 19:25:46.7340 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 58dcbcbfb991486ea59fb87abc7d2e1b => sales_order_invoice
+2024-11-18 19:32:10.9473 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74 => sales_order_invoice
+2024-11-18 20:48:25.4441 Info Starting Job BV1-TRANSACTION - sales_order_invoice JobId: b2ce716a37f74ddf929684538c754e80 => sales_order_invoice

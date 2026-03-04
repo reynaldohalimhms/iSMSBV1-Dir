@@ -1,0 +1,126 @@
+2024-12-24 09:31:48.9942 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: 8f931b08800f4bf8b32de896e3248142 => purchase_order_movement_product
+2024-12-24 09:31:49.6068 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 09:31:49.6068 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-23 11:39:37, Filter Date End:2024-12-24 09:30:25
+2024-12-24 09:31:49.6068 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-23 11:39:37, Filter Date End:2024-12-24 09:30:25
+2024-12-24 09:31:49.6171 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-23 11:39:37, Filter Date End:2024-12-24 09:30:25
+2024-12-24 09:31:49.6171 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-23 11:39:37, Filter Date End:2024-12-24 09:30:25
+2024-12-24 09:31:49.6171 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-23 11:39:37, Filter Date End:2024-12-24 09:30:25
+2024-12-24 09:31:49.6171 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 09:31:49.6171 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 09:31:49.9440 Info Collect data purchase_order_movement_product not found
+2024-12-24 09:31:49.9440 Info Converting po_movement_product_9428_20241224093025.csv to csv...
+2024-12-24 09:31:49.9440 Info Convert po_movement_product_9428_20241224093025.csv to csv done
+2024-12-24 09:31:49.9587 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: 8f931b08800f4bf8b32de896e3248142. Duration 0 seconds
+2024-12-24 09:31:49.9587 Info =====================================================
+2024-12-24 09:33:44.2100 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: aeaf1ddd31b54da1a429c96155777b39 => purchase_order_movement_product
+2024-12-24 09:33:44.8133 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 09:33:44.8222 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 09:30:25, Filter Date End:2024-12-24 09:33:21
+2024-12-24 09:33:44.8222 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 09:30:25, Filter Date End:2024-12-24 09:33:21
+2024-12-24 09:33:44.8222 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 09:30:25, Filter Date End:2024-12-24 09:33:21
+2024-12-24 09:33:44.8331 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 09:30:25, Filter Date End:2024-12-24 09:33:21
+2024-12-24 09:33:44.8331 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 09:30:25, Filter Date End:2024-12-24 09:33:21
+2024-12-24 09:33:44.8331 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 09:33:44.8331 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 09:33:45.1500 Info Collect data purchase_order_movement_product not found
+2024-12-24 09:33:45.1655 Info Converting po_movement_product_9429_20241224093321.csv to csv...
+2024-12-24 09:33:45.1655 Info Convert po_movement_product_9429_20241224093321.csv to csv done
+2024-12-24 09:33:45.1655 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: aeaf1ddd31b54da1a429c96155777b39. Duration 0 seconds
+2024-12-24 09:33:45.1786 Info =====================================================
+2024-12-24 09:37:59.9589 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: d50b746fb4d848388fc63c675a302adc => purchase_order_movement_product
+2024-12-24 09:38:00.5526 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 09:38:00.5526 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 09:37:37
+2024-12-24 09:38:00.5526 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 09:37:37
+2024-12-24 09:38:00.5526 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 09:37:37
+2024-12-24 09:38:00.5720 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 09:37:37
+2024-12-24 09:38:00.5720 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 09:37:37
+2024-12-24 09:38:00.5720 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 09:38:00.5720 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 09:38:00.8911 Info Collect data purchase_order_movement_product not found
+2024-12-24 09:38:00.8911 Info Converting po_movement_product_9429_20241224093737.csv to csv...
+2024-12-24 09:38:00.8966 Info Convert po_movement_product_9429_20241224093737.csv to csv done
+2024-12-24 09:38:00.8966 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: d50b746fb4d848388fc63c675a302adc. Duration 0 seconds
+2024-12-24 09:38:00.8966 Info =====================================================
+2024-12-24 10:04:09.2915 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: b3629d811fad4d409b495766a8db5e2f => purchase_order_movement_product
+2024-12-24 10:04:09.9087 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 10:04:09.9129 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 10:03:46
+2024-12-24 10:04:09.9129 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 10:03:46
+2024-12-24 10:04:09.9129 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 10:03:46
+2024-12-24 10:04:09.9129 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 10:03:46
+2024-12-24 10:04:09.9129 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 09:33:21, Filter Date End:2024-12-24 10:03:46
+2024-12-24 10:04:09.9129 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 10:04:09.9276 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 10:04:10.2401 Info Collect data purchase_order_movement_product not found
+2024-12-24 10:04:10.2552 Info Converting po_movement_product_9429_20241224100345.csv to csv...
+2024-12-24 10:04:10.2552 Info Convert po_movement_product_9429_20241224100345.csv to csv done
+2024-12-24 10:04:10.2552 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: b3629d811fad4d409b495766a8db5e2f. Duration 0 seconds
+2024-12-24 10:04:10.2552 Info =====================================================
+2024-12-24 10:09:19.5544 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: efe94effcae94d939cb55a668428bcf2 => purchase_order_movement_product
+2024-12-24 10:09:20.1429 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 10:09:20.1598 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:08:56
+2024-12-24 10:09:20.1630 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:08:56
+2024-12-24 10:09:20.1630 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:08:56
+2024-12-24 10:09:20.1630 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:08:56
+2024-12-24 10:09:20.1765 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:08:56
+2024-12-24 10:09:20.1765 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 10:09:20.1765 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 10:09:20.4948 Info Collect data purchase_order_movement_product not found
+2024-12-24 10:09:20.4948 Info Converting po_movement_product_9430_20241224100856.csv to csv...
+2024-12-24 10:09:20.4948 Info Convert po_movement_product_9430_20241224100856.csv to csv done
+2024-12-24 10:09:20.4948 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: efe94effcae94d939cb55a668428bcf2. Duration 0 seconds
+2024-12-24 10:09:20.4948 Info =====================================================
+2024-12-24 10:11:42.1456 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: a78515f5a5584c64bffd07c17d62cb73 => purchase_order_movement_product
+2024-12-24 10:11:42.7443 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 10:11:42.7443 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:11:17
+2024-12-24 10:11:42.7584 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:11:17
+2024-12-24 10:11:42.7584 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:11:17
+2024-12-24 10:11:42.7584 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:11:17
+2024-12-24 10:11:42.7584 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 10:03:45, Filter Date End:2024-12-24 10:11:17
+2024-12-24 10:11:42.7709 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 10:11:42.7709 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 10:11:43.0884 Info Collect data purchase_order_movement_product not found
+2024-12-24 10:11:43.0884 Info Converting po_movement_product_9430_20241224101116.csv to csv...
+2024-12-24 10:11:43.0884 Info Convert po_movement_product_9430_20241224101116.csv to csv done
+2024-12-24 10:11:43.1003 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: a78515f5a5584c64bffd07c17d62cb73. Duration 0 seconds
+2024-12-24 10:11:43.1003 Info =====================================================
+2024-12-24 10:14:34.6140 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: 56bfe230419f459e9110ada786c7ec4b => purchase_order_movement_product
+2024-12-24 10:14:35.2194 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 10:14:35.2194 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:14:11
+2024-12-24 10:14:35.2234 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:14:11
+2024-12-24 10:14:35.2234 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:14:11
+2024-12-24 10:14:35.2234 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:14:11
+2024-12-24 10:14:35.2234 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:14:11
+2024-12-24 10:14:35.2234 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 10:14:35.2234 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 10:14:35.5466 Info Collect data purchase_order_movement_product not found
+2024-12-24 10:14:35.5466 Info Converting po_movement_product_9430_20241224101411.csv to csv...
+2024-12-24 10:14:35.5466 Info Convert po_movement_product_9430_20241224101411.csv to csv done
+2024-12-24 10:14:35.5537 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: 56bfe230419f459e9110ada786c7ec4b. Duration 0 seconds
+2024-12-24 10:14:35.5537 Info =====================================================
+2024-12-24 10:18:10.4895 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: 7375ce2700204a6fb8c8c3835056e9a4 => purchase_order_movement_product
+2024-12-24 10:18:11.0953 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 10:18:11.0953 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:17:47
+2024-12-24 10:18:11.1123 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:17:47
+2024-12-24 10:18:11.1183 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:17:47
+2024-12-24 10:18:11.1183 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:17:47
+2024-12-24 10:18:11.1183 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:17:47
+2024-12-24 10:18:11.1333 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 10:18:11.1333 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 10:18:11.4439 Info Collect data purchase_order_movement_product not found
+2024-12-24 10:18:11.4439 Info Converting po_movement_product_9430_20241224101747.csv to csv...
+2024-12-24 10:18:11.4615 Info Convert po_movement_product_9430_20241224101747.csv to csv done
+2024-12-24 10:18:11.4615 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: 7375ce2700204a6fb8c8c3835056e9a4. Duration 0 seconds
+2024-12-24 10:18:11.4615 Info =====================================================
+2024-12-24 10:26:46.7201 Info Starting Job BV1-TRANSACTION - purchase_order_movement_product JobId: c8f416dac219495b9ac809dd2927a235 => purchase_order_movement_product
+2024-12-24 10:26:47.3223 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-12-24 10:26:47.3223 Info Query from The database : SMSIndonesia_MEW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:26:23
+2024-12-24 10:26:47.3223 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:26:23
+2024-12-24 10:26:47.3223 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:26:23
+2024-12-24 10:26:47.3223 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:26:23
+2024-12-24 10:26:47.3223 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-12-24 10:11:17, Filter Date End:2024-12-24 10:26:23
+2024-12-24 10:26:47.3332 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-12-24 10:26:47.3332 Info ---------Collection data purchase_order_movement_product---------------
+2024-12-24 10:26:47.6541 Info Collect data purchase_order_movement_product not found
+2024-12-24 10:26:47.6541 Info Converting po_movement_product_9430_20241224102623.csv to csv...
+2024-12-24 10:26:47.6613 Info Convert po_movement_product_9430_20241224102623.csv to csv done
+2024-12-24 10:26:47.6613 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: c8f416dac219495b9ac809dd2927a235. Duration 0 seconds
+2024-12-24 10:26:47.6613 Info =====================================================

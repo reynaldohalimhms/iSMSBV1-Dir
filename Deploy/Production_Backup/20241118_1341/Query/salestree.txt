@@ -1,0 +1,43 @@
+SELECT
+	RTRIM(GeoTreeArea.GeoTreeAreaCode) AS national_code,
+	RTRIM(GeoTreeArea.GeoTreeAreaDescription) as national_description,
+	RTRIM(GeoTreeArea_1.GeoTreeAreaCode) AS zone_code,
+	RTRIM(GeoTreeArea_1.GeoTreeAreaDescription) AS zone_description,
+	RTRIM(GeoTreeArea_2.GeoTreeAreaCode) AS regional_code,
+	RTRIM(GeoTreeArea_2.GeoTreeAreaDescription) AS regional_description,
+	RTRIM(GeoTreeArea_3.GeoTreeAreaCode) as area_code,
+	RTRIM(GeoTreeArea_3.GeoTreeAreaDescription) AS area_description,
+	RTRIM(GeoTreeArea_4.GeoTreeAreaCode) AS sales_point_code,
+	RTRIM(GeoTreeArea_4.GeoTreeAreaDescription) AS sales_point_description,
+	RTRIM(GeoTreeArea_5.GeoTreeAreaCode) AS district_code,
+	RTRIM(GeoTreeArea_5.GeoTreeAreaDescription) AS district_description,
+	RTRIM(GeoTreeArea_6.GeoTreeAreaCode) AS territory_code,
+	RTRIM(GeoTreeArea_6.GeoTreeAreaDescription) AS territory_description,
+	GeoTreeArea_6.GeoTreeAreaModDate updated_at
+FROM
+	dbo.GeoTreeArea WITH (NOLOCK)
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_1 WITH (NOLOCK) ON
+	dbo.GeoTreeArea.GeoTreeAreaId = GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_2 WITH (NOLOCK) ON
+	GeoTreeArea_1.GeoTreeAreaId = GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTree WITH (NOLOCK) ON
+	dbo.GeoTreeArea.GeoTreeArea_GeoTreeId = dbo.GeoTree.GeoTreeId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_3 WITH (NOLOCK) ON
+	GeoTreeArea_2.GeoTreeAreaId = 
+GeoTreeArea_3.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_4 WITH (NOLOCK) ON
+	GeoTreeArea_3.GeoTreeAreaId = GeoTreeArea_4.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_5 WITH (NOLOCK) ON
+	GeoTreeArea_4.GeoTreeAreaId = GeoTreeArea_5.GeoTreeArea_GeoTreeAreaId
+INNER JOIN dbo.GeoTreeArea GeoTreeArea_6 WITH (NOLOCK) ON
+	GeoTreeArea_5.GeoTreeAreaId = GeoTreeArea_6.GeoTreeArea_GeoTreeAreaId
+WHERE
+	(dbo.GeoTree.GeoTreeCode = 'salestree')
+order by
+	dbo.GeoTreeArea.GeoTreeAreaCode,
+	GeoTreeArea_1.GeoTreeAreaCode,
+	GeoTreeArea_2.GeoTreeAreaCode,
+	GeoTreeArea_3.GeoTreeAreaCode,
+	GeoTreeArea_4.GeoTreeAreaCode,
+	GeoTreeArea_5.GeoTreeAreaCode,
+	GeoTreeArea_6.GeoTreeAreaCode

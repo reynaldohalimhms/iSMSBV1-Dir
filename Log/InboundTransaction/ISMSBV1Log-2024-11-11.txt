@@ -1,0 +1,832 @@
+2024-11-11 14:28:17.4831 Info Download file from S3
+2024-11-11 14:28:18.5591 Info Download file from S3 Done
+2024-11-11 14:28:22.1314 Info Download file from S3
+2024-11-11 14:28:22.1942 Info Download file from S3 Done
+2024-11-11 14:28:26.1599 Info Download file from S3
+2024-11-11 14:28:26.2223 Info Download file from S3 Done
+2024-11-11 14:29:19.5886 Info Download file from S3
+2024-11-11 14:29:21.0099 Info Download file from S3 Done
+2024-11-11 14:29:25.5708 Info Download file from S3
+2024-11-11 14:29:25.6372 Info Download file from S3 Done
+2024-11-11 14:29:29.0564 Info Download file from S3
+2024-11-11 14:29:29.1179 Info Download file from S3 Done
+2024-11-11 14:29:43.1363 Info extract file:transaction_877_20241111121111.zip
+2024-11-11 14:31:18.4686 Info Download file from S3
+2024-11-11 14:31:19.6977 Info Download file from S3 Done
+2024-11-11 14:31:23.9705 Info Download file from S3
+2024-11-11 14:31:24.0361 Info Download file from S3 Done
+2024-11-11 14:31:27.4158 Info Download file from S3
+2024-11-11 14:31:27.4759 Info Download file from S3 Done
+2024-11-11 14:31:34.7312 Info extract file:transaction_877_20241111121111.zip
+2024-11-11 14:32:01.5227 Info ----------------------READ FILE ZIP transaction_877_20241111121111.zip---------------------
+2024-11-11 14:32:26.5808 Info 1. insert csv sales order:SUB
+2024-11-11 14:32:30.2567 Info 1. insert csv sales order :SUB done. total data 0
+2024-11-11 14:32:50.5725 Info 2. insert csv sales order product:SUB
+2024-11-11 14:32:50.5725 Info 2. insert csv sales order product SUB done. total data 0
+2024-11-11 14:32:50.5725 Info 3. insert csv sales order movement :SUB
+2024-11-11 14:32:50.5725 Info 3. insert csv sales order movement :SUB done. total data 0
+2024-11-11 14:32:50.5725 Info 4. insert csv sales order movement product:SUB
+2024-11-11 14:32:50.5725 Info 4. insert csv sales order movement product :SUB done. total data 0
+2024-11-11 14:32:50.5725 Info 5. insert csv sales order invoice :SUB
+2024-11-11 14:32:50.5725 Info 5. insert csv sales order invoice :SUB done. total data 0
+2024-11-11 14:32:50.5821 Info 6. insert csv sales order invoice product :SUB
+2024-11-11 14:32:50.5821 Info 6. insert csv sales order invoice product :SUB done. total data 0
+2024-11-11 14:32:50.5821 Info 7. insert csv payment :SUB
+2024-11-11 14:32:50.5821 Info 7. insert csv payment :SUB done. total data 0
+2024-11-11 14:32:50.5821 Info 8. insert csv invoice payment :SUB
+2024-11-11 14:32:50.5821 Info 8. insert csv invoice payment :SUB done. total data 0
+2024-11-11 14:32:50.5821 Info 9. insert csv invoice credit note: SUB
+2024-11-11 14:32:50.5821 Info 9. insert csv invoice credit note SUB done. total data 0
+2024-11-11 14:32:50.5821 Info 10. insert csv purchase order:SUB
+2024-11-11 14:32:50.5821 Info 10. insert csv purchase order SUB done. total data 0
+2024-11-11 14:32:50.5821 Info 11. insert csv purchase order product:SUB
+2024-11-11 14:32:50.5821 Info 11. insert csv purchase order product SUB done. total data 0
+2024-11-11 14:32:50.5960 Info 12. insert csv purchase order movement:SUB
+2024-11-11 14:32:50.5960 Info 12. insert csv purchase order movement SUB done. total data 0
+2024-11-11 14:32:50.5960 Info 13. insert csv purchase order credit note:SUB
+2024-11-11 14:32:50.5960 Info 13. insert csv purchase order credit note SUB done. total data 0
+2024-11-11 14:32:50.5960 Info 14. insert csv purchase order credit note product:SUB
+2024-11-11 14:32:50.5960 Info 14. insert csv purchase order credit note product SUB done. total data 0
+2024-11-11 14:32:50.5960 Info 1. insert csv sales order:SBW
+2024-11-11 14:32:50.5960 Info 1. insert csv sales order :SBW done. total data 0
+2024-11-11 14:32:50.5960 Info 2. insert csv sales order product:SBW
+2024-11-11 14:32:50.5960 Info 2. insert csv sales order product SBW done. total data 0
+2024-11-11 14:32:50.5960 Info 3. insert csv sales order movement :SBW
+2024-11-11 14:32:50.5960 Info 3. insert csv sales order movement :SBW done. total data 0
+2024-11-11 14:32:50.5960 Info 4. insert csv sales order movement product:SBW
+2024-11-11 14:32:50.5960 Info 4. insert csv sales order movement product :SBW done. total data 0
+2024-11-11 14:32:50.5960 Info 5. insert csv sales order invoice :SBW
+2024-11-11 14:32:50.5960 Info 5. insert csv sales order invoice :SBW done. total data 0
+2024-11-11 14:32:50.5960 Info 6. insert csv sales order invoice product :SBW
+2024-11-11 14:32:50.6119 Info 6. insert csv sales order invoice product :SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 7. insert csv payment :SBW
+2024-11-11 14:32:50.6119 Info 7. insert csv payment :SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 8. insert csv invoice payment :SBW
+2024-11-11 14:32:50.6119 Info 8. insert csv invoice payment :SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 9. insert csv invoice credit note: SBW
+2024-11-11 14:32:50.6119 Info 9. insert csv invoice credit note SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 10. insert csv purchase order:SBW
+2024-11-11 14:32:50.6119 Info 10. insert csv purchase order SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 11. insert csv purchase order product:SBW
+2024-11-11 14:32:50.6119 Info 11. insert csv purchase order product SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 12. insert csv purchase order movement:SBW
+2024-11-11 14:32:50.6119 Info 12. insert csv purchase order movement SBW done. total data 0
+2024-11-11 14:32:50.6119 Info 13. insert csv purchase order credit note:SBW
+2024-11-11 14:32:50.6272 Info 13. insert csv purchase order credit note SBW done. total data 0
+2024-11-11 14:32:50.6272 Info 14. insert csv purchase order credit note product:SBW
+2024-11-11 14:32:50.6272 Info 14. insert csv purchase order credit note product SBW done. total data 0
+2024-11-11 14:32:50.6272 Info 1. insert csv sales order:KOE
+2024-11-11 14:32:50.6272 Info 1. insert csv sales order :KOE done. total data 0
+2024-11-11 14:32:50.6272 Info 2. insert csv sales order product:KOE
+2024-11-11 14:32:50.6272 Info 2. insert csv sales order product KOE done. total data 0
+2024-11-11 14:32:50.6272 Info 3. insert csv sales order movement :KOE
+2024-11-11 14:32:50.6272 Info 3. insert csv sales order movement :KOE done. total data 0
+2024-11-11 14:32:50.6272 Info 4. insert csv sales order movement product:KOE
+2024-11-11 14:32:50.6272 Info 4. insert csv sales order movement product :KOE done. total data 0
+2024-11-11 14:32:50.6272 Info 5. insert csv sales order invoice :KOE
+2024-11-11 14:32:50.6272 Info 5. insert csv sales order invoice :KOE done. total data 0
+2024-11-11 14:32:50.6272 Info 6. insert csv sales order invoice product :KOE
+2024-11-11 14:32:50.6272 Info 6. insert csv sales order invoice product :KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 7. insert csv payment :KOE
+2024-11-11 14:32:50.6437 Info 7. insert csv payment :KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 8. insert csv invoice payment :KOE
+2024-11-11 14:32:50.6437 Info 8. insert csv invoice payment :KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 9. insert csv invoice credit note: KOE
+2024-11-11 14:32:50.6437 Info 9. insert csv invoice credit note KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 10. insert csv purchase order:KOE
+2024-11-11 14:32:50.6437 Info 10. insert csv purchase order KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 11. insert csv purchase order product:KOE
+2024-11-11 14:32:50.6437 Info 11. insert csv purchase order product KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 12. insert csv purchase order movement:KOE
+2024-11-11 14:32:50.6437 Info 12. insert csv purchase order movement KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 13. insert csv purchase order credit note:KOE
+2024-11-11 14:32:50.6437 Info 13. insert csv purchase order credit note KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 14. insert csv purchase order credit note product:KOE
+2024-11-11 14:32:50.6437 Info 14. insert csv purchase order credit note product KOE done. total data 0
+2024-11-11 14:32:50.6437 Info 1. insert csv sales order:SRG
+2024-11-11 14:32:50.6437 Info 1. insert csv sales order :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 2. insert csv sales order product:SRG
+2024-11-11 14:32:50.6591 Info 2. insert csv sales order product SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 3. insert csv sales order movement :SRG
+2024-11-11 14:32:50.6591 Info 3. insert csv sales order movement :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 4. insert csv sales order movement product:SRG
+2024-11-11 14:32:50.6591 Info 4. insert csv sales order movement product :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 5. insert csv sales order invoice :SRG
+2024-11-11 14:32:50.6591 Info 5. insert csv sales order invoice :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 6. insert csv sales order invoice product :SRG
+2024-11-11 14:32:50.6591 Info 6. insert csv sales order invoice product :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 7. insert csv payment :SRG
+2024-11-11 14:32:50.6591 Info 7. insert csv payment :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 8. insert csv invoice payment :SRG
+2024-11-11 14:32:50.6591 Info 8. insert csv invoice payment :SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 9. insert csv invoice credit note: SRG
+2024-11-11 14:32:50.6591 Info 9. insert csv invoice credit note SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 10. insert csv purchase order:SRG
+2024-11-11 14:32:50.6591 Info 10. insert csv purchase order SRG done. total data 0
+2024-11-11 14:32:50.6591 Info 11. insert csv purchase order product:SRG
+2024-11-11 14:32:50.6591 Info 11. insert csv purchase order product SRG done. total data 0
+2024-11-11 14:32:50.6744 Info 12. insert csv purchase order movement:SRG
+2024-11-11 14:32:50.6744 Info 12. insert csv purchase order movement SRG done. total data 0
+2024-11-11 14:32:50.6744 Info 13. insert csv purchase order credit note:SRG
+2024-11-11 14:32:50.6744 Info 13. insert csv purchase order credit note SRG done. total data 0
+2024-11-11 14:32:50.6744 Info 14. insert csv purchase order credit note product:SRG
+2024-11-11 14:32:50.6744 Info 14. insert csv purchase order credit note product SRG done. total data 0
+2024-11-11 14:32:50.6744 Info 1. insert csv sales order:SRW
+2024-11-11 14:32:50.6744 Info 1. insert csv sales order :SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 2. insert csv sales order product:SRW
+2024-11-11 14:32:50.6744 Info 2. insert csv sales order product SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 3. insert csv sales order movement :SRW
+2024-11-11 14:32:50.6744 Info 3. insert csv sales order movement :SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 4. insert csv sales order movement product:SRW
+2024-11-11 14:32:50.6744 Info 4. insert csv sales order movement product :SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 5. insert csv sales order invoice :SRW
+2024-11-11 14:32:50.6744 Info 5. insert csv sales order invoice :SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 6. insert csv sales order invoice product :SRW
+2024-11-11 14:32:50.6744 Info 6. insert csv sales order invoice product :SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 7. insert csv payment :SRW
+2024-11-11 14:32:50.6744 Info 7. insert csv payment :SRW done. total data 0
+2024-11-11 14:32:50.6744 Info 8. insert csv invoice payment :SRW
+2024-11-11 14:32:50.6901 Info 8. insert csv invoice payment :SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 9. insert csv invoice credit note: SRW
+2024-11-11 14:32:50.6901 Info 9. insert csv invoice credit note SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 10. insert csv purchase order:SRW
+2024-11-11 14:32:50.6901 Info 10. insert csv purchase order SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 11. insert csv purchase order product:SRW
+2024-11-11 14:32:50.6901 Info 11. insert csv purchase order product SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 12. insert csv purchase order movement:SRW
+2024-11-11 14:32:50.6901 Info 12. insert csv purchase order movement SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 13. insert csv purchase order credit note:SRW
+2024-11-11 14:32:50.6901 Info 13. insert csv purchase order credit note SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 14. insert csv purchase order credit note product:SRW
+2024-11-11 14:32:50.6901 Info 14. insert csv purchase order credit note product SRW done. total data 0
+2024-11-11 14:32:50.6901 Info 1. insert csv sales order:TEG
+2024-11-11 14:32:50.6901 Info 1. insert csv sales order :TEG done. total data 0
+2024-11-11 14:32:50.6901 Info 2. insert csv sales order product:TEG
+2024-11-11 14:32:50.6901 Info 2. insert csv sales order product TEG done. total data 0
+2024-11-11 14:32:50.6901 Info 3. insert csv sales order movement :TEG
+2024-11-11 14:32:50.6901 Info 3. insert csv sales order movement :TEG done. total data 0
+2024-11-11 14:32:50.6901 Info 4. insert csv sales order movement product:TEG
+2024-11-11 14:32:50.6901 Info 4. insert csv sales order movement product :TEG done. total data 0
+2024-11-11 14:32:50.6901 Info 5. insert csv sales order invoice :TEG
+2024-11-11 14:32:50.6901 Info 5. insert csv sales order invoice :TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 6. insert csv sales order invoice product :TEG
+2024-11-11 14:32:50.7062 Info 6. insert csv sales order invoice product :TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 7. insert csv payment :TEG
+2024-11-11 14:32:50.7062 Info 7. insert csv payment :TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 8. insert csv invoice payment :TEG
+2024-11-11 14:32:50.7062 Info 8. insert csv invoice payment :TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 9. insert csv invoice credit note: TEG
+2024-11-11 14:32:50.7062 Info 9. insert csv invoice credit note TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 10. insert csv purchase order:TEG
+2024-11-11 14:32:50.7062 Info 10. insert csv purchase order TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 11. insert csv purchase order product:TEG
+2024-11-11 14:32:50.7062 Info 11. insert csv purchase order product TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 12. insert csv purchase order movement:TEG
+2024-11-11 14:32:50.7062 Info 12. insert csv purchase order movement TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 13. insert csv purchase order credit note:TEG
+2024-11-11 14:32:50.7062 Info 13. insert csv purchase order credit note TEG done. total data 0
+2024-11-11 14:32:50.7062 Info 14. insert csv purchase order credit note product:TEG
+2024-11-11 14:32:50.7212 Info 14. insert csv purchase order credit note product TEG done. total data 0
+2024-11-11 14:32:50.7212 Info 1. insert csv sales order:TEW
+2024-11-11 14:32:50.7212 Info 1. insert csv sales order :TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 2. insert csv sales order product:TEW
+2024-11-11 14:32:50.7212 Info 2. insert csv sales order product TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 3. insert csv sales order movement :TEW
+2024-11-11 14:32:50.7212 Info 3. insert csv sales order movement :TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 4. insert csv sales order movement product:TEW
+2024-11-11 14:32:50.7212 Info 4. insert csv sales order movement product :TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 5. insert csv sales order invoice :TEW
+2024-11-11 14:32:50.7212 Info 5. insert csv sales order invoice :TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 6. insert csv sales order invoice product :TEW
+2024-11-11 14:32:50.7212 Info 6. insert csv sales order invoice product :TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 7. insert csv payment :TEW
+2024-11-11 14:32:50.7212 Info 7. insert csv payment :TEW done. total data 0
+2024-11-11 14:32:50.7212 Info 8. insert csv invoice payment :TEW
+2024-11-11 14:32:50.7373 Info 8. insert csv invoice payment :TEW done. total data 0
+2024-11-11 14:32:50.7373 Info 9. insert csv invoice credit note: TEW
+2024-11-11 14:32:50.7373 Info 9. insert csv invoice credit note TEW done. total data 0
+2024-11-11 14:32:50.7373 Info 10. insert csv purchase order:TEW
+2024-11-11 14:32:50.7373 Info 10. insert csv purchase order TEW done. total data 0
+2024-11-11 14:32:50.7373 Info 11. insert csv purchase order product:TEW
+2024-11-11 14:32:50.7373 Info 11. insert csv purchase order product TEW done. total data 0
+2024-11-11 14:32:50.7373 Info 12. insert csv purchase order movement:TEW
+2024-11-11 14:32:50.7373 Info 12. insert csv purchase order movement TEW done. total data 0
+2024-11-11 14:32:50.7373 Info 13. insert csv purchase order credit note:TEW
+2024-11-11 14:32:50.7373 Info 13. insert csv purchase order credit note TEW done. total data 0
+2024-11-11 14:32:50.7373 Info 14. insert csv purchase order credit note product:TEW
+2024-11-11 14:32:50.7373 Info 14. insert csv purchase order credit note product TEW done. total data 0
+2024-11-11 14:33:13.8844 Info no data found in file csv area : sub
+2024-11-11 14:33:14.7653 Info no data found in file csv area : sbw
+2024-11-11 14:33:16.3518 Info no data found in file csv area : koe
+2024-11-11 14:33:17.9459 Info no data found in file csv area : srg
+2024-11-11 14:33:18.8832 Info no data found in file csv area : srw
+2024-11-11 14:33:19.5542 Info no data found in file csv area : teg
+2024-11-11 14:33:19.9896 Info no data found in file csv area : tew
+2024-11-11 14:33:19.9896 Info ----------------------END READ FILE ZIP transaction_877_20241111121111.zip---------------------
+2024-11-11 14:40:08.1597 Info Download file from S3
+2024-11-11 14:40:09.6242 Info Download file from S3 Done
+2024-11-11 14:40:15.5744 Info Download file from S3
+2024-11-11 14:40:15.8017 Info Download file from S3 Done
+2024-11-11 14:40:22.3646 Info Download file from S3
+2024-11-11 14:40:22.6015 Info Download file from S3 Done
+2024-11-11 14:40:32.0591 Info extract file:transaction_877_20241111121111.zip
+2024-11-11 14:40:35.7997 Info ----------------------READ FILE ZIP transaction_877_20241111121111.zip---------------------
+2024-11-11 14:41:06.7438 Info 1. insert csv sales order:SUB
+2024-11-11 14:41:06.7538 Info 1. insert csv sales order :SUB done. total data 0
+2024-11-11 14:41:06.7538 Info 2. insert csv sales order product:SUB
+2024-11-11 14:41:06.7538 Info 2. insert csv sales order product SUB done. total data 0
+2024-11-11 14:41:06.7538 Info 3. insert csv sales order movement :SUB
+2024-11-11 14:41:06.7538 Info 3. insert csv sales order movement :SUB done. total data 0
+2024-11-11 14:41:06.7538 Info 4. insert csv sales order movement product:SUB
+2024-11-11 14:41:06.7688 Info 4. insert csv sales order movement product :SUB done. total data 0
+2024-11-11 14:41:06.7688 Info 5. insert csv sales order invoice :SUB
+2024-11-11 14:41:06.7688 Info 5. insert csv sales order invoice :SUB done. total data 0
+2024-11-11 14:41:06.7688 Info 6. insert csv sales order invoice product :SUB
+2024-11-11 14:41:06.7688 Info 6. insert csv sales order invoice product :SUB done. total data 0
+2024-11-11 14:41:06.7688 Info 7. insert csv payment :SUB
+2024-11-11 14:41:06.7688 Info 7. insert csv payment :SUB done. total data 0
+2024-11-11 14:41:06.7858 Info 8. insert csv invoice payment :SUB
+2024-11-11 14:41:06.7858 Info 8. insert csv invoice payment :SUB done. total data 0
+2024-11-11 14:41:06.7858 Info 9. insert csv invoice credit note: SUB
+2024-11-11 14:41:06.7858 Info 9. insert csv invoice credit note SUB done. total data 0
+2024-11-11 14:41:06.7858 Info 10. insert csv purchase order:SUB
+2024-11-11 14:41:06.7858 Info 10. insert csv purchase order SUB done. total data 0
+2024-11-11 14:41:06.8001 Info 11. insert csv purchase order product:SUB
+2024-11-11 14:41:06.8001 Info 11. insert csv purchase order product SUB done. total data 0
+2024-11-11 14:41:06.8001 Info 12. insert csv purchase order movement:SUB
+2024-11-11 14:41:06.8001 Info 12. insert csv purchase order movement SUB done. total data 0
+2024-11-11 14:41:06.8001 Info 13. insert csv purchase order credit note:SUB
+2024-11-11 14:41:06.8001 Info 13. insert csv purchase order credit note SUB done. total data 0
+2024-11-11 14:41:06.8146 Info 14. insert csv purchase order credit note product:SUB
+2024-11-11 14:41:06.8146 Info 14. insert csv purchase order credit note product SUB done. total data 0
+2024-11-11 14:41:06.8146 Info 1. insert csv sales order:SBW
+2024-11-11 14:41:06.8146 Info 1. insert csv sales order :SBW done. total data 0
+2024-11-11 14:41:06.8146 Info 2. insert csv sales order product:SBW
+2024-11-11 14:41:06.8146 Info 2. insert csv sales order product SBW done. total data 0
+2024-11-11 14:41:06.8146 Info 3. insert csv sales order movement :SBW
+2024-11-11 14:41:06.8146 Info 3. insert csv sales order movement :SBW done. total data 0
+2024-11-11 14:41:06.8323 Info 4. insert csv sales order movement product:SBW
+2024-11-11 14:41:06.8323 Info 4. insert csv sales order movement product :SBW done. total data 0
+2024-11-11 14:41:06.8323 Info 5. insert csv sales order invoice :SBW
+2024-11-11 14:41:06.8323 Info 5. insert csv sales order invoice :SBW done. total data 0
+2024-11-11 14:41:06.8323 Info 6. insert csv sales order invoice product :SBW
+2024-11-11 14:41:06.8323 Info 6. insert csv sales order invoice product :SBW done. total data 0
+2024-11-11 14:41:06.8323 Info 7. insert csv payment :SBW
+2024-11-11 14:41:06.8323 Info 7. insert csv payment :SBW done. total data 0
+2024-11-11 14:41:06.8323 Info 8. insert csv invoice payment :SBW
+2024-11-11 14:41:06.8323 Info 8. insert csv invoice payment :SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 9. insert csv invoice credit note: SBW
+2024-11-11 14:41:06.8469 Info 9. insert csv invoice credit note SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 10. insert csv purchase order:SBW
+2024-11-11 14:41:06.8469 Info 10. insert csv purchase order SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 11. insert csv purchase order product:SBW
+2024-11-11 14:41:06.8469 Info 11. insert csv purchase order product SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 12. insert csv purchase order movement:SBW
+2024-11-11 14:41:06.8469 Info 12. insert csv purchase order movement SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 13. insert csv purchase order credit note:SBW
+2024-11-11 14:41:06.8469 Info 13. insert csv purchase order credit note SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 14. insert csv purchase order credit note product:SBW
+2024-11-11 14:41:06.8469 Info 14. insert csv purchase order credit note product SBW done. total data 0
+2024-11-11 14:41:06.8469 Info 1. insert csv sales order:KOE
+2024-11-11 14:41:06.8469 Info 1. insert csv sales order :KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 2. insert csv sales order product:KOE
+2024-11-11 14:41:06.8615 Info 2. insert csv sales order product KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 3. insert csv sales order movement :KOE
+2024-11-11 14:41:06.8615 Info 3. insert csv sales order movement :KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 4. insert csv sales order movement product:KOE
+2024-11-11 14:41:06.8615 Info 4. insert csv sales order movement product :KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 5. insert csv sales order invoice :KOE
+2024-11-11 14:41:06.8615 Info 5. insert csv sales order invoice :KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 6. insert csv sales order invoice product :KOE
+2024-11-11 14:41:06.8615 Info 6. insert csv sales order invoice product :KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 7. insert csv payment :KOE
+2024-11-11 14:41:06.8615 Info 7. insert csv payment :KOE done. total data 0
+2024-11-11 14:41:06.8615 Info 8. insert csv invoice payment :KOE
+2024-11-11 14:41:06.8615 Info 8. insert csv invoice payment :KOE done. total data 0
+2024-11-11 14:41:06.8776 Info 9. insert csv invoice credit note: KOE
+2024-11-11 14:41:06.8776 Info 9. insert csv invoice credit note KOE done. total data 0
+2024-11-11 14:41:06.8776 Info 10. insert csv purchase order:KOE
+2024-11-11 14:41:06.8776 Info 10. insert csv purchase order KOE done. total data 0
+2024-11-11 14:41:06.8776 Info 11. insert csv purchase order product:KOE
+2024-11-11 14:41:06.8776 Info 11. insert csv purchase order product KOE done. total data 0
+2024-11-11 14:41:06.8776 Info 12. insert csv purchase order movement:KOE
+2024-11-11 14:41:06.8776 Info 12. insert csv purchase order movement KOE done. total data 0
+2024-11-11 14:41:06.8776 Info 13. insert csv purchase order credit note:KOE
+2024-11-11 14:41:06.8776 Info 13. insert csv purchase order credit note KOE done. total data 0
+2024-11-11 14:41:06.8776 Info 14. insert csv purchase order credit note product:KOE
+2024-11-11 14:41:06.8776 Info 14. insert csv purchase order credit note product KOE done. total data 0
+2024-11-11 14:41:06.8928 Info 1. insert csv sales order:SRG
+2024-11-11 14:41:06.8928 Info 1. insert csv sales order :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 2. insert csv sales order product:SRG
+2024-11-11 14:41:06.8928 Info 2. insert csv sales order product SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 3. insert csv sales order movement :SRG
+2024-11-11 14:41:06.8928 Info 3. insert csv sales order movement :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 4. insert csv sales order movement product:SRG
+2024-11-11 14:41:06.8928 Info 4. insert csv sales order movement product :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 5. insert csv sales order invoice :SRG
+2024-11-11 14:41:06.8928 Info 5. insert csv sales order invoice :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 6. insert csv sales order invoice product :SRG
+2024-11-11 14:41:06.8928 Info 6. insert csv sales order invoice product :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 7. insert csv payment :SRG
+2024-11-11 14:41:06.8928 Info 7. insert csv payment :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 8. insert csv invoice payment :SRG
+2024-11-11 14:41:06.8928 Info 8. insert csv invoice payment :SRG done. total data 0
+2024-11-11 14:41:06.8928 Info 9. insert csv invoice credit note: SRG
+2024-11-11 14:41:06.8928 Info 9. insert csv invoice credit note SRG done. total data 0
+2024-11-11 14:41:06.9086 Info 10. insert csv purchase order:SRG
+2024-11-11 14:41:06.9086 Info 10. insert csv purchase order SRG done. total data 0
+2024-11-11 14:41:06.9086 Info 11. insert csv purchase order product:SRG
+2024-11-11 14:41:06.9086 Info 11. insert csv purchase order product SRG done. total data 0
+2024-11-11 14:41:06.9086 Info 12. insert csv purchase order movement:SRG
+2024-11-11 14:41:06.9086 Info 12. insert csv purchase order movement SRG done. total data 0
+2024-11-11 14:41:06.9086 Info 13. insert csv purchase order credit note:SRG
+2024-11-11 14:41:06.9086 Info 13. insert csv purchase order credit note SRG done. total data 0
+2024-11-11 14:41:06.9086 Info 14. insert csv purchase order credit note product:SRG
+2024-11-11 14:41:06.9086 Info 14. insert csv purchase order credit note product SRG done. total data 0
+2024-11-11 14:41:06.9086 Info 1. insert csv sales order:SRW
+2024-11-11 14:41:06.9086 Info 1. insert csv sales order :SRW done. total data 0
+2024-11-11 14:41:06.9086 Info 2. insert csv sales order product:SRW
+2024-11-11 14:41:06.9086 Info 2. insert csv sales order product SRW done. total data 0
+2024-11-11 14:41:06.9086 Info 3. insert csv sales order movement :SRW
+2024-11-11 14:41:06.9086 Info 3. insert csv sales order movement :SRW done. total data 0
+2024-11-11 14:41:06.9086 Info 4. insert csv sales order movement product:SRW
+2024-11-11 14:41:06.9086 Info 4. insert csv sales order movement product :SRW done. total data 0
+2024-11-11 14:41:06.9086 Info 5. insert csv sales order invoice :SRW
+2024-11-11 14:41:06.9086 Info 5. insert csv sales order invoice :SRW done. total data 0
+2024-11-11 14:41:06.9086 Info 6. insert csv sales order invoice product :SRW
+2024-11-11 14:41:06.9086 Info 6. insert csv sales order invoice product :SRW done. total data 0
+2024-11-11 14:41:06.9086 Info 7. insert csv payment :SRW
+2024-11-11 14:41:06.9086 Info 7. insert csv payment :SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 8. insert csv invoice payment :SRW
+2024-11-11 14:41:06.9251 Info 8. insert csv invoice payment :SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 9. insert csv invoice credit note: SRW
+2024-11-11 14:41:06.9251 Info 9. insert csv invoice credit note SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 10. insert csv purchase order:SRW
+2024-11-11 14:41:06.9251 Info 10. insert csv purchase order SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 11. insert csv purchase order product:SRW
+2024-11-11 14:41:06.9251 Info 11. insert csv purchase order product SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 12. insert csv purchase order movement:SRW
+2024-11-11 14:41:06.9251 Info 12. insert csv purchase order movement SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 13. insert csv purchase order credit note:SRW
+2024-11-11 14:41:06.9251 Info 13. insert csv purchase order credit note SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 14. insert csv purchase order credit note product:SRW
+2024-11-11 14:41:06.9251 Info 14. insert csv purchase order credit note product SRW done. total data 0
+2024-11-11 14:41:06.9251 Info 1. insert csv sales order:TEG
+2024-11-11 14:41:06.9251 Info 1. insert csv sales order :TEG done. total data 0
+2024-11-11 14:41:06.9251 Info 2. insert csv sales order product:TEG
+2024-11-11 14:41:06.9400 Info 2. insert csv sales order product TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 3. insert csv sales order movement :TEG
+2024-11-11 14:41:06.9400 Info 3. insert csv sales order movement :TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 4. insert csv sales order movement product:TEG
+2024-11-11 14:41:06.9400 Info 4. insert csv sales order movement product :TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 5. insert csv sales order invoice :TEG
+2024-11-11 14:41:06.9400 Info 5. insert csv sales order invoice :TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 6. insert csv sales order invoice product :TEG
+2024-11-11 14:41:06.9400 Info 6. insert csv sales order invoice product :TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 7. insert csv payment :TEG
+2024-11-11 14:41:06.9400 Info 7. insert csv payment :TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 8. insert csv invoice payment :TEG
+2024-11-11 14:41:06.9400 Info 8. insert csv invoice payment :TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 9. insert csv invoice credit note: TEG
+2024-11-11 14:41:06.9400 Info 9. insert csv invoice credit note TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 10. insert csv purchase order:TEG
+2024-11-11 14:41:06.9400 Info 10. insert csv purchase order TEG done. total data 0
+2024-11-11 14:41:06.9400 Info 11. insert csv purchase order product:TEG
+2024-11-11 14:41:06.9400 Info 11. insert csv purchase order product TEG done. total data 0
+2024-11-11 14:41:06.9560 Info 12. insert csv purchase order movement:TEG
+2024-11-11 14:41:06.9560 Info 12. insert csv purchase order movement TEG done. total data 0
+2024-11-11 14:41:06.9560 Info 13. insert csv purchase order credit note:TEG
+2024-11-11 14:41:06.9560 Info 13. insert csv purchase order credit note TEG done. total data 0
+2024-11-11 14:41:06.9560 Info 14. insert csv purchase order credit note product:TEG
+2024-11-11 14:41:06.9560 Info 14. insert csv purchase order credit note product TEG done. total data 0
+2024-11-11 14:41:06.9560 Info 1. insert csv sales order:TEW
+2024-11-11 14:41:06.9560 Info 1. insert csv sales order :TEW done. total data 0
+2024-11-11 14:41:06.9560 Info 2. insert csv sales order product:TEW
+2024-11-11 14:41:06.9560 Info 2. insert csv sales order product TEW done. total data 0
+2024-11-11 14:41:06.9560 Info 3. insert csv sales order movement :TEW
+2024-11-11 14:41:06.9560 Info 3. insert csv sales order movement :TEW done. total data 0
+2024-11-11 14:41:06.9560 Info 4. insert csv sales order movement product:TEW
+2024-11-11 14:41:06.9560 Info 4. insert csv sales order movement product :TEW done. total data 0
+2024-11-11 14:41:06.9560 Info 5. insert csv sales order invoice :TEW
+2024-11-11 14:41:06.9710 Info 5. insert csv sales order invoice :TEW done. total data 0
+2024-11-11 14:41:06.9710 Info 6. insert csv sales order invoice product :TEW
+2024-11-11 14:41:06.9710 Info 6. insert csv sales order invoice product :TEW done. total data 0
+2024-11-11 14:41:06.9710 Info 7. insert csv payment :TEW
+2024-11-11 14:41:06.9710 Info 7. insert csv payment :TEW done. total data 0
+2024-11-11 14:41:06.9710 Info 8. insert csv invoice payment :TEW
+2024-11-11 14:41:06.9710 Info 8. insert csv invoice payment :TEW done. total data 0
+2024-11-11 14:41:06.9710 Info 9. insert csv invoice credit note: TEW
+2024-11-11 14:41:06.9710 Info 9. insert csv invoice credit note TEW done. total data 0
+2024-11-11 14:41:06.9710 Info 10. insert csv purchase order:TEW
+2024-11-11 14:41:06.9710 Info 10. insert csv purchase order TEW done. total data 0
+2024-11-11 14:41:06.9710 Info 11. insert csv purchase order product:TEW
+2024-11-11 14:41:06.9710 Info 11. insert csv purchase order product TEW done. total data 0
+2024-11-11 14:41:06.9883 Info 12. insert csv purchase order movement:TEW
+2024-11-11 14:41:06.9883 Info 12. insert csv purchase order movement TEW done. total data 0
+2024-11-11 14:41:06.9883 Info 13. insert csv purchase order credit note:TEW
+2024-11-11 14:41:06.9883 Info 13. insert csv purchase order credit note TEW done. total data 0
+2024-11-11 14:41:06.9883 Info 14. insert csv purchase order credit note product:TEW
+2024-11-11 14:41:06.9883 Info 14. insert csv purchase order credit note product TEW done. total data 0
+2024-11-11 14:41:45.2050 Info no data found in file csv area : sub
+2024-11-11 14:41:46.1108 Info no data found in file csv area : sbw
+2024-11-11 14:41:47.2890 Info no data found in file csv area : koe
+2024-11-11 14:41:48.1916 Info no data found in file csv area : srg
+2024-11-11 14:41:48.7888 Info no data found in file csv area : srw
+2024-11-11 14:41:49.0978 Info no data found in file csv area : teg
+2024-11-11 14:41:49.4040 Info no data found in file csv area : tew
+2024-11-11 14:43:01.6796 Info Download file from S3
+2024-11-11 14:43:03.0758 Info Download file from S3 Done
+2024-11-11 14:43:12.3719 Info Download file from S3
+2024-11-11 14:43:12.6183 Info Download file from S3 Done
+2024-11-11 14:43:21.9720 Info Download file from S3
+2024-11-11 14:43:22.2128 Info Download file from S3 Done
+2024-11-11 14:43:29.4746 Info extract file:transaction_877_20241111121111.zip
+2024-11-11 14:43:31.7925 Info ----------------------READ FILE ZIP transaction_877_20241111121111.zip---------------------
+2024-11-11 14:43:41.0667 Info 1. insert csv sales order:SUB
+2024-11-11 14:43:41.0667 Info 1. insert csv sales order :SUB done. total data 0
+2024-11-11 14:43:41.0667 Info 2. insert csv sales order product:SUB
+2024-11-11 14:43:41.0667 Info 2. insert csv sales order product SUB done. total data 0
+2024-11-11 14:43:41.0667 Info 3. insert csv sales order movement :SUB
+2024-11-11 14:43:41.0667 Info 3. insert csv sales order movement :SUB done. total data 0
+2024-11-11 14:43:41.0667 Info 4. insert csv sales order movement product:SUB
+2024-11-11 14:43:41.0667 Info 4. insert csv sales order movement product :SUB done. total data 0
+2024-11-11 14:43:41.0667 Info 5. insert csv sales order invoice :SUB
+2024-11-11 14:43:41.0667 Info 5. insert csv sales order invoice :SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 6. insert csv sales order invoice product :SUB
+2024-11-11 14:43:41.0807 Info 6. insert csv sales order invoice product :SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 7. insert csv payment :SUB
+2024-11-11 14:43:41.0807 Info 7. insert csv payment :SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 8. insert csv invoice payment :SUB
+2024-11-11 14:43:41.0807 Info 8. insert csv invoice payment :SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 9. insert csv invoice credit note: SUB
+2024-11-11 14:43:41.0807 Info 9. insert csv invoice credit note SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 10. insert csv purchase order:SUB
+2024-11-11 14:43:41.0807 Info 10. insert csv purchase order SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 11. insert csv purchase order product:SUB
+2024-11-11 14:43:41.0807 Info 11. insert csv purchase order product SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 12. insert csv purchase order movement:SUB
+2024-11-11 14:43:41.0807 Info 12. insert csv purchase order movement SUB done. total data 0
+2024-11-11 14:43:41.0807 Info 13. insert csv purchase order credit note:SUB
+2024-11-11 14:43:41.0968 Info 13. insert csv purchase order credit note SUB done. total data 0
+2024-11-11 14:43:41.0968 Info 14. insert csv purchase order credit note product:SUB
+2024-11-11 14:43:41.0968 Info 14. insert csv purchase order credit note product SUB done. total data 0
+2024-11-11 14:43:41.0968 Info 1. insert csv sales order:SBW
+2024-11-11 14:43:41.0968 Info 1. insert csv sales order :SBW done. total data 0
+2024-11-11 14:43:41.0968 Info 2. insert csv sales order product:SBW
+2024-11-11 14:43:41.0968 Info 2. insert csv sales order product SBW done. total data 0
+2024-11-11 14:43:41.0968 Info 3. insert csv sales order movement :SBW
+2024-11-11 14:43:41.0968 Info 3. insert csv sales order movement :SBW done. total data 0
+2024-11-11 14:43:41.0968 Info 4. insert csv sales order movement product:SBW
+2024-11-11 14:43:41.0968 Info 4. insert csv sales order movement product :SBW done. total data 0
+2024-11-11 14:43:41.1123 Info 5. insert csv sales order invoice :SBW
+2024-11-11 14:43:41.1123 Info 5. insert csv sales order invoice :SBW done. total data 0
+2024-11-11 14:43:41.1123 Info 6. insert csv sales order invoice product :SBW
+2024-11-11 14:43:41.1123 Info 6. insert csv sales order invoice product :SBW done. total data 0
+2024-11-11 14:43:41.1123 Info 7. insert csv payment :SBW
+2024-11-11 14:43:41.1123 Info 7. insert csv payment :SBW done. total data 0
+2024-11-11 14:43:41.1123 Info 8. insert csv invoice payment :SBW
+2024-11-11 14:43:41.1123 Info 8. insert csv invoice payment :SBW done. total data 0
+2024-11-11 14:43:41.1275 Info 9. insert csv invoice credit note: SBW
+2024-11-11 14:43:41.1275 Info 9. insert csv invoice credit note SBW done. total data 0
+2024-11-11 14:43:41.1275 Info 10. insert csv purchase order:SBW
+2024-11-11 14:43:41.1275 Info 10. insert csv purchase order SBW done. total data 0
+2024-11-11 14:43:41.1275 Info 11. insert csv purchase order product:SBW
+2024-11-11 14:43:41.1275 Info 11. insert csv purchase order product SBW done. total data 0
+2024-11-11 14:43:41.1275 Info 12. insert csv purchase order movement:SBW
+2024-11-11 14:43:41.1275 Info 12. insert csv purchase order movement SBW done. total data 0
+2024-11-11 14:43:41.1275 Info 13. insert csv purchase order credit note:SBW
+2024-11-11 14:43:41.1275 Info 13. insert csv purchase order credit note SBW done. total data 0
+2024-11-11 14:43:41.1275 Info 14. insert csv purchase order credit note product:SBW
+2024-11-11 14:43:41.1275 Info 14. insert csv purchase order credit note product SBW done. total data 0
+2024-11-11 14:43:41.1435 Info 1. insert csv sales order:KOE
+2024-11-11 14:43:41.1435 Info 1. insert csv sales order :KOE done. total data 0
+2024-11-11 14:43:41.1435 Info 2. insert csv sales order product:KOE
+2024-11-11 14:43:41.1435 Info 2. insert csv sales order product KOE done. total data 0
+2024-11-11 14:43:41.1435 Info 3. insert csv sales order movement :KOE
+2024-11-11 14:43:41.1435 Info 3. insert csv sales order movement :KOE done. total data 0
+2024-11-11 14:43:41.1435 Info 4. insert csv sales order movement product:KOE
+2024-11-11 14:43:41.1435 Info 4. insert csv sales order movement product :KOE done. total data 0
+2024-11-11 14:43:41.1435 Info 5. insert csv sales order invoice :KOE
+2024-11-11 14:43:41.1435 Info 5. insert csv sales order invoice :KOE done. total data 0
+2024-11-11 14:43:41.1435 Info 6. insert csv sales order invoice product :KOE
+2024-11-11 14:43:41.1435 Info 6. insert csv sales order invoice product :KOE done. total data 0
+2024-11-11 14:43:41.1435 Info 7. insert csv payment :KOE
+2024-11-11 14:43:41.1585 Info 7. insert csv payment :KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 8. insert csv invoice payment :KOE
+2024-11-11 14:43:41.1585 Info 8. insert csv invoice payment :KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 9. insert csv invoice credit note: KOE
+2024-11-11 14:43:41.1585 Info 9. insert csv invoice credit note KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 10. insert csv purchase order:KOE
+2024-11-11 14:43:41.1585 Info 10. insert csv purchase order KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 11. insert csv purchase order product:KOE
+2024-11-11 14:43:41.1585 Info 11. insert csv purchase order product KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 12. insert csv purchase order movement:KOE
+2024-11-11 14:43:41.1585 Info 12. insert csv purchase order movement KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 13. insert csv purchase order credit note:KOE
+2024-11-11 14:43:41.1585 Info 13. insert csv purchase order credit note KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 14. insert csv purchase order credit note product:KOE
+2024-11-11 14:43:41.1585 Info 14. insert csv purchase order credit note product KOE done. total data 0
+2024-11-11 14:43:41.1585 Info 1. insert csv sales order:SRG
+2024-11-11 14:43:41.1585 Info 1. insert csv sales order :SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 2. insert csv sales order product:SRG
+2024-11-11 14:43:41.1755 Info 2. insert csv sales order product SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 3. insert csv sales order movement :SRG
+2024-11-11 14:43:41.1755 Info 3. insert csv sales order movement :SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 4. insert csv sales order movement product:SRG
+2024-11-11 14:43:41.1755 Info 4. insert csv sales order movement product :SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 5. insert csv sales order invoice :SRG
+2024-11-11 14:43:41.1755 Info 5. insert csv sales order invoice :SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 6. insert csv sales order invoice product :SRG
+2024-11-11 14:43:41.1755 Info 6. insert csv sales order invoice product :SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 7. insert csv payment :SRG
+2024-11-11 14:43:41.1755 Info 7. insert csv payment :SRG done. total data 0
+2024-11-11 14:43:41.1755 Info 8. insert csv invoice payment :SRG
+2024-11-11 14:43:41.1755 Info 8. insert csv invoice payment :SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 9. insert csv invoice credit note: SRG
+2024-11-11 14:43:41.1895 Info 9. insert csv invoice credit note SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 10. insert csv purchase order:SRG
+2024-11-11 14:43:41.1895 Info 10. insert csv purchase order SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 11. insert csv purchase order product:SRG
+2024-11-11 14:43:41.1895 Info 11. insert csv purchase order product SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 12. insert csv purchase order movement:SRG
+2024-11-11 14:43:41.1895 Info 12. insert csv purchase order movement SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 13. insert csv purchase order credit note:SRG
+2024-11-11 14:43:41.1895 Info 13. insert csv purchase order credit note SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 14. insert csv purchase order credit note product:SRG
+2024-11-11 14:43:41.1895 Info 14. insert csv purchase order credit note product SRG done. total data 0
+2024-11-11 14:43:41.1895 Info 1. insert csv sales order:SRW
+2024-11-11 14:43:41.1895 Info 1. insert csv sales order :SRW done. total data 0
+2024-11-11 14:43:41.1895 Info 2. insert csv sales order product:SRW
+2024-11-11 14:43:41.1895 Info 2. insert csv sales order product SRW done. total data 0
+2024-11-11 14:43:41.1895 Info 3. insert csv sales order movement :SRW
+2024-11-11 14:43:41.1895 Info 3. insert csv sales order movement :SRW done. total data 0
+2024-11-11 14:43:41.1895 Info 4. insert csv sales order movement product:SRW
+2024-11-11 14:43:41.1895 Info 4. insert csv sales order movement product :SRW done. total data 0
+2024-11-11 14:43:41.1895 Info 5. insert csv sales order invoice :SRW
+2024-11-11 14:43:41.1895 Info 5. insert csv sales order invoice :SRW done. total data 0
+2024-11-11 14:43:41.1895 Info 6. insert csv sales order invoice product :SRW
+2024-11-11 14:43:41.2054 Info 6. insert csv sales order invoice product :SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 7. insert csv payment :SRW
+2024-11-11 14:43:41.2054 Info 7. insert csv payment :SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 8. insert csv invoice payment :SRW
+2024-11-11 14:43:41.2054 Info 8. insert csv invoice payment :SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 9. insert csv invoice credit note: SRW
+2024-11-11 14:43:41.2054 Info 9. insert csv invoice credit note SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 10. insert csv purchase order:SRW
+2024-11-11 14:43:41.2054 Info 10. insert csv purchase order SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 11. insert csv purchase order product:SRW
+2024-11-11 14:43:41.2054 Info 11. insert csv purchase order product SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 12. insert csv purchase order movement:SRW
+2024-11-11 14:43:41.2054 Info 12. insert csv purchase order movement SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 13. insert csv purchase order credit note:SRW
+2024-11-11 14:43:41.2054 Info 13. insert csv purchase order credit note SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 14. insert csv purchase order credit note product:SRW
+2024-11-11 14:43:41.2054 Info 14. insert csv purchase order credit note product SRW done. total data 0
+2024-11-11 14:43:41.2054 Info 1. insert csv sales order:TEG
+2024-11-11 14:43:41.2054 Info 1. insert csv sales order :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 2. insert csv sales order product:TEG
+2024-11-11 14:43:41.2214 Info 2. insert csv sales order product TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 3. insert csv sales order movement :TEG
+2024-11-11 14:43:41.2214 Info 3. insert csv sales order movement :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 4. insert csv sales order movement product:TEG
+2024-11-11 14:43:41.2214 Info 4. insert csv sales order movement product :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 5. insert csv sales order invoice :TEG
+2024-11-11 14:43:41.2214 Info 5. insert csv sales order invoice :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 6. insert csv sales order invoice product :TEG
+2024-11-11 14:43:41.2214 Info 6. insert csv sales order invoice product :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 7. insert csv payment :TEG
+2024-11-11 14:43:41.2214 Info 7. insert csv payment :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 8. insert csv invoice payment :TEG
+2024-11-11 14:43:41.2214 Info 8. insert csv invoice payment :TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 9. insert csv invoice credit note: TEG
+2024-11-11 14:43:41.2214 Info 9. insert csv invoice credit note TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 10. insert csv purchase order:TEG
+2024-11-11 14:43:41.2214 Info 10. insert csv purchase order TEG done. total data 0
+2024-11-11 14:43:41.2214 Info 11. insert csv purchase order product:TEG
+2024-11-11 14:43:41.2214 Info 11. insert csv purchase order product TEG done. total data 0
+2024-11-11 14:43:41.2374 Info 12. insert csv purchase order movement:TEG
+2024-11-11 14:43:41.2374 Info 12. insert csv purchase order movement TEG done. total data 0
+2024-11-11 14:43:41.2374 Info 13. insert csv purchase order credit note:TEG
+2024-11-11 14:43:41.2374 Info 13. insert csv purchase order credit note TEG done. total data 0
+2024-11-11 14:43:41.2374 Info 14. insert csv purchase order credit note product:TEG
+2024-11-11 14:43:41.2374 Info 14. insert csv purchase order credit note product TEG done. total data 0
+2024-11-11 14:43:41.2374 Info 1. insert csv sales order:TEW
+2024-11-11 14:43:41.2374 Info 1. insert csv sales order :TEW done. total data 0
+2024-11-11 14:43:41.2374 Info 2. insert csv sales order product:TEW
+2024-11-11 14:43:41.2374 Info 2. insert csv sales order product TEW done. total data 0
+2024-11-11 14:43:41.2374 Info 3. insert csv sales order movement :TEW
+2024-11-11 14:43:41.2374 Info 3. insert csv sales order movement :TEW done. total data 0
+2024-11-11 14:43:41.2374 Info 4. insert csv sales order movement product:TEW
+2024-11-11 14:43:41.2374 Info 4. insert csv sales order movement product :TEW done. total data 0
+2024-11-11 14:43:41.2374 Info 5. insert csv sales order invoice :TEW
+2024-11-11 14:43:41.2374 Info 5. insert csv sales order invoice :TEW done. total data 0
+2024-11-11 14:43:41.2374 Info 6. insert csv sales order invoice product :TEW
+2024-11-11 14:43:41.2374 Info 6. insert csv sales order invoice product :TEW done. total data 0
+2024-11-11 14:43:41.2374 Info 7. insert csv payment :TEW
+2024-11-11 14:43:41.2524 Info 7. insert csv payment :TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 8. insert csv invoice payment :TEW
+2024-11-11 14:43:41.2524 Info 8. insert csv invoice payment :TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 9. insert csv invoice credit note: TEW
+2024-11-11 14:43:41.2524 Info 9. insert csv invoice credit note TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 10. insert csv purchase order:TEW
+2024-11-11 14:43:41.2524 Info 10. insert csv purchase order TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 11. insert csv purchase order product:TEW
+2024-11-11 14:43:41.2524 Info 11. insert csv purchase order product TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 12. insert csv purchase order movement:TEW
+2024-11-11 14:43:41.2524 Info 12. insert csv purchase order movement TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 13. insert csv purchase order credit note:TEW
+2024-11-11 14:43:41.2524 Info 13. insert csv purchase order credit note TEW done. total data 0
+2024-11-11 14:43:41.2524 Info 14. insert csv purchase order credit note product:TEW
+2024-11-11 14:43:41.2524 Info 14. insert csv purchase order credit note product TEW done. total data 0
+2024-11-11 14:43:47.9176 Info no data found in file csv area : sub
+2024-11-11 14:43:48.8296 Info no data found in file csv area : sbw
+2024-11-11 14:43:50.0329 Info no data found in file csv area : koe
+2024-11-11 14:43:50.9493 Info no data found in file csv area : srg
+2024-11-11 14:43:51.5646 Info no data found in file csv area : srw
+2024-11-11 14:43:51.8885 Info no data found in file csv area : teg
+2024-11-11 14:43:52.2165 Info no data found in file csv area : tew
+2024-11-11 14:44:17.5316 Info ----------------------END READ FILE ZIP transaction_877_20241111121111.zip---------------------
+2024-11-11 19:46:44.8127 Info extract file:transaction_2608_20241111133001.zip
+2024-11-11 19:47:30.0255 Info ----------------------READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 19:49:03.7451 Info 1. insert csv sales order:SRW
+2024-11-11 19:49:04.6769 Info 1. insert csv sales order :SRW done. total data 2
+2024-11-11 19:49:04.6769 Info 2. insert csv sales order product:SRW
+2024-11-11 19:49:05.5921 Info 2. insert csv sales order product SRW done. total data 2
+2024-11-11 19:49:05.5921 Info 3. insert csv sales order movement :SRW
+2024-11-11 19:49:05.5921 Info 3. insert csv sales order movement :SRW done. total data 0
+2024-11-11 19:49:05.5991 Info 4. insert csv sales order movement product:SRW
+2024-11-11 19:49:05.5991 Info 4. insert csv sales order movement product :SRW done. total data 0
+2024-11-11 19:49:05.5991 Info 5. insert csv sales order invoice :SRW
+2024-11-11 19:49:05.5991 Info 5. insert csv sales order invoice :SRW done. total data 0
+2024-11-11 19:49:05.5991 Info 6. insert csv sales order invoice product :SRW
+2024-11-11 19:49:05.5991 Info 6. insert csv sales order invoice product :SRW done. total data 0
+2024-11-11 19:49:05.6138 Info 7. insert csv payment :SRW
+2024-11-11 19:49:06.5038 Info 7. insert csv payment :SRW done. total data 2
+2024-11-11 19:49:06.5038 Info 8. insert csv invoice payment :SRW
+2024-11-11 19:49:06.5038 Info 8. insert csv invoice payment :SRW done. total data 0
+2024-11-11 19:49:06.5038 Info 9. insert csv invoice credit note: SRW
+2024-11-11 19:49:06.5038 Info 9. insert csv invoice credit note SRW done. total data 0
+2024-11-11 19:49:06.5038 Info 10. insert csv purchase order:SRW
+2024-11-11 19:49:06.5038 Info 10. insert csv purchase order SRW done. total data 0
+2024-11-11 19:49:06.5038 Info 11. insert csv purchase order product:SRW
+2024-11-11 19:49:06.5038 Info 11. insert csv purchase order product SRW done. total data 0
+2024-11-11 19:49:06.5038 Info 12. insert csv purchase order movement:SRW
+2024-11-11 19:49:06.5038 Info 12. insert csv purchase order movement SRW done. total data 0
+2024-11-11 19:49:06.5038 Info 13. insert csv purchase order credit note:SRW
+2024-11-11 19:49:06.5038 Info 13. insert csv purchase order credit note SRW done. total data 0
+2024-11-11 19:49:06.5038 Info 14. insert csv purchase order credit note product:SRW
+2024-11-11 19:49:06.5038 Info 14. insert csv purchase order credit note product SRW done. total data 0
+2024-11-11 19:51:11.3167 Info extract file:transaction_2608_20241111133001.zip
+2024-11-11 19:51:12.3568 Info ----------------------READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 19:51:25.7768 Info 1. insert csv sales order:SRW
+2024-11-11 19:51:26.6724 Info 1. insert csv sales order :SRW done. total data 2
+2024-11-11 19:51:26.6724 Info 2. insert csv sales order product:SRW
+2024-11-11 19:51:27.5602 Info 2. insert csv sales order product SRW done. total data 2
+2024-11-11 19:51:27.5602 Info 3. insert csv sales order movement :SRW
+2024-11-11 19:51:27.5602 Info 3. insert csv sales order movement :SRW done. total data 0
+2024-11-11 19:51:27.5602 Info 4. insert csv sales order movement product:SRW
+2024-11-11 19:51:27.5602 Info 4. insert csv sales order movement product :SRW done. total data 0
+2024-11-11 19:51:27.5662 Info 5. insert csv sales order invoice :SRW
+2024-11-11 19:51:27.5662 Info 5. insert csv sales order invoice :SRW done. total data 0
+2024-11-11 19:51:27.5662 Info 6. insert csv sales order invoice product :SRW
+2024-11-11 19:51:27.5662 Info 6. insert csv sales order invoice product :SRW done. total data 0
+2024-11-11 19:51:27.5662 Info 7. insert csv payment :SRW
+2024-11-11 19:51:28.4634 Info 7. insert csv payment :SRW done. total data 2
+2024-11-11 19:51:28.4634 Info 8. insert csv invoice payment :SRW
+2024-11-11 19:51:28.4634 Info 8. insert csv invoice payment :SRW done. total data 0
+2024-11-11 19:51:28.4634 Info 9. insert csv invoice credit note: SRW
+2024-11-11 19:51:28.4634 Info 9. insert csv invoice credit note SRW done. total data 0
+2024-11-11 19:51:28.4634 Info 10. insert csv purchase order:SRW
+2024-11-11 19:51:28.4725 Info 10. insert csv purchase order SRW done. total data 0
+2024-11-11 19:51:28.4725 Info 11. insert csv purchase order product:SRW
+2024-11-11 19:51:28.4725 Info 11. insert csv purchase order product SRW done. total data 0
+2024-11-11 19:51:28.4725 Info 12. insert csv purchase order movement:SRW
+2024-11-11 19:51:28.4725 Info 12. insert csv purchase order movement SRW done. total data 0
+2024-11-11 19:51:28.4725 Info 13. insert csv purchase order credit note:SRW
+2024-11-11 19:51:28.4725 Info 13. insert csv purchase order credit note SRW done. total data 0
+2024-11-11 19:51:28.4725 Info 14. insert csv purchase order credit note product:SRW
+2024-11-11 19:51:28.4725 Info 14. insert csv purchase order credit note product SRW done. total data 0
+2024-11-11 19:57:25.9486 Info extract file:transaction_2608_20241111133001.zip
+2024-11-11 19:57:27.2432 Info ----------------------READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 19:57:36.0006 Info 1. insert csv sales order:SRW
+2024-11-11 19:57:36.8993 Info 1. insert csv sales order :SRW done. total data 2
+2024-11-11 19:57:36.8993 Info 2. insert csv sales order product:SRW
+2024-11-11 19:57:37.7944 Info 2. insert csv sales order product SRW done. total data 2
+2024-11-11 19:57:37.7944 Info 3. insert csv sales order movement :SRW
+2024-11-11 19:57:37.7944 Info 3. insert csv sales order movement :SRW done. total data 0
+2024-11-11 19:57:37.7944 Info 4. insert csv sales order movement product:SRW
+2024-11-11 19:57:37.7944 Info 4. insert csv sales order movement product :SRW done. total data 0
+2024-11-11 19:57:37.7944 Info 5. insert csv sales order invoice :SRW
+2024-11-11 19:57:37.7944 Info 5. insert csv sales order invoice :SRW done. total data 0
+2024-11-11 19:57:37.7944 Info 6. insert csv sales order invoice product :SRW
+2024-11-11 19:57:37.8005 Info 6. insert csv sales order invoice product :SRW done. total data 0
+2024-11-11 19:57:37.8005 Info 7. insert csv payment :SRW
+2024-11-11 19:57:38.7089 Info 7. insert csv payment :SRW done. total data 2
+2024-11-11 19:57:38.7089 Info 8. insert csv invoice payment :SRW
+2024-11-11 19:57:38.7089 Info 8. insert csv invoice payment :SRW done. total data 0
+2024-11-11 19:57:38.7089 Info 9. insert csv invoice credit note: SRW
+2024-11-11 19:57:38.7089 Info 9. insert csv invoice credit note SRW done. total data 0
+2024-11-11 19:57:38.7089 Info 10. insert csv purchase order:SRW
+2024-11-11 19:57:38.7089 Info 10. insert csv purchase order SRW done. total data 0
+2024-11-11 19:57:38.7089 Info 11. insert csv purchase order product:SRW
+2024-11-11 19:57:38.7089 Info 11. insert csv purchase order product SRW done. total data 0
+2024-11-11 19:57:38.7229 Info 12. insert csv purchase order movement:SRW
+2024-11-11 19:57:38.7229 Info 12. insert csv purchase order movement SRW done. total data 0
+2024-11-11 19:57:38.7229 Info 13. insert csv purchase order credit note:SRW
+2024-11-11 19:57:38.7229 Info 13. insert csv purchase order credit note SRW done. total data 0
+2024-11-11 19:57:38.7229 Info 14. insert csv purchase order credit note product:SRW
+2024-11-11 19:57:38.7229 Info 14. insert csv purchase order credit note product SRW done. total data 0
+2024-11-11 19:58:17.9500 Info no data found in file csv area : tew
+2024-11-11 19:58:33.4789 Info ----------------------END READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 21:48:10.7588 Info extract file:transaction_2608_20241111133001.zip
+2024-11-11 21:48:22.7178 Info ----------------------READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 21:48:43.9628 Info 1. insert csv sales order:TEW
+2024-11-11 21:48:45.0600 Info 1. insert csv sales order :TEW done. total data 4
+2024-11-11 21:48:45.0600 Info 2. insert csv sales order product:TEW
+2024-11-11 21:48:45.0600 Info 2. insert csv sales order product TEW done. total data 0
+2024-11-11 21:48:45.0600 Info 3. insert csv sales order movement :TEW
+2024-11-11 21:48:45.0655 Info 3. insert csv sales order movement :TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 4. insert csv sales order movement product:TEW
+2024-11-11 21:48:45.0655 Info 4. insert csv sales order movement product :TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 5. insert csv sales order invoice :TEW
+2024-11-11 21:48:45.0655 Info 5. insert csv sales order invoice :TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 6. insert csv sales order invoice product :TEW
+2024-11-11 21:48:45.0655 Info 6. insert csv sales order invoice product :TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 7. insert csv payment :TEW
+2024-11-11 21:48:45.0655 Info 7. insert csv payment :TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 8. insert csv invoice payment :TEW
+2024-11-11 21:48:45.0655 Info 8. insert csv invoice payment :TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 9. insert csv invoice credit note: TEW
+2024-11-11 21:48:45.0655 Info 9. insert csv invoice credit note TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 10. insert csv purchase order:TEW
+2024-11-11 21:48:45.0655 Info 10. insert csv purchase order TEW done. total data 0
+2024-11-11 21:48:45.0655 Info 11. insert csv purchase order product:TEW
+2024-11-11 21:48:45.0813 Info 11. insert csv purchase order product TEW done. total data 0
+2024-11-11 21:48:45.0813 Info 12. insert csv purchase order movement:TEW
+2024-11-11 21:48:45.0813 Info 12. insert csv purchase order movement TEW done. total data 0
+2024-11-11 21:48:45.0813 Info 13. insert csv purchase order credit note:TEW
+2024-11-11 21:48:45.0813 Info 13. insert csv purchase order credit note TEW done. total data 0
+2024-11-11 21:48:45.0813 Info 14. insert csv purchase order credit note product:TEW
+2024-11-11 21:48:45.0813 Info 14. insert csv purchase order credit note product TEW done. total data 0
+2024-11-11 21:49:41.3247 Info tew:Execute job success!
+2024-11-11 21:50:29.3436 Info ----------------------END READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 21:55:03.2099 Info extract file:transaction_2608_20241111133001.zip
+2024-11-11 21:55:13.3558 Info ----------------------READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 21:57:59.2416 Info 1. insert csv sales order:TEW
+2024-11-11 21:58:00.4429 Info 1. insert csv sales order :TEW done. total data 4
+2024-11-11 21:58:00.4429 Info 2. insert csv sales order product:TEW
+2024-11-11 21:58:00.4429 Info 2. insert csv sales order product TEW done. total data 0
+2024-11-11 21:58:00.4429 Info 3. insert csv sales order movement :TEW
+2024-11-11 21:58:00.4429 Info 3. insert csv sales order movement :TEW done. total data 0
+2024-11-11 21:58:00.4429 Info 4. insert csv sales order movement product:TEW
+2024-11-11 21:58:00.4429 Info 4. insert csv sales order movement product :TEW done. total data 0
+2024-11-11 21:58:00.4429 Info 5. insert csv sales order invoice :TEW
+2024-11-11 21:58:00.4429 Info 5. insert csv sales order invoice :TEW done. total data 0
+2024-11-11 21:58:00.4429 Info 6. insert csv sales order invoice product :TEW
+2024-11-11 21:58:00.4560 Info 6. insert csv sales order invoice product :TEW done. total data 0
+2024-11-11 21:58:00.4560 Info 7. insert csv payment :TEW
+2024-11-11 21:58:00.4560 Info 7. insert csv payment :TEW done. total data 0
+2024-11-11 21:58:00.4560 Info 8. insert csv invoice payment :TEW
+2024-11-11 21:58:00.4560 Info 8. insert csv invoice payment :TEW done. total data 0
+2024-11-11 21:58:00.4560 Info 9. insert csv invoice credit note: TEW
+2024-11-11 21:58:00.4560 Info 9. insert csv invoice credit note TEW done. total data 0
+2024-11-11 21:58:00.4560 Info 10. insert csv purchase order:TEW
+2024-11-11 21:58:00.4560 Info 10. insert csv purchase order TEW done. total data 0
+2024-11-11 21:58:00.4560 Info 11. insert csv purchase order product:TEW
+2024-11-11 21:58:00.4560 Info 11. insert csv purchase order product TEW done. total data 0
+2024-11-11 21:58:00.4560 Info 12. insert csv purchase order movement:TEW
+2024-11-11 21:58:00.4560 Info 12. insert csv purchase order movement TEW done. total data 0
+2024-11-11 21:58:00.4726 Info 13. insert csv purchase order credit note:TEW
+2024-11-11 21:58:00.4726 Info 13. insert csv purchase order credit note TEW done. total data 0
+2024-11-11 21:58:00.4726 Info 14. insert csv purchase order credit note product:TEW
+2024-11-11 21:58:00.4726 Info 14. insert csv purchase order credit note product TEW done. total data 0
+2024-11-11 22:01:07.4203 Info extract file:transaction_2608_20241111133001.zip
+2024-11-11 22:01:09.1418 Info ----------------------READ FILE ZIP transaction_2608_20241111133001.zip---------------------
+2024-11-11 22:01:42.8527 Info 1. insert csv sales order:TEW
+2024-11-11 22:03:29.1524 Info 1. insert csv sales order :TEW done. total data 4
+2024-11-11 22:03:29.2255 Info 2. insert csv sales order product:TEW
+2024-11-11 22:03:29.7144 Info 2. insert csv sales order product TEW done. total data 0
+2024-11-11 22:03:29.7879 Info 3. insert csv sales order movement :TEW
+2024-11-11 22:03:32.3486 Info 3. insert csv sales order movement :TEW done. total data 0
+2024-11-11 22:03:32.4219 Info 4. insert csv sales order movement product:TEW
+2024-11-11 22:03:32.8489 Info 4. insert csv sales order movement product :TEW done. total data 0
+2024-11-11 22:03:32.9314 Info 5. insert csv sales order invoice :TEW
+2024-11-11 22:03:39.8542 Info 5. insert csv sales order invoice :TEW done. total data 0
+2024-11-11 22:03:39.9263 Info 6. insert csv sales order invoice product :TEW
+2024-11-11 22:03:40.3561 Info 6. insert csv sales order invoice product :TEW done. total data 0
+2024-11-11 22:03:40.4318 Info 7. insert csv payment :TEW
+2024-11-11 22:03:41.0458 Info 7. insert csv payment :TEW done. total data 0
+2024-11-11 22:03:41.1163 Info 8. insert csv invoice payment :TEW
+2024-11-11 22:03:41.7804 Info 8. insert csv invoice payment :TEW done. total data 0
+2024-11-11 22:03:41.8674 Info 9. insert csv invoice credit note: TEW
+2024-11-11 22:03:42.4915 Info 9. insert csv invoice credit note TEW done. total data 0
+2024-11-11 22:03:42.5675 Info 10. insert csv purchase order:TEW
+2024-11-11 22:03:43.1664 Info 10. insert csv purchase order TEW done. total data 0
+2024-11-11 22:03:43.2349 Info 11. insert csv purchase order product:TEW
+2024-11-11 22:03:43.6896 Info 11. insert csv purchase order product TEW done. total data 0
+2024-11-11 22:03:43.7686 Info 12. insert csv purchase order movement:TEW
+2024-11-11 22:03:44.3869 Info 12. insert csv purchase order movement TEW done. total data 0
+2024-11-11 22:03:44.4573 Info 13. insert csv purchase order credit note:TEW
+2024-11-11 22:03:45.0678 Info 13. insert csv purchase order credit note TEW done. total data 0
+2024-11-11 22:03:45.1414 Info 14. insert csv purchase order credit note product:TEW
+2024-11-11 22:03:45.5907 Info 14. insert csv purchase order credit note product TEW done. total data 0

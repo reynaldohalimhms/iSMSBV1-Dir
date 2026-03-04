@@ -1,0 +1,10 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+select distinct movement_code,purchase_order_code,customer_code,plant_code,movement_type_code,courier,CONVERT(VARCHAR,movement_date,120) movement_date,movement_status,cancellation_reason,CONVERT(VARCHAR,updated_at,120) updated_at 
+from ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob 
+where isnull(plant_code,'') <> '' and isnull(movement_type_code,'') <> '' and (isnull(sales_order_code,'') = '' and ISNULL(purchase_order_code,'') <> '')
+AND (updated_at > @startjob AND updated_at <= @endjob)

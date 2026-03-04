@@ -1,0 +1,15 @@
+2025-04-16 13:34:24.1808 Info ------Start Job------
+2025-04-16 13:34:26.4716 Info extract file:transaction_1344_20250415140108.zip
+2025-04-16 13:34:26.6546 Info ----------------------READ FILE ZIP transaction_1344_20250415140108.zip---------------------
+2025-04-16 13:38:13.1107 Error The specified path is invalid.
+
+2025-04-16 13:38:13.1308 Error Delete Temp Csv c:\\args\\bv1\\inbound\\transaction\transaction_1344_20250415140108_tempfile The process cannot access the file 'po_1344_20250415140108.csv' because it is being used by another process.
+2025-04-16 13:38:13.1308 Info ----------------------END READ FILE ZIP transaction_1344_20250415140108.zip---------------------
+2025-04-16 13:38:13.1308 Info file not found
+2025-04-16 13:38:13.1308 Info ------End Job------
+2025-04-16 13:38:56.3626 Info ------Start Job------
+2025-04-16 13:38:58.5598 Info extract file:transaction_1344_20250415140108.zip
+2025-04-16 13:38:58.9677 Info ----------------------READ FILE ZIP transaction_1344_20250415140108.zip---------------------
+2025-04-16 13:41:29.5291 Info ------Start Job------
+2025-04-16 13:41:30.1654 Info extract file:transaction_1344_20250415140108.zip
+2025-04-16 13:41:30.4089 Info ----------------------READ FILE ZIP transaction_1344_20250415140108.zip---------------------

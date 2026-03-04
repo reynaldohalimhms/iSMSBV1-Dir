@@ -1,0 +1,21 @@
+SELECT 
+	db_name() dbname,
+	dbschemas.[name] AS 'schema',
+    dbtables.[name] AS 'table_name',
+    dbindexes.[name] AS 'index_name',
+    ROUND(indexstats.avg_fragmentation_in_percent,2) avg_fragmentation_in_percent,
+    indexstats.page_count,
+    ROUND(indexstats.avg_page_space_used_in_percent,2) avg_page_space_used_in_percent
+FROM 
+    sys.dm_db_index_physical_stats(DB_ID(), NULL, NULL, NULL, 'DETAILED') AS indexstats
+    INNER JOIN sys.tables dbtables ON dbtables.[object_id] = indexstats.[object_id]
+    INNER JOIN sys.schemas dbschemas ON dbtables.[schema_id] = dbschemas.[schema_id]
+    INNER JOIN sys.indexes AS dbindexes ON dbindexes.[object_id] = indexstats.[object_id]
+        AND indexstats.index_id = dbindexes.index_id
+WHERE 
+    indexstats.avg_fragmentation_in_percent > 30e
+    AND indexstats.avg_page_space_used_in_percent < 75
+    and dbindexes.[name] IS NOT NULL
+ORDER BY 
+    indexstats.avg_fragmentation_in_percent DESC,
+    indexstats.avg_page_space_used_in_percent ASC;

@@ -1,0 +1,32 @@
+DECLARE @startjob DATETIME = CONVERT(DATE,DATEADD(month,-3,getdate()))
+
+SELECT
+	rtrim(PriceList.PriceListCode) as price_list_code,
+	rtrim(PriceList.PriceListDescription) as price_list_description,
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(PriceListProduct.PriceListProductPrice) as price,
+	rtrim(pct.PriceCategoryTypeCode) as price_category_type_code,
+	FORMAT(PriceListDate,'yyyy-MM-dd') as start_active_date,
+	rtrim(Pricelist.PriceListStatus) as price_list_status,
+	CONVERT(VARCHAR,PriceListModDate,120) as updated_at
+FROM
+	PriceList WITH (NOLOCK)
+INNER JOIN PriceListProduct ON
+	PriceList.PriceListId = PriceListProduct.PriceListProduct_PriceListId
+INNER JOIN ProductConversionRule WITH (NOLOCK) ON
+	PriceListProduct.PriceListProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId
+INNER JOIN Product ON
+	ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId
+INNER JOIN PriceCategoryPriceList pcpl WITH (NOLOCK) ON
+	pcpl.PriceCategoryPriceList_PriceListId = pricelist.PriceListId
+INNER JOIN PriceCategoryType pct WITH (NOLOCK) ON
+	pct.PriceCategoryTypeId = pcpl.PriceCategoryPriceList_PriceCategoryTypeId
+INNER JOIN ProductManufacturer WITH (NOLOCK) ON
+	Product.Product_ProductManufacturerId = ProductManufacturer.ProductManufacturerId
+WHERE
+	(RTRIM(PriceList.PriceListStatus) IN ('F','X'))
+	AND ProductManufacturercode = 'SCL'
+	AND Pricelist.PricelistDate >=@startjob
+order by
+	price_list_code,
+	product_code;

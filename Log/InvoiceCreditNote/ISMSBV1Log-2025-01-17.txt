@@ -1,0 +1,10 @@
+2025-01-17 08:41:42.2318 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 8eca9219eb904de1a2e24adf6316d097 => invoice_credit_note
+2025-01-17 08:41:42.8590 Info ----------invoice_credit_note::Query for CSV----------
+2025-01-17 08:41:42.8590 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-17 08:41:19
+2025-01-17 08:41:42.8590 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-01-17 08:41:42.8590 Info ---------Collection data invoice_credit_note---------------
+2025-01-17 08:41:43.3065 Info Collect data found invoice_credit_note 3
+2025-01-17 08:41:43.3065 Info Converting invoice_credit_note_9441_20250117084118.csv to csv...
+2025-01-17 08:41:43.3065 Info Convert invoice_credit_note_9441_20250117084118.csv to csv done
+2025-01-17 08:41:43.3065 Info End Job BV1-TRANSACTION - invoice_credit_note JobId: 8eca9219eb904de1a2e24adf6316d097. Duration 1 seconds
+2025-01-17 08:41:43.3065 Info =====================================================

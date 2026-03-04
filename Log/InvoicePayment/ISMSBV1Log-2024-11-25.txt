@@ -1,0 +1,15 @@
+2024-11-25 12:50:20.1870 Info Starting Job BV1-TRANSACTION - invoice_payment JobId: f60a445388e64d5b83171aed4efb0e7d => invoice_payment
+2024-11-25 12:50:20.8698 Info ----------invoice_payment::Query for CSV----------
+2024-11-25 12:50:20.8698 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-10-26 12:50:20, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:50:20.8821 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-10-26 12:50:20, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:50:20.8821 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2024-10-26 12:50:20, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:50:20.9000 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-10-26 12:50:20, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:50:20.9000 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-10-26 12:50:20, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:50:20.9123 Info ----------invoice_payment::Query for CSV Done----------
+2024-11-25 12:50:20.9123 Info ---------Collection data invoice_payment---------------
+2024-11-25 12:50:27.6804 Info Collect data found invoice_payment 185
+2024-11-25 12:50:27.6804 Info Converting invoice_payment_9336_20241125124821.csv to csv...
+2024-11-25 12:50:27.6804 Info Convert invoice_payment_9336_20241125124821.csv to csv done
+2024-11-25 12:50:27.7003 Info End Job BV1-TRANSACTION - invoice_payment JobId: f60a445388e64d5b83171aed4efb0e7d. Duration 7 seconds
+2024-11-25 12:50:27.7003 Info =====================================================
+2024-11-25 12:50:27.7003 Info task invoice_payment Done

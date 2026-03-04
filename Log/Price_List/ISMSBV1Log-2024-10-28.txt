@@ -1,0 +1,32 @@
+2024-10-28 18:58:40.6223 Info Starting Job BV1-PRICE_LIST -  JobId: 71905c97109f4fe88543e4247ffb9669 => 
+2024-10-28 18:59:15.7263 Info ----------Query for CSV----------
+2024-10-28 18:59:36.6451 Info Query from The database : SMSIndonesia_ID_BV1 is processing
+2024-10-28 18:59:36.7706 Info Filter Date Start:2024-10-28 18:46:42, Filter Date End:2024-10-28 18:58:40
+2024-10-28 18:59:38.9309 Info ----------Query for CSV Done----------
+2024-10-28 18:59:39.1598 Info Collection data...
+2024-10-28 19:04:49.5851 Info Collect data found 167279
+2024-10-28 19:04:50.9753 Info Collect data done
+2024-10-28 19:11:11.3524 Info Starting Job BV1-PRICE_LIST -  JobId: 9d460792ff154da49d8ea25e1be28571 => 
+2024-10-28 19:11:44.8342 Info ----------Query for CSV----------
+2024-10-28 19:11:49.6357 Info Query from The database : SMSIndonesia_ID_BV1 is processing
+2024-10-28 19:11:49.7434 Info Filter Date Start:2024-10-28 19:09:02, Filter Date End:2024-10-28 19:11:10
+2024-10-28 19:11:50.6105 Info ----------Query for CSV Done----------
+2024-10-28 19:11:51.0750 Info Collection data...
+2024-10-28 19:14:33.2915 Info Collect data found 167279
+2024-10-28 19:14:37.5385 Info Collect data done
+2024-10-28 19:14:43.6626 Info Converting price_list_18_20241028191110.csv to csv...
+2024-10-28 19:15:04.9486 Info Convert price_list_18_20241028191110.csv to csv done
+2024-10-28 19:15:15.7030 Info ----------CREATE FILE ZIP C:\args\Bv1\Outbound\PriceList\price_list_18_20241028191110.zip----------
+2024-10-28 19:15:35.3924 Info Call method: UploadCsvToS3Async
+2024-10-28 19:15:35.4104 Info Processing Upload next_gen/bv1/inbound/hms/price_list price_list_18_20241028191110.zip to S3
+2024-10-28 19:15:37.9583 Info Upload to S3 src-export-misi-qa price_list_18_20241028191110.zip Success.
+2024-10-28 19:15:37.9583 Info Process Upload price_list_18_20241028191110.zip to S3 Done
+2024-10-28 19:15:37.9583 Info Processing Upload next_gen/bv1/inbound/hms_backup/price_list price_list_18_20241028191110.zip to S3
+2024-10-28 19:15:38.7301 Info Upload to S3 src-export-misi-qa price_list_18_20241028191110.zip Success.
+2024-10-28 19:15:38.7301 Info Process Upload price_list_18_20241028191110.zip to S3 Done
+2024-10-28 19:15:38.7301 Info Processing Upload next_gen/bv1/outbound/vendor/price_list price_list_18_20241028191110.zip to S3
+2024-10-28 19:15:39.6202 Info Upload to S3 src-export-misi-qa price_list_18_20241028191110.zip Success.
+2024-10-28 19:15:39.6202 Info Process Upload price_list_18_20241028191110.zip to S3 Done
+2024-10-28 19:15:39.6202 Info Processing Upload next_gen/bv1/outbound/vendor_backup/price_list price_list_18_20241028191110.zip to S3
+2024-10-28 19:15:40.3596 Info Upload to S3 src-export-misi-qa price_list_18_20241028191110.zip Success.
+2024-10-28 19:15:40.3596 Info Process Upload price_list_18_20241028191110.zip to S3 Done

@@ -1,0 +1,15 @@
+2024-11-09 11:12:22.1843 Info Starting Job BV1-PRODUCT_AREA -  JobId: dcf2c0d4ac6546889c79f99f5260c464 => 
+2024-11-09 11:12:39.1904 Info ----------Query for CSV----------
+2024-11-09 11:13:21.5131 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-09 11:13:21.5131 Info Filter Date Start:2024-11-03 00:15:06, Filter Date End:2024-11-09 11:12:22
+2024-11-09 11:13:30.0111 Info Query from The database : SMSIndonesia_TEG_PRD is processing
+2024-11-09 11:13:30.0151 Info Filter Date Start:2024-11-03 00:15:06, Filter Date End:2024-11-09 11:12:22
+2024-11-09 11:13:34.4980 Info Query from The database : SMSIndonesia_TEW_PRD is processing
+2024-11-09 11:13:34.4980 Info Filter Date Start:2024-11-03 00:15:06, Filter Date End:2024-11-09 11:12:22
+2024-11-09 11:14:04.9739 Info Query from The database : SMSIndonesia_SRG_PRD is processing
+2024-11-09 11:14:05.5686 Info Filter Date Start:2024-11-03 00:15:06, Filter Date End:2024-11-09 11:12:22
+2024-11-09 11:14:12.0987 Info Query from The database : SMSIndonesia_SRW_PRD is processing
+2024-11-09 11:14:14.1824 Info Filter Date Start:2024-11-03 00:15:06, Filter Date End:2024-11-09 11:12:22
+2024-11-09 11:14:14.1903 Info ----------Query for CSV Done----------
+2024-11-09 11:14:14.2013 Info Collection data...
+2024-11-09 11:14:47.2177 Info Collect data found 5

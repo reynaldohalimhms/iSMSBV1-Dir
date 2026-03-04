@@ -1,0 +1,36 @@
+2025-07-02 14:59:11.8839 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 4115c5717f72476c9124eb41a5cc7439 => purchase_order_movement
+2025-07-02 14:59:12.5011 Info ----------purchase_order_movement::Query for CSV----------
+2025-07-02 14:59:12.5011 Info ----------purchase_order_movement::Query for CSV Done----------
+2025-07-02 14:59:12.5011 Info ---------Collection data purchase_order_movement---------------
+2025-07-02 14:59:12.8200 Info Collect data found purchase_order_movement 129
+2025-07-02 14:59:12.8200 Info Converting po_movement_10895_20250702145640.csv to csv...
+2025-07-02 14:59:12.8338 Info Convert po_movement_10895_20250702145640.csv to csv done
+2025-07-02 14:59:12.8480 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 4115c5717f72476c9124eb41a5cc7439. Duration 0 seconds
+2025-07-02 14:59:12.8480 Info =====================================================
+2025-07-02 15:07:11.1626 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 70af9a786a2b48dcb2aad171a56d5af2 => purchase_order_movement
+2025-07-02 15:07:11.7675 Info ----------purchase_order_movement::Query for CSV----------
+2025-07-02 15:07:11.7675 Info ----------purchase_order_movement::Query for CSV Done----------
+2025-07-02 15:07:11.7675 Info ---------Collection data purchase_order_movement---------------
+2025-07-02 15:07:12.0867 Info Collect data found purchase_order_movement 129
+2025-07-02 15:07:12.0867 Info Converting po_movement_10895_20250702150617.csv to csv...
+2025-07-02 15:07:12.0867 Info Convert po_movement_10895_20250702150617.csv to csv done
+2025-07-02 15:07:12.1023 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 70af9a786a2b48dcb2aad171a56d5af2. Duration 0 seconds
+2025-07-02 15:07:12.1023 Info =====================================================
+2025-07-02 15:28:25.9779 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: e0ac76754a324d45a98216c32d59875a => purchase_order_movement
+2025-07-02 15:28:26.6163 Info ----------purchase_order_movement::Query for CSV----------
+2025-07-02 15:28:26.6183 Info ----------purchase_order_movement::Query for CSV Done----------
+2025-07-02 15:28:26.6183 Info ---------Collection data purchase_order_movement---------------
+2025-07-02 15:28:26.9313 Info Collect data found purchase_order_movement 129
+2025-07-02 15:28:26.9313 Info Converting po_movement_10895_20250702152746.csv to csv...
+2025-07-02 15:28:26.9313 Info Convert po_movement_10895_20250702152746.csv to csv done
+2025-07-02 15:28:26.9313 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: e0ac76754a324d45a98216c32d59875a. Duration 0 seconds
+2025-07-02 15:28:26.9313 Info =====================================================
+2025-07-02 15:33:34.4034 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 15a6ba75f3574aea890c26cf8b3e5561 => purchase_order_movement
+2025-07-02 15:33:35.1570 Info ----------purchase_order_movement::Query for CSV----------
+2025-07-02 15:33:35.1570 Info ----------purchase_order_movement::Query for CSV Done----------
+2025-07-02 15:33:35.1570 Info ---------Collection data purchase_order_movement---------------
+2025-07-02 15:33:35.5725 Info Collect data found purchase_order_movement 129
+2025-07-02 15:33:35.5725 Info Converting po_movement_10895_20250702153245.csv to csv...
+2025-07-02 15:33:35.5881 Info Convert po_movement_10895_20250702153245.csv to csv done
+2025-07-02 15:33:35.5881 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 15a6ba75f3574aea890c26cf8b3e5561. Duration 1 seconds
+2025-07-02 15:33:35.6038 Info =====================================================

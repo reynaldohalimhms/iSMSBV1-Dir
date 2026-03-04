@@ -1,0 +1,81 @@
+2024-12-24 09:31:48.0518 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 8f931b08800f4bf8b32de896e3248142 => purchase_order_movement
+2024-12-24 09:31:48.6600 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 09:31:48.6756 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 09:31:48.6756 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 09:31:48.9679 Info Collect data purchase_order_movement not found
+2024-12-24 09:31:48.9679 Info Converting po_movement_9428_20241224093025.csv to csv...
+2024-12-24 09:31:48.9735 Info Convert po_movement_9428_20241224093025.csv to csv done
+2024-12-24 09:31:48.9735 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 8f931b08800f4bf8b32de896e3248142. Duration 0 seconds
+2024-12-24 09:31:48.9735 Info =====================================================
+2024-12-24 09:33:43.3210 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: aeaf1ddd31b54da1a429c96155777b39 => purchase_order_movement
+2024-12-24 09:33:43.9101 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 09:33:43.9151 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 09:33:43.9151 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 09:33:44.2100 Info Collect data purchase_order_movement not found
+2024-12-24 09:33:44.2100 Info Converting po_movement_9429_20241224093321.csv to csv...
+2024-12-24 09:33:44.2100 Info Convert po_movement_9429_20241224093321.csv to csv done
+2024-12-24 09:33:44.2100 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: aeaf1ddd31b54da1a429c96155777b39. Duration 0 seconds
+2024-12-24 09:33:44.2100 Info =====================================================
+2024-12-24 09:37:59.0704 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: d50b746fb4d848388fc63c675a302adc => purchase_order_movement
+2024-12-24 09:37:59.6553 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 09:37:59.6553 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 09:37:59.6553 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 09:37:59.9400 Info Collect data purchase_order_movement not found
+2024-12-24 09:37:59.9400 Info Converting po_movement_9429_20241224093737.csv to csv...
+2024-12-24 09:37:59.9400 Info Convert po_movement_9429_20241224093737.csv to csv done
+2024-12-24 09:37:59.9570 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: d50b746fb4d848388fc63c675a302adc. Duration 0 seconds
+2024-12-24 09:37:59.9589 Info =====================================================
+2024-12-24 10:04:08.3482 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: b3629d811fad4d409b495766a8db5e2f => purchase_order_movement
+2024-12-24 10:04:08.9378 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 10:04:08.9378 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 10:04:08.9378 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 10:04:09.2475 Info Collect data purchase_order_movement not found
+2024-12-24 10:04:09.2475 Info Converting po_movement_9429_20241224100345.csv to csv...
+2024-12-24 10:04:09.2475 Info Convert po_movement_9429_20241224100345.csv to csv done
+2024-12-24 10:04:09.2585 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: b3629d811fad4d409b495766a8db5e2f. Duration 0 seconds
+2024-12-24 10:04:09.2585 Info =====================================================
+2024-12-24 10:09:18.6339 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: efe94effcae94d939cb55a668428bcf2 => purchase_order_movement
+2024-12-24 10:09:19.2413 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 10:09:19.2413 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 10:09:19.2413 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 10:09:19.5453 Info Collect data purchase_order_movement not found
+2024-12-24 10:09:19.5453 Info Converting po_movement_9430_20241224100856.csv to csv...
+2024-12-24 10:09:19.5453 Info Convert po_movement_9430_20241224100856.csv to csv done
+2024-12-24 10:09:19.5544 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: efe94effcae94d939cb55a668428bcf2. Duration 0 seconds
+2024-12-24 10:09:19.5544 Info =====================================================
+2024-12-24 10:11:41.2432 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: a78515f5a5584c64bffd07c17d62cb73 => purchase_order_movement
+2024-12-24 10:11:41.8451 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 10:11:41.8494 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 10:11:41.8494 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 10:11:42.1293 Info Collect data purchase_order_movement not found
+2024-12-24 10:11:42.1456 Info Converting po_movement_9430_20241224101116.csv to csv...
+2024-12-24 10:11:42.1456 Info Convert po_movement_9430_20241224101116.csv to csv done
+2024-12-24 10:11:42.1456 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: a78515f5a5584c64bffd07c17d62cb73. Duration 0 seconds
+2024-12-24 10:11:42.1456 Info =====================================================
+2024-12-24 10:14:33.7101 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 56bfe230419f459e9110ada786c7ec4b => purchase_order_movement
+2024-12-24 10:14:34.2931 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 10:14:34.3057 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 10:14:34.3057 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 10:14:34.5999 Info Collect data purchase_order_movement not found
+2024-12-24 10:14:34.5999 Info Converting po_movement_9430_20241224101411.csv to csv...
+2024-12-24 10:14:34.5999 Info Convert po_movement_9430_20241224101411.csv to csv done
+2024-12-24 10:14:34.6140 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 56bfe230419f459e9110ada786c7ec4b. Duration 0 seconds
+2024-12-24 10:14:34.6140 Info =====================================================
+2024-12-24 10:18:09.5936 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: 7375ce2700204a6fb8c8c3835056e9a4 => purchase_order_movement
+2024-12-24 10:18:10.1774 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 10:18:10.1774 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 10:18:10.1774 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 10:18:10.4815 Info Collect data purchase_order_movement not found
+2024-12-24 10:18:10.4815 Info Converting po_movement_9430_20241224101747.csv to csv...
+2024-12-24 10:18:10.4895 Info Convert po_movement_9430_20241224101747.csv to csv done
+2024-12-24 10:18:10.4895 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 7375ce2700204a6fb8c8c3835056e9a4. Duration 0 seconds
+2024-12-24 10:18:10.4895 Info =====================================================
+2024-12-24 10:26:45.8184 Info Starting Job BV1-TRANSACTION - purchase_order_movement JobId: c8f416dac219495b9ac809dd2927a235 => purchase_order_movement
+2024-12-24 10:26:46.4115 Info ----------purchase_order_movement::Query for CSV----------
+2024-12-24 10:26:46.4115 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-12-24 10:26:46.4115 Info ---------Collection data purchase_order_movement---------------
+2024-12-24 10:26:46.7051 Info Collect data purchase_order_movement not found
+2024-12-24 10:26:46.7051 Info Converting po_movement_9430_20241224102623.csv to csv...
+2024-12-24 10:26:46.7051 Info Convert po_movement_9430_20241224102623.csv to csv done
+2024-12-24 10:26:46.7201 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: c8f416dac219495b9ac809dd2927a235. Duration 0 seconds
+2024-12-24 10:26:46.7201 Info =====================================================

@@ -1,0 +1,4 @@
+select distinct movement_code,sales_order_code,customer_code,plant_code,movement_type_code,courier,movement_date,movement_status,cancellation_reason,updated_at 
+from [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp 
+where isnull(plant_code,'') <> '' and (isnull(sales_order_code,'') <> '' and ISNULL(purchase_order_code,'') = '')
+and LEFT(movement_code,3) ='$$AREACODE$$'

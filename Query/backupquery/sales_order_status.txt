@@ -1,0 +1,12 @@
+SELECT
+	rtrim(so.SalesOrderCode) sales_code,
+	rtrim(i.InvoiceCode) invoice_code,
+	rtrim(i.InvoiceLegalNumber) invoice_legal_number,
+	rtrim(so.SalesOrderStatus) status,
+	CONVERT(varchar,so.SalesOrderModDate,120) updated_at
+FROM
+	dbo.SalesOrder so WITH (nolock)
+INNER JOIN dbo.Invoice i WITH (nolock) ON
+	i.Invoice_SalesOrderId = so.SalesOrderId
+WHERE
+	so.SalesOrderModDate > '$$FILTER_DATE$$'

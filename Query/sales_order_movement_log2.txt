@@ -1,0 +1,27 @@
+MERGE INTO ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob AS t
+USING (
+    SELECT movement_code, 
+           MAX(plant_code) AS plant_code, 
+           MAX(movement_type_code) AS movement_type_code, 
+           MAX(courier) AS courier,
+           MAX(sales_order_code) AS sales_order_code,
+           MAX(purchase_order_code) AS purchase_order_code,
+           MAX(customer_code) AS customer_code,
+           MAX(movement_date) AS movement_date,
+           MAX(movement_status) AS movement_status,
+           MAX(cancellation_reason) AS cancellation_reason,
+           MAX(updated_at) AS updated_at
+    FROM ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp
+    GROUP BY movement_code
+) AS s
+ON (t.movement_code = s.movement_code)
+WHEN MATCHED THEN 
+	UPDATE SET 
+		t.plant_code = s.plant_code,
+		t.movement_type_code = s.movement_type_code,
+		t.courier = s.courier,
+        t.movement_status = s.movement_status,
+        t.updated_at = GETDATE()
+WHEN NOT MATCHED THEN 
+	INSERT (movement_code,sales_order_code,purchase_order_code,customer_code,plant_code,movement_type_code,courier,movement_date,movement_status,cancellation_reason,updated_at)
+	VALUES (s.movement_code,s.sales_order_code,s.purchase_order_code,s.customer_code,s.plant_code,s.movement_type_code,s.courier,s.movement_date,s.movement_status,s.cancellation_reason,GETDATE());

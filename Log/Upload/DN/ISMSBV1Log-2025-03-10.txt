@@ -1,0 +1,9 @@
+2025-03-10 19:26:44.1538 Info --------Start job for upload bv1-upload_dn 756a227ab4e74a7a801b92a4a9888987--------
+2025-03-10 19:28:04.0118 Info upload to s3 started
+2025-03-10 19:28:13.1843 Info Upload to S3 src-export-misi-qa DN_528_20250307165518.zip Success.
+2025-03-10 19:28:20.0027 Info upload to s3 completed
+2025-03-10 19:28:33.0131 Error Bulk insert error iSMSBV1_Logger: SqlDateTime overflow. Must be between 1/1/1753 12:00:00 AM and 12/31/9999 11:59:59 PM.
+2025-03-10 19:31:59.7705 Info --------Start job for upload bv1-upload_dn c07316ee5c9e4d668f82da7d5b03ea8d--------
+2025-03-10 19:32:08.1634 Info upload to s3 started
+2025-03-10 19:32:14.3739 Info Upload to S3 src-export-misi-qa DN_3134_20250211061423.zip Success.
+2025-03-10 19:32:19.9856 Info upload to s3 completed

@@ -1,0 +1,61 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+
+;
+WITH IncompleteLogs AS (
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('creditnote','creditnoteproduct') 
+	and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+),
+LatestTransaction AS (
+	Select CreditNote.CreditNoteCode,PurchaseOrder.PurchaseOrderId,PurchaseOrder.PurchaseOrderCode,CreditNote.CreditNoteLegalNumber,CreditNote.CreditNoteIssueDate,
+	CreditNote.CreditNoteStatus,CreditNote.CreditNoteModDate,PurchaseOrder.PurchaseOrderOrder_CustomerId,
+	CreditNote.CreditNote_CancellationReasonId,CreditNote.CreditNoteNetAmountDocCur,PurchaseOrderModDate
+	
+	FROM PurchaseOrder
+	INNER JOIN CreditNote ON CreditNote.CreditNote_PurchaseOrderId = PurchaseOrder.PurchaseOrderId
+	LEFT JOIN IncompleteLogs ilog on ilog.transaction_code = CreditNote.CreditNoteCode
+	WHERE
+	(
+    	ilog.transaction_code IS NULL
+		OR (NOT EXISTS ( 
+			SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+			and log.transaction_code = CreditNote.CreditNoteCode AND log.transaction_type IN ('creditnote','creditnoteproduct')	
+		)
+		OR ilog.last_updated_at < CreditNote.CreditNoteModDate)
+    )
+    AND
+	(
+		(RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'E'	AND RTRIM(CreditNote.CreditNoteStatus) = 'I') OR
+		(RTRIM(PurchaseOrder.PurchaseOrderStatus) in ('X', 'C') AND RTRIM(CreditNote.CreditNoteStatus) in ('X')) OR
+		RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'C'
+	) 
+	AND (CreditNote.CreditNoteModDate > @startjob AND (@endjob IS NULL OR CreditNote.CreditNoteModDate <= @endjob))
+	AND LEFT(CreditNote.CreditNoteLegalNumber,1) in ('B', 'C', 'O')
+	AND (RTRIM(PurchaseOrder.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(PurchaseOrder.PurchaseOrderReferenceNumber,1)='O')
+)
+SELECT
+DISTINCT
+		rtrim(CteCreditNote.PurchaseOrderCode) as purchase_order_code,
+		rtrim(CteCreditNote.CreditNoteCode) as credit_note_code,
+		rtrim(Product.ProductCode) as product_code,
+		rtrim(PurchaseOrderProduct.PurchaseOrderProductNetAmountDocCur) as price,
+		rtrim(PurchaseOrderProduct.PurchaseOrderProductQuantity) as quantity,
+		CONVERT(VARCHAR,PurchaseOrderProduct.PurchaseOrderProductModDate,120) as updated_at
+	FROM
+		LatestTransaction CteCreditNote
+	INNER JOIN PurchaseOrderProduct ON CteCreditNote.PurchaseOrderId = PurchaseOrderProduct.PurchaseOrderProduct_PurchaseOrderId
+	INNER JOIN ProductConversionRule WITH (NOLOCK) ON PurchaseOrderProduct.PurchaseOrderProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId
+	INNER JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId

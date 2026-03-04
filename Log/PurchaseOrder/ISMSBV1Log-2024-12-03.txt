@@ -1,0 +1,10 @@
+2024-12-03 12:46:35.5477 Info Starting Job BV1-TRANSACTION - purchase_order JobId: c12c1a56ab4a4129b531d826e979a80c => purchase_order
+2024-12-03 12:46:36.1903 Info ----------purchase_order::Query for CSV----------
+2024-12-03 12:46:36.1903 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:29:54
+2024-12-03 12:46:36.1903 Info ----------purchase_order::Query for CSV Done----------
+2024-12-03 12:46:36.1903 Info ---------Collection data purchase_order---------------
+2024-12-03 12:46:45.9759 Info Collect data found purchase_order 9
+2024-12-03 12:46:45.9759 Info Converting po_9354_20241203122951.csv to csv...
+2024-12-03 12:46:45.9759 Info Convert po_9354_20241203122951.csv to csv done
+2024-12-03 12:46:45.9987 Info End Job BV1-TRANSACTION - purchase_order JobId: c12c1a56ab4a4129b531d826e979a80c. Duration 10 seconds
+2024-12-03 12:46:45.9987 Info =====================================================

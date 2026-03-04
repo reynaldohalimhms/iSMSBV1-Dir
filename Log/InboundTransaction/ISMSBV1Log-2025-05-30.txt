@@ -1,0 +1,40 @@
+2025-05-30 08:11:29.6053 Info ------Start Job------
+2025-05-30 08:11:35.9417 Info Download file from S3
+2025-05-30 08:11:44.0149 Info Download file from S3 Done
+2025-05-30 08:12:48.4803 Info ------End Job------
+2025-05-30 08:16:00.2297 Info ------Start Job------
+2025-05-30 08:16:02.9690 Info Download file from S3
+2025-05-30 08:16:06.9289 Info Download file from S3 Done
+2025-05-30 08:16:47.8735 Info ------Start Job------
+2025-05-30 08:16:51.7011 Info Download file from S3
+2025-05-30 08:16:54.7564 Info Download file from S3 Done
+2025-05-30 08:18:25.4810 Info extract file:transaction_1601_20250528180612.zip
+2025-05-30 08:20:23.8910 Info extract file:transaction_1602_20250528184603.zip
+2025-05-30 08:21:24.7360 Info ----------------------READ FILE ZIP transaction_1601_20250528180612.zip---------------------
+2025-05-30 08:43:08.6919 Info ------Start Job------
+2025-05-30 08:43:31.8633 Info Download file from S3
+2025-05-30 08:43:38.8642 Info Download file from S3 Done
+2025-05-30 08:51:01.5719 Info ------Start Job------
+2025-05-30 08:51:03.6907 Info Download file from S3
+2025-05-30 08:51:04.5836 Info Download file from S3 Done
+2025-05-30 08:51:51.9586 Error Failed extract file:transaction_1399_20250516160451 :bad password
+2025-05-30 08:52:15.6392 Error Failed extract file:transaction_1400_20250516162039 :bad password
+2025-05-30 08:52:26.9609 Error Failed extract file:transaction_1401_20250516163143 :bad password
+2025-05-30 08:54:17.3131 Info ------Start Job------
+2025-05-30 08:54:19.0656 Info Download file from S3
+2025-05-30 08:54:19.9106 Info Download file from S3 Done
+2025-05-30 08:54:39.2483 Error Failed extract file:transaction_1399_20250516160451 :bad password password=a694389396f09e672fc8920e364467f14df69046e3427b9fdbe145ddb24f911b
+2025-05-30 08:54:41.4805 Error Failed extract file:transaction_1400_20250516162039 :bad password password=5177f3bc9985ed3e951ca120e2b475baaa5732551e5a40a09b7ec279ef477e26
+2025-05-30 08:54:45.3875 Error Failed extract file:transaction_1401_20250516163143 :bad password password=9a9cf7dd4af3d726a58249e7d388020e3903feb416ccebec69ee8105134e4ac7
+2025-05-30 09:12:34.0410 Info ------Start Job------
+2025-05-30 09:14:09.6698 Info Download file from S3
+2025-05-30 09:14:10.7899 Info Download file from S3 Done
+2025-05-30 09:19:16.9285 Info extract file:transaction_1601_20250528180612.zip
+2025-05-30 09:24:03.2193 Info extract file:transaction_1602_20250528184603.zip
+2025-05-30 09:24:32.7071 Error Index was outside the bounds of the array.
+2025-05-30 09:24:32.7147 Info ------End Job------
+2025-05-30 09:24:48.8859 Info ------Start Job------
+2025-05-30 09:24:50.3572 Info Download file from S3
+2025-05-30 09:24:51.3112 Info Download file from S3 Done
+2025-05-30 09:30:00.5867 Info extract file:transaction_1601_20250528180612.zip
+2025-05-30 09:34:46.1288 Info extract file:transaction_1602_20250528184603.zip

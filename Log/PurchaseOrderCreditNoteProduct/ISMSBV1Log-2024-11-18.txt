@@ -1,0 +1,11 @@
+2024-11-18 18:04:49.1612 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 6041ca20f68644f79da376de2d5d3134 => purchase_order_credit_note_product
+2024-11-18 18:09:27.8308 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 30a58e1cd2c14a6faef5c06f2b05151d => purchase_order_credit_note_product
+2024-11-18 18:10:40.3336 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 748082e3ec644d7d9a3782d18274ab41 => purchase_order_credit_note_product
+2024-11-18 18:20:23.3475 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 1e5807ed3fb845928a26b0fa00a24689 => purchase_order_credit_note_product
+2024-11-18 18:24:12.1345 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 866ad0315de54413853eab26bc24cf2e => purchase_order_credit_note_product
+2024-11-18 18:27:32.5533 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 1a47e11744fd447f8b4db1d53da84141 => purchase_order_credit_note_product
+2024-11-18 18:46:03.5272 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 986c2432d147423e95df3a7de39a4d00 => purchase_order_credit_note_product
+2024-11-18 18:46:03.5272 Info -----Process purchase_order_movement------
+2024-11-18 19:25:46.9170 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b => purchase_order_credit_note_product
+2024-11-18 19:32:11.0193 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74 => purchase_order_credit_note_product
+2024-11-18 20:48:25.6046 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: b2ce716a37f74ddf929684538c754e80 => purchase_order_credit_note_product

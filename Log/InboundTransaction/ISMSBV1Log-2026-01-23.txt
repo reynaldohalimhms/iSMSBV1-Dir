@@ -1,0 +1,108 @@
+2026-01-23 09:53:17.1786 Info ------Start Job------
+2026-01-23 09:53:37.3359 Info Download file from S3 started
+2026-01-23 09:53:39.3467 Error ⛔ Access object file S3: The AWS Access Key Id you provided does not exist in our records.
+2026-01-23 09:53:42.4254 Info ✅ file download from s3 : 0
+2026-01-23 09:53:43.7045 Info ⛔ file detected from s3 : 0
+2026-01-23 09:53:45.4726 Info Download file from S3 completed
+2026-01-23 10:01:06.9195 Info ------Start Job------
+2026-01-23 10:01:10.7651 Info Download file from S3 started
+2026-01-23 10:01:13.9808 Info ✅ Download file from S3:transaction_12778_20260123093619.zip
+2026-01-23 10:01:14.1384 Info ✅ Download file from S3:transaction_12777_20260122142125.zip
+2026-01-23 10:01:14.1384 Info ✅ Download file from S3:transaction_12773_20260122100620.zip
+2026-01-23 10:01:14.1384 Info ✅ Download file from S3:transaction_12776_20260122141617.zip
+2026-01-23 10:01:14.1540 Info ✅ Download file from S3:transaction_12775_20260122135117.zip
+2026-01-23 10:01:14.1697 Info ✅ Download file from S3:transaction_12774_20260122101121.zip
+2026-01-23 10:02:20.4571 Info ------Start Job------
+2026-01-23 10:02:23.2860 Info Download file from S3 started
+2026-01-23 10:02:23.5138 Info ✅ file download from s3 : 0
+2026-01-23 10:02:24.0700 Info ⛔ file detected from s3 : 0
+2026-01-23 10:02:27.1886 Info Download file from S3 completed
+2026-01-23 10:03:19.4628 Info ------Start Job------
+2026-01-23 10:03:19.7765 Info Download file from S3 started
+2026-01-23 10:03:19.7765 Info ✅ file download from s3 : 0
+2026-01-23 10:03:19.7765 Info ⛔ file detected from s3 : 0
+2026-01-23 10:03:19.7765 Info Download file from S3 completed
+2026-01-23 10:03:51.1581 Info extract file:transaction_2388_20250310105113.zip
+2026-01-23 10:04:28.5717 Info ----------------------READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:07:30.7975 Info ------Start Job------
+2026-01-23 10:07:31.1065 Info Download file from S3 started
+2026-01-23 10:07:31.1065 Info ✅ file download from s3 : 0
+2026-01-23 10:07:31.1065 Info ⛔ file detected from s3 : 0
+2026-01-23 10:07:31.1065 Info Download file from S3 completed
+2026-01-23 10:07:34.1640 Info extract file:transaction_2388_20250310105113.zip
+2026-01-23 10:07:35.8467 Info ----------------------READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:09:45.0026 Info 1. insert csv sales order :SUB. total data 1
+2026-01-23 10:10:07.4520 Info 7. insert csv payment :SUB. total data 1
+2026-01-23 10:10:08.1035 Info 10. insert csv purchase order SUB. total data 2
+2026-01-23 10:10:08.7548 Info 11. insert csv purchase order product SUB. total data 1
+2026-01-23 10:10:09.4090 Info 13. insert csv purchase order credit note SUB. total data 1
+2026-01-23 10:10:10.0905 Info 14. insert csv purchase order credit note product SUB. total data 1
+2026-01-23 10:10:50.2812 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SUB_QAS;Integrated Security=True;Connection Timeout=300;::::::Invalid column name 'transaction_status'.
+2026-01-23 10:15:24.4932 Info ------Start Job------
+2026-01-23 10:15:24.8455 Info Download file from S3 started
+2026-01-23 10:15:24.8455 Info ✅ file download from s3 : 0
+2026-01-23 10:15:24.8455 Info ⛔ file detected from s3 : 0
+2026-01-23 10:15:24.8455 Info Download file from S3 completed
+2026-01-23 10:15:27.4844 Info extract file:transaction_2388_20250310105113.zip
+2026-01-23 10:15:33.5764 Info ----------------------READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:15:42.2398 Info 1. insert csv sales order :SUB. total data 1
+2026-01-23 10:15:42.9130 Info 7. insert csv payment :SUB. total data 1
+2026-01-23 10:15:43.5656 Info 10. insert csv purchase order SUB. total data 2
+2026-01-23 10:15:44.2119 Info 11. insert csv purchase order product SUB. total data 1
+2026-01-23 10:15:44.8819 Info 13. insert csv purchase order credit note SUB. total data 1
+2026-01-23 10:15:45.5306 Info 14. insert csv purchase order credit note product SUB. total data 1
+2026-01-23 10:16:05.5864 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SUB_QAS;Integrated Security=True;Connection Timeout=300;::::::Invalid column name 'transaction_status'.
+2026-01-23 10:16:05.5864 Error Execute job inbound: sub-transaction_2388_20250310105113.zip-Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SUB_QAS;Integrated Security=True;Connection Timeout=300;::::::Invalid column name 'transaction_status'.
+2026-01-23 10:16:05.5864 Info ----------------------END READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:16:05.5864 Info ------End Job------
+2026-01-23 10:16:54.4359 Info ------Start Job------
+2026-01-23 10:16:54.7629 Info Download file from S3 started
+2026-01-23 10:16:54.7629 Info ✅ file download from s3 : 0
+2026-01-23 10:16:54.7629 Info ⛔ file detected from s3 : 0
+2026-01-23 10:16:54.7629 Info Download file from S3 completed
+2026-01-23 10:16:57.4478 Info extract file:transaction_2388_20250310105113.zip
+2026-01-23 10:16:59.4980 Info ----------------------READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:17:09.3062 Info 1. insert csv sales order :SUB. total data 1
+2026-01-23 10:17:10.0447 Info 7. insert csv payment :SUB. total data 1
+2026-01-23 10:17:10.7351 Info 10. insert csv purchase order SUB. total data 2
+2026-01-23 10:17:11.4110 Info 11. insert csv purchase order product SUB. total data 1
+2026-01-23 10:17:12.0945 Info 13. insert csv purchase order credit note SUB. total data 1
+2026-01-23 10:17:12.7690 Info 14. insert csv purchase order credit note product SUB. total data 1
+2026-01-23 10:17:55.8310 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SUB_QAS;Integrated Security=True;Connection Timeout=300;::::::Invalid column name 'transaction_status'.
+2026-01-23 10:21:46.1828 Info ------Start Job------
+2026-01-23 10:21:46.4670 Info Download file from S3 started
+2026-01-23 10:21:46.4670 Info ✅ file download from s3 : 0
+2026-01-23 10:21:46.4670 Info ⛔ file detected from s3 : 0
+2026-01-23 10:21:46.4670 Info Download file from S3 completed
+2026-01-23 10:21:49.5080 Info extract file:transaction_2388_20250310105113.zip
+2026-01-23 10:21:51.2999 Info ----------------------READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:21:59.8626 Info 1. insert csv sales order :SUB. total data 1
+2026-01-23 10:22:00.5247 Info 7. insert csv payment :SUB. total data 1
+2026-01-23 10:22:01.1826 Info 10. insert csv purchase order SUB. total data 2
+2026-01-23 10:22:01.8314 Info 11. insert csv purchase order product SUB. total data 1
+2026-01-23 10:22:02.4785 Info 13. insert csv purchase order credit note SUB. total data 1
+2026-01-23 10:22:03.1342 Info 14. insert csv purchase order credit note product SUB. total data 1
+2026-01-23 10:52:56.1898 Info ------Start Job------
+2026-01-23 10:52:56.5159 Info Download file from S3 started
+2026-01-23 10:52:56.5159 Info ✅ file download from s3 : 0
+2026-01-23 10:52:56.5159 Info ⛔ file detected from s3 : 0
+2026-01-23 10:52:56.5159 Info Download file from S3 completed
+2026-01-23 10:53:13.0547 Info extract file:transaction_2389_20250310113614.zip
+2026-01-23 10:53:20.3638 Info ----------------------READ FILE ZIP transaction_2389_20250310113614.zip---------------------
+2026-01-23 10:53:33.6742 Info 10. insert csv purchase order SUB. total data 1
+2026-01-23 10:53:34.3268 Info 11. insert csv purchase order product SUB. total data 1
+2026-01-23 10:53:34.9934 Info 13. insert csv purchase order credit note SUB. total data 1
+2026-01-23 10:53:35.6506 Info 14. insert csv purchase order credit note product SUB. total data 1
+2026-01-23 10:55:57.6375 Info ------Start Job------
+2026-01-23 10:55:57.9999 Info Download file from S3 started
+2026-01-23 10:55:57.9999 Info ✅ file download from s3 : 0
+2026-01-23 10:55:57.9999 Info ⛔ file detected from s3 : 0
+2026-01-23 10:55:57.9999 Info Download file from S3 completed
+2026-01-23 10:56:01.1802 Info extract file:transaction_2388_20250310105113.zip
+2026-01-23 10:56:03.4802 Info ----------------------READ FILE ZIP transaction_2388_20250310105113.zip---------------------
+2026-01-23 10:56:12.3726 Info 1. insert csv sales order :SUB. total data 1
+2026-01-23 10:56:13.1369 Info 7. insert csv payment :SUB. total data 1
+2026-01-23 10:56:13.8233 Info 10. insert csv purchase order SUB. total data 2
+2026-01-23 10:56:14.5376 Info 11. insert csv purchase order product SUB. total data 1
+2026-01-23 10:56:15.2244 Info 13. insert csv purchase order credit note SUB. total data 1
+2026-01-23 10:56:15.8908 Info 14. insert csv purchase order credit note product SUB. total data 1

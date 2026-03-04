@@ -1,0 +1,118 @@
+<?xml version="1.0"?>
+<SqlWorkbenchSqlProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="BV1_Query">
+  <Items>
+    <LogicalFolder Name="Connections" Type="2" Sorted="true">
+      <Items>
+        <ConnectionNode Name="PMICHLAUDEV42\QAS:PMI\mmuhamma6">
+          <Created>2024-08-19T08:33:24.2407027+07:00</Created>
+          <Type>SQL</Type>
+          <Server>PMICHLAUDEV42\QAS</Server>
+          <UserName />
+          <Authentication>Windows Authentication</Authentication>
+          <InitialDB />
+          <LoginTimeout>30</LoginTimeout>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Queries" Type="0" Sorted="true">
+      <Items>
+        <FileNode Name="alter_customer.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>alter_customer.sql</FullPath>
+        </FileNode>
+        <FileNode Name="inbound_trans.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:PMICHLAUDEV42\QAS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>PMICHLAUDEV42\QAS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>inbound_trans.sql</FullPath>
+        </FileNode>
+        <FileNode Name="inbound_trans_movement.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:PMICHLAUDEV42\QAS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>PMICHLAUDEV42\QAS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>inbound_trans_movement.sql</FullPath>
+        </FileNode>
+        <FileNode Name="inbound_transaction.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>inbound_transaction.sql</FullPath>
+        </FileNode>
+        <FileNode Name="isms_invoice.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>isms_invoice.sql</FullPath>
+        </FileNode>
+        <FileNode Name="isms_invoice_payment.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>isms_invoice_payment.sql</FullPath>
+        </FileNode>
+        <FileNode Name="isms_payment.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>isms_payment.sql</FullPath>
+        </FileNode>
+        <FileNode Name="isms_so.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>isms_so.sql</FullPath>
+        </FileNode>
+        <FileNode Name="log_query_area.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>log_query_area.sql</FullPath>
+        </FileNode>
+        <FileNode Name="newtable_customer.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>newtable_customer.sql</FullPath>
+        </FileNode>
+        <FileNode Name="so_invoice.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>so_invoice.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SQLQuery1.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>SQLQuery1.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SQLQuery2.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:PMICHLAUDEV42\QAS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>PMICHLAUDEV42\QAS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>SQLQuery2.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SQLQuery3.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>SQLQuery3.sql</FullPath>
+        </FileNode>
+        <FileNode Name="temp_movement.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:PMICHLAUDEV42\QAS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>PMICHLAUDEV42\QAS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>temp_movement.sql</FullPath>
+        </FileNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">
+      <Items />
+    </LogicalFolder>
+  </Items>
+</SqlWorkbenchSqlProject>

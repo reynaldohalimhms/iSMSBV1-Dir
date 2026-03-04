@@ -1,0 +1,31 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT rtrim(Invoice.InvoiceCode) as invoice_code, 
+rtrim(Receipt.ReceiptCode) as receipt_code, 
+rtrim(ReceiptInvoice.ReceiptInvoiceInvoiceAmountDocCur) as allocated_amount, 
+CONVERT(VARCHAR,ReceiptInvoice.ReceiptInvoiceModDate,120) as updated_at
+FROM  Invoice WITH (nolock) 
+INNER JOIN ReceiptInvoice WITH (NOLOCK) ON Invoice.InvoiceId = ReceiptInvoice.ReceiptInvoice_InvoiceId 
+INNER JOIN Receipt WITH (NOLOCK) ON ReceiptInvoice.ReceiptInvoice_ReceiptId = Receipt.ReceiptId 
+INNER JOIN SalesOrder so WITH (NOLOCK) on invoice.Invoice_SalesOrderId =so.SalesOrderId 
+WHERE 
+((RTRIM(so.SalesOrderStatus) ='E' AND RTRIM(Receipt.ReceiptState) = 'I') OR
+(RTRIM(so.SalesOrderStatus) ='S' AND RTRIM(Receipt.ReceiptState) = 'O') OR
+(RTRIM(so.SalesOrderStatus) ='I' AND RTRIM(Receipt.ReceiptState) = 'I') OR
+(so.SalesOrderStatus) ='C'  OR
+(RTRIM(so.SalesOrderStatus) ='X' AND RTRIM(Receipt.ReceiptState) = 'X'))
+AND (
+	(ReceiptInvoice.ReceiptInvoiceModDate > @startjob AND (@endjob IS NULL OR ReceiptInvoice.ReceiptInvoiceModDate <= @endjob )) OR
+	(Receipt.ReceiptModDate > @startjob AND (@endjob IS NULL OR Receipt.ReceiptModDate <= @endjob )) OR 
+	(Invoice.InvoiceModDate > @startjob AND (@endjob IS NULL OR Invoice.InvoiceModDate <= @endjob ))
+)
+AND LEFT(Invoice.InvoiceLegalNumber ,1) in ('B','C','O') 
+AND Receipt.ReceiptLegalNumber <> 'BTEW001456143'
+order by Receipt.ReceiptCode desc;

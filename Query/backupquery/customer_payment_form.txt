@@ -1,0 +1,81 @@
+;WITH cp as (
+SELECT
+ DISTINCT 
+ customercode as customer_code,
+ CASE
+  WHEN RTRIM(pf.PaymentFormCode) IN('DDCASH', 'DDCREDIT') AND ISNULL(attr.EntityAttributeCode,'')='' THEN 'KREDIT'
+  WHEN((pf.paymentFormCode IN ('KREDIT', 'GIROCEKMNDR', 'DDCREDIT') OR (pf.PaymentFormCode IN('DDCASH', 'DDCREDIT') AND ISNULL(attr.EntityAttributeCode,'')='')) AND c.CustomerCreditLimit = 0) THEN ''
+  ELSE RTRIM(pf.PaymentFormCode)
+ END 
+as payment_form_code
+FROM
+ Customer c WITH (NOLOCK)
+OUTER APPLY (
+	 SELECT
+	  DISTINCT EntityAttribute.EntityAttributeCode,EntityListAttributeValueCode
+	 FROM
+	  CustomerEntityListAttribute WITH (NOLOCK) 
+	 INNER JOIN EntityListAttributeValue WITH (NOLOCK) ON  CustomerEntityListAttribute.CustomerEntityListAttribute_EntityListAttributeValueId = EntityListAttributeValue.EntityListAttributeValueId
+	 INNER JOIN EntityAttribute WITH (NOLOCK) ON EntityListAttributeValue.EntityListAttributeValue_EntityAttributeId = EntityAttribute.EntityAttributeId
+	 WHERE c.CustomerId = CustomerEntityListAttribute.CustomerEntityListAttribute_CustomerId 
+	 and EntityAttribute.EntityAttributeCode ='DDSCL' and EntityListAttributeValueCode='YES'
+) attr
+INNER JOIN PaymentFormCustomer pfc WITH (NOLOCK) on c.CustomerId = pfc.PaymentFormCustomer_CustomerId
+INNER JOIN PaymentForm pf WITH (NOLOCK) on pfc.PaymentFormCustomer_PaymentFormId = pf.PaymentFormId
+INNER JOIN CustomerType ct WITH (NOLOCK) ON c.Customer_CustomerTypeId = ct.CustomerTypeId
+INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON c.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+WHERE pf.PaymentFormCode <> 'UANGTUNAI'
+AND ct.CustomerTypeCode <> 'RRP'
+AND (c.CustomerIsCreditCustomer = 1 AND ct.CustomerTypeCode <> 'GT')
+AND (c.CustomerStatus = 'A')
+AND GeoTree.GeoTreeCode = 'SALESTREE'
+AND pf.PaymentFormCode NOT LIKE '%BV1%'
+
+UNION
+SELECT
+ DISTINCT 
+ customercode as customer_code,
+ RTRIM(pf.PaymentFormCode) as payment_form_code
+FROM
+ Customer c WITH (NOLOCK)
+INNER JOIN PaymentFormCustomer pfc WITH (NOLOCK) on c.CustomerId = pfc.PaymentFormCustomer_CustomerId
+INNER JOIN PaymentForm pf WITH (NOLOCK) on pfc.PaymentFormCustomer_PaymentFormId = pf.PaymentFormId
+INNER JOIN CustomerType ct WITH (NOLOCK) ON c.Customer_CustomerTypeId = ct.CustomerTypeId
+INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON c.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+WHERE pf.PaymentFormCode IN ('SLIPSETORAN', 'TRFTUNAI')
+AND ct.CustomerTypeCode <> 'RRP'
+AND (c.CustomerIsCreditCustomer = 0 OR ct.CustomerTypeCode = 'GT')
+AND (c.CustomerStatus = 'A')
+AND GeoTree.GeoTreeCode = 'SALESTREE'
+AND pf.PaymentFormCode NOT LIKE '%BV1%'
+  
+UNION
+select 
+	c.customercode as customer_code,
+	'UANGTUNAI' as payment_form_code
+from
+	customer c WITH (NOLOCK)
+INNER JOIN CustomerType ct WITH (NOLOCK) ON c.Customer_CustomerTypeId = ct.CustomerTypeId
+INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON c.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+where
+	c.customerstatus = 'A'
+	AND ct.CustomerTypeCode <> 'RRP'
+	AND (c.CustomerIsCreditCustomer = 0 OR ct.CustomerTypeCode = 'GT')
+	AND GeoTree.GeoTreeCode = 'SALESTREE'
+	and c.customercode not in
+(
+	select
+		distinct customercode
+	from
+		Customer c WITH (NOLOCK)
+	inner join PaymentFormCustomer pfc WITH (NOLOCK) on
+		c.CustomerId = pfc.PaymentFormCustomer_CustomerId
+	inner join PaymentForm pf WITH (NOLOCK) on
+		pfc.PaymentFormCustomer_PaymentFormId = pf.PaymentFormId
+	where  ltrim(RTRIM(pf.PaymentFormCode)) = 'UANGTUNAI' and pf.PaymentFormVisibilityTo is Null and pf.PaymentFormIsExceptional = 1
+ )
+)
+select DISTINCT customer_code,payment_form_code,CONVERT(VARCHAR,GETDATE() ,120) updated_at from cp WHERE cp.payment_form_code <> '' ORDER BY cp.customer_code

@@ -1,0 +1,33 @@
+DECLARE @TableName NVARCHAR(255);
+DECLARE @IndexName NVARCHAR(255);
+
+DECLARE TableCursor CURSOR FOR
+SELECT 
+    CONCAT(dbschemas.[name],'.', dbtables.[name]),dbindexes.[name]
+FROM 
+    sys.dm_db_index_physical_stats(DB_ID(), NULL, NULL, NULL, 'DETAILED') AS indexstats
+    INNER JOIN sys.tables dbtables ON dbtables.[object_id] = indexstats.[object_id]
+    INNER JOIN sys.schemas dbschemas ON dbtables.[schema_id] = dbschemas.[schema_id]
+    INNER JOIN sys.indexes AS dbindexes ON dbindexes.[object_id] = indexstats.[object_id]
+        AND indexstats.index_id = dbindexes.index_id
+WHERE 
+    indexstats.avg_fragmentation_in_percent > 30
+    AND indexstats.avg_page_space_used_in_percent < 75
+    AND dbtables.[name] LIKE '%BV1%'
+    AND dbindexes.[name] IS NOT NULL
+ORDER BY 
+    indexstats.avg_fragmentation_in_percent DESC,
+    indexstats.avg_page_space_used_in_percent ASC;
+
+OPEN TableCursor;
+FETCH NEXT FROM TableCursor INTO @TableName,@IndexName;
+
+WHILE @@FETCH_STATUS = 0
+BEGIN
+    EXEC('ALTER INDEX '+ @IndexName +' ON ' + @TableName + ' REBUILD');
+	PRINT CONCAT(@TableName,'-',@IndexName)
+    FETCH NEXT FROM TableCursor INTO @TableName,@IndexName;
+END;
+
+CLOSE TableCursor;
+DEALLOCATE TableCursor;

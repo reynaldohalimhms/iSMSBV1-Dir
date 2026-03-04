@@ -1,0 +1,81 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all data base on filter job
+------------------------------------------------------------
+SELECT DISTINCT so.SalesOrderId as SalesOrderId
+INTO #ChangedDataFilter
+FROM SalesOrder so WITH (NOLOCK)
+WHERE so.SalesOrderModDate > @startjob AND so.SalesOrderModDate <= @endjob
+UNION
+SELECT DISTINCT i.Invoice_SalesOrderId as SalesOrderId
+From Invoice i WITH (NOLOCK)
+Where i.InvoiceModDate > @startjob AND i.InvoiceModDate <= @endjob
+and LEFT(i.InvoiceLegalNumber, 1) IN ('B', 'C', 'O')
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('invoice', 'invoiceproduct')  and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+	    RTRIM(so.SalesOrderCode) 										AS sales_order_code, 
+		rtrim(i.InvoiceCode) 											AS invoice_code, 
+		rtrim(Product.ProductCode) 												as product_code, 
+		rtrim(SalesOrderProduct.SalesOrderProductQuantity) 						as sales_order_quantity,
+		rtrim(SalesOrderProduct.SalesOrderProductNetAmountDocCur) 				as net_amount,
+		CONVERT(VARCHAR,SalesOrderProduct.SalesOrderProductModDate ,120) 		as updated_at,
+		i.InvoiceModDate 														as invoice_updated_at
+    FROM 
+	 	ProductConversionRule WITH (nolock) 
+	JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 
+	JOIN SalesOrderProduct WITH (NOLOCK) ON ProductConversionRule.ProductConversionRuleId = SalesOrderProduct.SalesOrderProduct_ProductConversionRuleId 
+	JOIN SalesOrder so WITH (NOLOCK) ON so.SalesOrderId = SalesOrderProduct.SalesOrderProduct_SalesOrderId 
+	JOIN #ChangedDataFilter d On d.SalesOrderId = so.SalesOrderId
+	JOIN Invoice i WITH (NOLOCK) ON i.Invoice_SalesOrderId = so.SalesOrderId 
+	WHERE
+	(so.SalesOrderStatus = 'E' AND i.InvoiceStatus = 'I') OR
+	(so.SalesOrderStatus = 'S' AND i.InvoiceStatus = 'O') OR
+	(so.SalesOrderStatus = 'I' AND i.InvoiceStatus = 'I') OR
+	(so.SalesOrderStatus = 'C' OR (so.SalesOrderStatus = 'X' AND i.InvoiceStatus = 'X'))
+)
+select 
+sales_order_code,invoice_code,product_code,sales_order_quantity,net_amount,updated_at
+from Base b
+LEFT JOIN #LogAgg ilog on ilog.transaction_code = b.sales_order_code
+WHERE 
+ilog.transaction_code IS NULL
+OR (NOT EXISTS (
+	 SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  WITH (NOLOCK) WHERE last_updated_at between @startjob_log and @endjob_log 
+	 and log.transaction_code = b.invoice_code  AND log.transaction_type IN ('invoice', 'invoiceproduct')	
+)
+	OR ilog.last_updated_at < b.invoice_updated_at
+)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  WITH (NOLOCK) 
+WHERE log.transaction_code = b.sales_order_code AND log.transaction_type IN ('salesorder')	
+)
+GROUP BY sales_order_code,invoice_code,product_code,sales_order_quantity,net_amount,updated_at

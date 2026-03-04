@@ -1,0 +1,14 @@
+INSERT INTO [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob(movement_code,interface_status,created_at,modified_at)
+select
+movement_code,0,GETDATE(),GETDATE()  
+from [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp y
+WHERE 
+NOT EXISTS (
+	SELECT 1 FROM [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob x where x.movement_code = y.movement_code 
+)
+
+UPDATE t
+set t.modified_at = GETDATE()
+FROM [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob t
+inner join [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp s on s.movement_code = t.movement_code 
+where t.interface_status=0 and isnull(s.plant_code,'') = '' and ISNULL(s.purchase_order_code,'') <> '' 

@@ -1,0 +1,98 @@
+CREATE OR ALTER TRIGGER trg_BV1_BeforeDelete_CreditNoteInvoice ON SMSIndonesia_SUB_PRD.dbo.CreditNoteInvoice
+BEFORE DELETE
+AS
+BEGIN
+	IF EXISTS(SELECT 1 FROM Deleted)
+	BEGIN --UPDATE OUTSTANDING AMOUNT CREDIT NOTE
+		UPDATE cn 
+		set cn.CreditNoteOutStandingAmountDocCur = ISNULL(cn.CreditNoteOutStandingAmountDocCur,0)+isnull(tbl.allocated_amount,0),
+		cn.CreditNoteModDate = GETDATE(),cn.CreditNoteModUserId='EA8DA450-4564-4359-9D08-DCDB3591AD16' 
+		from CreditNote cn 
+		CROSS APPLY (
+			SELECT 
+			sum(d.CreditNoteInvoiceAmountDocCur) allocated_amount,cn.CreditNoteCode credit_note_code
+			FROM Deleted d 
+			WHERE d.CreditNoteInvoice_CreditNoteId = cn.CreditNoteId
+			GROUP BY cn.CreditNoteCode
+		) tbl 
+		WHERE RTRIM(cn.CreditNoteCode) = tbl.credit_note_code and left(cn.CreditNoteLegalNumber,1) IN ('B','C','O')
+		
+		UPDATE i
+		SET i.InvoiceOutStandingAmountDocCur = ISNULL(i.InvoiceOutStandingAmountDocCur,0) + ISNULL(tbl.allocated_amount,0),
+		i.InvoiceModDate = GETDATE(),cn.InvoiceModUserId='EA8DA450-4564-4359-9D08-DCDB3591AD16'
+		FROM Invoice i 
+		CROSS APPLY (
+			SELECT 
+			sum(d.CreditNoteInvoiceAmountDocCur) allocated_amount,i.InvoiceCode invoice_code
+			FROM Deleted d
+			WHERE d.CreditNoteInvoice_InvoiceId = i.InvoiceId
+			GROUP BY i.InvoiceCode
+		) tbl
+		where RTRIM(i.InvoiceCode)  = tbl.invoice_code and left(i.InvoiceLegalNumber,1) IN ('B','C','O') 
+	END
+END
+
+
+CREATE OR ALTER TRIGGER trg_BV1_AfterInsert_CreditNoteInvoice ON SMSIndonesia_SUB_PRD.dbo.CreditNoteInvoice
+AFTER INSERT
+AS
+BEGIN 
+	IF EXISTS (SELECT 1 FROM Inserted i 
+		INNER JOIN CreditNote WITH (NOLOCK) ON CreditNote.CreditNoteId = i.CreditNoteInvoice_CreditNoteId
+		INNER JOIN Invoice v WITH (NOLOCK) ON v.InvoiceId = i.CreditNoteInvoice_InvoiceId
+		WHERE ISNULL(CreditNote.CreditNoteOutStandingAmountDocCur,0) <> 0 AND ISNULL(v.InvoiceOutStandingAmountDocCur,0) <> 0
+	)
+	BEGIN
+		UPDATE cn 
+		set cn.CreditNoteOutStandingAmountDocCur = ISNULL(cn.CreditNoteOutStandingAmountDocCur,0)-isnull(tbl.allocated_amount,0),
+		cn.CreditNoteModDate = GETDATE(),cn.CreditNoteModUserId='EA8DA450-4564-4359-9D08-DCDB3591AD16' 
+		from CreditNote cn 
+		CROSS APPLY (
+			SELECT 
+			sum(i.CreditNoteInvoiceAmountDocCur) allocated_amount,cn.CreditNoteCode credit_note_code
+			FROM Inserted i 
+			WHERE i.CreditNoteInvoice_CreditNoteId = cn.CreditNoteId
+			GROUP BY cn.CreditNoteCode
+		) tbl 
+		WHERE RTRIM(cn.CreditNoteCode) = tbl.credit_note_code and left(cn.CreditNoteLegalNumber,1) IN ('B','C','O')
+		
+		UPDATE i
+		SET i.InvoiceOutStandingAmountDocCur = ISNULL(i.InvoiceOutStandingAmountDocCur,0) - ISNULL(tbl.allocated_amount,0),
+		i.InvoiceModDate = GETDATE(),cn.InvoiceModUserId='EA8DA450-4564-4359-9D08-DCDB3591AD16'
+		FROM Invoice i 
+		CROSS APPLY (
+			SELECT 
+			sum(ix.CreditNoteInvoiceAmountDocCur) allocated_amount,i.InvoiceCode invoice_code
+			FROM Inserted ix
+			WHERE ix.CreditNoteInvoice_InvoiceId = i.InvoiceId
+			GROUP BY i.InvoiceCode
+		) tbl
+		where RTRIM(i.InvoiceCode)  = tbl.invoice_code and left(i.InvoiceLegalNumber,1) IN ('B','C','O') 
+	END
+	
+END
+
+
+//TRIGGER JOURNEY
+UPDATE c 
+SET c.CustomerAvailableCreditNote  = ( c.CustomerCreditNoteLimit - dt.amount)
+FROM Customer c
+CROSS APPLY (
+	SELECT
+		SUM(cn.CreditNoteNetAmountDocCur) amount,
+		cx.CustomerCode
+	FROM
+		dbo.PurchaseOrder po WITH (NOLOCK)
+	INNER JOIN dbo.CreditNote cn WITH (NOLOCK) ON po.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+	INNER JOIN dbo.CreditNoteInvoice cni WITH (NOLOCK) ON cn.CreditNoteId = cni.CreditNoteInvoice_CreditNoteId
+	INNER JOIN dbo.Invoice i WITH (NOLOCK) ON cni.CreditNoteInvoice_InvoiceId = i.InvoiceId
+	INNER JOIN dbo.SalesOrder so WITH (NOLOCK) ON i.Invoice_SalesOrderId = so.SalesOrderId
+	INNER JOIN dbo.Visit v WITH (NOLOCK) ON so.SalesOrder_VisitId = v.VisitId
+	INNER JOIN Updated j WITH (NOLOCK) ON v.Visit_JourneyId = j.JourneyId
+	INNER JOIN dbo.Customer cx WITH (NOLOCK) ON so.SalesOrder_CustomerId = c.CustomerId
+	WHERE
+		LEFT(cn.CreditNoteLegalNumber,1) NOT IN ('B', 'C', 'O') AND cx.CustomerCode = c.CustomerCode 
+	GROUP BY
+		c.CustomerCode
+) as dt
+WHERE c.CustomerCode  = dt.CustomerCode

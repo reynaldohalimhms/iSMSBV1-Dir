@@ -1,0 +1,83 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+SET @startjob = DATEADD(HOUR , -3, @startjob);
+SET  @endjob = DATEADD(MINUTE , -30,  @endjob);
+
+;WITH CteTransaction AS (
+SELECT
+  'SalesOrder' AS transaction_type,
+  RTRIM(so.SalesOrderCode) AS transaction_code,
+  RTRIM(so.SalesOrderStatus) AS transaction_status,
+  CONVERT(VARCHAR, so.SalesOrderModDate, 120) AS updated_at
+ FROM dbo.SalesOrder so 
+ WHERE LEFT(so.SalesOrderReferenceNumber, 1) IN ('B', 'C', 'O') AND 
+ (so.SalesOrderModDate >= @startjob AND so.SalesOrderModDate <=@endjob) 
+ 
+UNION
+
+SELECT
+  'Invoice' AS transaction_type,
+  RTRIM(i.InvoiceCode) AS transaction_code,
+  RTRIM(i.InvoiceStatus) AS transaction_status,
+  CONVERT(VARCHAR, i.InvoiceModDate, 120) AS updated_at
+ FROM dbo.Invoice i 
+ WHERE LEFT(i.InvoiceLegalNumber, 1) IN ('B', 'C', 'O') AND 
+ (i.InvoiceModDate >= @startjob AND i.InvoiceModDate <=@endjob) 
+
+UNION
+
+SELECT
+  'Receipt' AS transaction_type,
+  RTRIM(r.ReceiptCode) AS transaction_code,
+  RTRIM(r.ReceiptState) AS transaction_status,
+  CONVERT(VARCHAR, r.ReceiptModDate, 120) AS updated_at
+ FROM dbo.Receipt r 
+ WHERE LEFT(r.ReceiptLegalNumber, 1) IN ('B', 'C', 'O') AND 
+ (r.ReceiptModDate >= @startjob AND r.ReceiptModDate <=@endjob) 
+
+UNION
+
+SELECT
+  'PurchaseOrder' AS transaction_type,
+  RTRIM(po.PurchaseOrderCode) AS transaction_code,
+  RTRIM(po.PurchaseOrderStatus) AS transaction_status,
+  CONVERT(VARCHAR, po.PurchaseOrderModDate, 120) AS updated_at
+ FROM dbo.PurchaseOrder po 
+ WHERE (po.PurchaseOrderReferenceNumber = 'BV1' OR LEFT(po.PurchaseOrderReferenceNumber, 1) = 'O') AND 
+ (po.PurchaseOrderModDate >= @startjob AND po.PurchaseOrderModDate <=@endjob) 
+
+UNION
+
+SELECT
+  'CreditNote' AS transaction_type,
+  RTRIM(cn.CreditNoteCode) AS transaction_code,
+  RTRIM(cn.CreditNoteStatus) AS transaction_status,
+  CONVERT(VARCHAR, cn.CreditNoteModDate, 120) AS updated_at
+ FROM dbo.CreditNote cn 
+ WHERE LEFT(cn.CreditNoteLegalNumber, 1) IN ('B', 'C', 'O') AND 
+ (cn.CreditNoteModDate >= @startjob AND cn.CreditNoteModDate <=@endjob) 
+
+UNION 
+SELECT
+  'Movement' AS transaction_type,
+  RTRIM(m.MovementCode) AS transaction_code,
+  RTRIM(m.MovementStatus) AS transaction_status,
+  CONVERT(VARCHAR, m.MovementModDate, 120) AS updated_at
+ FROM dbo.Movement m 
+ INNER JOIN dbo.SalesOrder so ON m.Movement_SalesOrderId = so.SalesOrderId 
+ WHERE LEFT(so.SalesOrderReferenceNumber, 1) IN ('B', 'C', 'O') AND 
+ (m.MovementModDate >= @startjob AND m.MovementModDate <=@endjob) 
+
+UNION
+SELECT
+  'Movement' AS transaction_type,
+  RTRIM(m.MovementCode) AS transaction_code,
+  RTRIM(m.MovementStatus) AS transaction_status,
+  CONVERT(VARCHAR, m.MovementModDate, 120) AS updated_at
+ FROM dbo.Movement m 
+ INNER JOIN dbo.PurchaseOrder po ON m.Movement_PurchaseOrderId = po.PurchaseOrderId 
+ WHERE (po.PurchaseOrderReferenceNumber = 'BV1' OR LEFT(po.PurchaseOrderReferenceNumber, 1) = 'O')  AND 
+ (m.MovementModDate >= @startjob AND m.MovementModDate <=@endjob) 
+ )
+ SELECT transaction_type,transaction_code,transaction_status,updated_at from CteTransaction 
+ ORDER BY updated_at DESC

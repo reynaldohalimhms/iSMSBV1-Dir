@@ -1,0 +1,38 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+IF EXISTS (
+    SELECT TOP 1 1 FROM SalesOrder so
+	WHERE so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)
+	AND LEFT(so.SalesOrderReferenceNumber,1) IN ('B','C','O')
+	UNION SELECT TOP 1 1 FROM Invoice i WHERE i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)
+	AND LEFT(i.InvoiceLegalNumber,1) IN ('B','C','O')
+)
+BEGIN
+	SELECT 
+	DISTINCT
+	RTRIM(so.SalesOrderCode) AS sales_order_code, 
+	rtrim(Product.ProductCode) as product_code, 
+	rtrim(SalesOrderProduct.SalesOrderProductQuantity) as sales_order_quantity,
+	rtrim(SalesOrderProduct.SalesOrderProductNetAmountDocCur) as net_amount,
+	sor.ayo_so_code as ayo_so_code,
+	CONVERT(VARCHAR,SalesOrderProduct.SalesOrderProductModDate ,120) as updated_at
+	FROM     
+	ProductConversionRule WITH (nolock) INNER JOIN
+	  Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId INNER JOIN
+	  SalesOrderProduct ON ProductConversionRule.ProductConversionRuleId = SalesOrderProduct.SalesOrderProduct_ProductConversionRuleId INNER JOIN
+	  SalesOrder AS so ON SalesOrderProduct.SalesOrderProduct_SalesOrderId = so.SalesOrderId 
+	  LEFT join Invoice i WITH (NOLOCK) on i.Invoice_SalesOrderId = so.SalesOrderId 
+	  LEFT JOIN ISMSINTDB_ID.dbo.iSMSBV1_SalesOrderResult sor WITH (NOLOCK) on sor.sales_order_code = so.salesordercode
+	WHERE 
+	((so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)) OR (i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)))
+	AND LEFT(so.SalesOrderReferenceNumber,1) IN ('B','C','O')
+	AND RTRIM(so.SalesOrderStatus) IN ('E','X','S','C','I')
+END
+ELSE
+BEGIN
+	SELECT '' sales_order_code,'' product_code,'' sales_order_quantity,'' net_amount,'' ayo_so_code,'' updated_at WHERE 1=0
+END

@@ -1,0 +1,61 @@
+2024-11-18 17:34:43.9301 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 5a745954d19b4398a7ed803ea4e464f8 => sales_order_product
+2024-11-18 17:34:46.7888 Info ----------Query for CSV----------
+2024-11-18 17:34:46.7888 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 17:34:46.7888 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.7888 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 17:34:46.7888 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.7888 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 17:34:46.8001 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8001 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 17:34:46.8001 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8001 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 17:34:46.8001 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8001 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 17:34:46.8001 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8001 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 17:34:46.8001 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8001 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 17:34:46.8001 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8158 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 17:34:46.8158 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8158 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 17:34:46.8158 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8158 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 17:34:46.8158 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8158 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 17:34:46.8158 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8158 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 17:34:46.8158 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8158 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 17:34:46.8158 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8311 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 17:34:46.8311 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8311 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 17:34:46.8311 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8311 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 17:34:46.8311 Info Filter Date Start:2024-10-19 17:34:46, Filter Date End:2024-11-18 17:34:02
+2024-11-18 17:34:46.8311 Info ----------Query for CSV Done----------
+2024-11-18 17:34:46.8311 Info Collection data...
+2024-11-18 17:34:51.1090 Info Collect data found 690
+2024-11-18 17:34:51.1090 Info Collect data done
+2024-11-18 17:34:51.1090 Info Converting so_product_9296_20241118173402.csv to csv...
+2024-11-18 17:34:51.1140 Info Convert so_product_9296_20241118173402.csv to csv done
+2024-11-18 17:34:51.1140 Info End Job BV1-TRANSACTION - sales_order_product JobId: 5a745954d19b4398a7ed803ea4e464f8. Duration 5 seconds
+2024-11-18 17:34:51.1140 Info =====================================================
+2024-11-18 17:49:12.4408 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 7696c19a9bdf4889b88592739ec5d14b => sales_order_product
+2024-11-18 17:53:02.1751 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 6336760613444cadb81e82be7f33b173 => sales_order_product
+2024-11-18 18:04:48.9433 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 6041ca20f68644f79da376de2d5d3134 => sales_order_product
+2024-11-18 18:09:27.6902 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 30a58e1cd2c14a6faef5c06f2b05151d => sales_order_product
+2024-11-18 18:10:40.2529 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 748082e3ec644d7d9a3782d18274ab41 => sales_order_product
+2024-11-18 18:20:14.0267 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 1e5807ed3fb845928a26b0fa00a24689 => sales_order_product
+2024-11-18 18:20:14.0945 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:20:14.1455 Info Filter Date Start:2024-10-19 18:20:13, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:20:14.1918 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:20:14.1918 Info Filter Date Start:2024-10-19 18:20:13, Filter Date End:2024-11-18 18:19:32
+2024-11-18 18:24:11.9187 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 866ad0315de54413853eab26bc24cf2e => sales_order_product
+2024-11-18 18:27:32.4431 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 1a47e11744fd447f8b4db1d53da84141 => sales_order_product
+2024-11-18 18:46:03.3783 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 986c2432d147423e95df3a7de39a4d00 => sales_order_product
+2024-11-18 18:46:03.3783 Info -----Process sales_order_invoice------
+2024-11-18 19:25:46.6940 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b => sales_order_product
+2024-11-18 19:32:10.8933 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74 => sales_order_product
+2024-11-18 20:48:25.4200 Info Starting Job BV1-TRANSACTION - sales_order_product JobId: b2ce716a37f74ddf929684538c754e80 => sales_order_product

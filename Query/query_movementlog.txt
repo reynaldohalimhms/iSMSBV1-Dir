@@ -1,0 +1,10 @@
+INSERT INTO ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob(movement_code,interface_status,created_at,modified_at)
+select
+   distinct rtrim(m.MovementCode) ,0,GETDATE(),GETDATE()  
+from SalesOrder so 
+INNER JOIN Movement m ON so.SalesOrderId = m.Movement_SalesOrderId
+WHERE 
+left(so.SalesOrderReferenceNumber,1) IN ('B','C','O') AND m.MovementStatus= 'E' and m.MovementModDate >= DATEADD(hour, -3, GETDATE()) AND
+NOT EXISTS (
+	SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_Movement_LogJob x where x.movement_code = m.MovementCode 
+)

@@ -1,0 +1,3 @@
+receipt_code,receipt_date,receipt_type,is_payment_collection,payment_form_code,receipt_legal_number,salesman_code,salesman_name,confirmation_no,customer_code,sales_point_code,area_code,receipt_due_date,receipt_reference_number,receipt_amount,receipt_status,cancellation_reason,ayo_receipt_code,updated_at
+"","2024-11-11 00:00:00","BORECEIPT","1","TRFTUNAIBV1","OTEW00745607001","0AD2BA032D7DA513CAF46DB3715FB9E3","Ayu Humairoh","","TEG0004020","SPKW","SLSTEW","","BRI","2465100.0000","X","Kesalahan","RTEW45607001","2024-11-11 18:24:53"
+"","2024-11-11 00:00:00","BORECEIPT","0","TRFTUNAIBV1","OTEW00745607002","0AD2BA032D7DA513CAF46DB3715FB9E3","Ayu Humairoh","","TEG0004020","SPKW","SLSTEW","","BRI","2465100.0000","I","","RTEW45607002","2024-11-11 18:24:01"

@@ -1,0 +1,1 @@
+maintenance --jobname=bv1-maintenance --joblist=C:\\args\\Bv1\\Config\\bv1_joblist_maintenance.txt --logger=C:\\args\\Bv1\\Config\\NLog_maintenance.config

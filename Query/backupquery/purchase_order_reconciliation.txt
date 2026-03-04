@@ -1,0 +1,23 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT DISTINCT
+	po.PurchaseOrderCode AS purchase_order_code,
+	CONVERT(VARCHAR,j.JourneyModDate, 120) AS reconciliation_date
+FROM dbo.Journey j
+INNER JOIN dbo.Visit v WITH (NOLOCK) ON j.JourneyId = v.Visit_JourneyId 
+INNER JOIN dbo.SalesOrder so WITH (NOLOCK) ON v.VisitId = so.SalesOrder_VisitId
+INNER JOIN dbo.Invoice i WITH (NOLOCK) ON so.SalesOrderId = i.Invoice_SalesOrderId
+INNER JOIN dbo.CreditNoteInvoice cni WITH (NOLOCK) ON i.InvoiceId = cni.CreditNoteInvoice_InvoiceId 
+INNER JOIN dbo.CreditNote cn WITH (NOLOCK) ON cni.CreditNoteInvoice_CreditNoteId = cn.CreditNoteId 
+INNER JOIN dbo.PurchaseOrder po WITH (NOLOCK) ON cn.CreditNote_PurchaseOrderId = po.PurchaseOrderId 
+INNER JOIN dbo.PurchaseType pt WITH (NOLOCK) ON po.PurchaseOrder_PurchaseTypeId = pt.PurchaseTypeId 
+WHERE (j.JourneyModDate > @startjob AND (@endjob IS NULL OR j.JourneyModDate <= @endjob))
+AND j.JourneyStatus = 'F'
+AND LEFT(cn.CreditNoteLegalNumber,1) IN ('B', 'C')
+AND pt.PurchaseTypeCode IN ('HHRETGOODS')

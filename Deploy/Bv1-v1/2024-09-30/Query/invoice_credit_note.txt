@@ -1,0 +1,38 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) = '1753')
+BEGIN
+	SET
+	@endjob = NULL
+END
+SELECT
+	rtrim(i.InvoiceCode) as invoice_code,
+	rtrim(CreditNote.CreditNoteCode) as credit_note_code,
+	rtrim(CreditNoteInvoice.CreditNoteInvoiceAmountDocCur) as allocated_amount,
+	CONVERT(VARCHAR,
+	CreditNoteInvoice.CreditNoteInvoiceModDate,
+	120) as updated_at
+FROM
+	CreditNote WITH (nolock)
+INNER JOIN
+  CreditNoteInvoice WITH (NOLOCK) ON
+	CreditNote.CreditNoteId = CreditNoteInvoice.CreditNoteInvoice_CreditNoteId
+INNER JOIN Invoice i WITH (NOLOCK) on
+	i.InvoiceId = creditnoteinvoice.CreditNoteInvoice_InvoiceId
+INNER JOIN PurchaseOrder po WITH (NOLOCK) on
+	po.PurchaseOrderId = CreditNote.CreditNote_PurchaseOrderId
+INNER JOIN PurchaseOrderProduct pop WITH (NOLOCK) ON po.PurchaseOrderId = pop.PurchaseOrderProduct_PurchaseOrderId
+INNER JOIN ProductConversionRule pcr WITH (NOLOCK) ON pop.PurchaseOrderProduct_ProductConversionRuleId = pcr.ProductConversionRuleId
+INNER JOIN Product p WITH (NOLOCK) ON pcr.ProductConversionRule_ProductId = p.ProductId
+INNER JOIN ProductManufacturer pm WITH (NOLOCK) ON p.Product_ProductManufacturerId = pm.ProductManufacturerId
+WHERE
+	(
+		(RTRIM(po.PurchaseOrderStatus) = 'E' AND RTRIM(CreditNote.CreditNoteStatus) = 'I') 	OR
+		(RTRIM(po.PurchaseOrderStatus) = 'X' AND RTRIM(CreditNote.CreditNoteStatus) in ('X')) OR
+		RTRIM(po.PurchaseOrderStatus) = 'C'
+	)  AND (CreditNoteInvoice.CreditNoteInvoiceModDate > @startjob AND (@endjob IS NULL OR CreditNoteInvoice.CreditNoteInvoiceModDate <= @endjob ))
+	AND RTRIM(pm.ProductManufacturerCode) NOT IN ('HMS', 'PMI')--LEFT(CreditNote.CreditNoteLegalNumber  ,1) in ('B','C','O') 
+order by
+	CreditNote.CreditNoteCode desc;

@@ -1,0 +1,4 @@
+sales_order_code,invoice_code,product_code,sales_order_quantity,net_amount,ayo_so_code,ayo_invoice_code,updated_at
+"SRW0347805","SRW0347099","BGS1208700R4","100","821700.0000","","","2024-11-11 18:06:06"
+"SRW0347803","SRW0347097","BGS1208700R4","800","6573600.0000","","","2024-11-11 18:06:06"
+"SRW0347801","SRW0347095","BGS1208700R4","100","821700.0000","","","2024-11-11 18:06:05"

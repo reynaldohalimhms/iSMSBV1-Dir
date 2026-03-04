@@ -1,0 +1,81 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+IF EXISTS(
+	SELECT TOP 1 1 FROM SalesOrder so
+	WHERE so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)
+	AND LEFT(so.SalesOrderReferenceNumber,1) IN ('B','C','O')
+	UNION SELECT TOP 1 1 FROM Invoice i WHERE i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)
+	AND LEFT(i.InvoiceLegalNumber,1) IN ('B','C','O')
+)
+BEGIN
+	WITH SalesOrder2 as (
+	select rtrim(so.SalesOrderCode) as sales_order_code, 
+	RTRIM(ISNULL(CONVERT(VARCHAR(32),HASHBYTES('MD5', UserAccount.UserAccountcode),2),'')) AS salesman_code,
+	RTRIM(isnull(Employee.EmployeeFirstName+' '+Employee.EmployeeLastName,'')) AS salesman_name, 
+	case when st.SalesTypeCode ='HHSALES' then rtrim(isnull(wms.bppb_number,''))
+	else rtrim('')
+	end
+	 as bppb_number,
+	rtrim(st.SalesTypeCode) as sales_type, 
+	rtrim(c.CustomerCode) as customer_code,
+	rtrim(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,  
+	rtrim(GeoTreeArea_3.GeoTreeAreaCode) AS area_code, 
+	FORMAT(so.SalesOrderOrderDate,'yyyy-MM-dd') as sales_order_date, 
+	FORMAT(so.SalesOrderDeliveryDate,'yyyy-MM-dd') as delivery_date, 
+	rtrim(pl.PriceListCode) as price_list_code,
+	rtrim(so.SalesOrderNetAmountDocCur) as sales_order_net_amount,
+	rtrim(so.SalesOrderStatus) as sales_order_status,
+	rtrim(isnull(cr.CancellationReasonDescription,'')) as cancellation_reason, 
+	rtrim(isnull(so.SalesOrderConfirmationNumberBlockedCustomer,'')) as confirmation_no_block_customer,
+	rtrim(isnull(so.SalesOrder_IpadOrderID,'')) as sales_order_ipad_order_id, 
+	rtrim(isnull(so.SalesOrder_BookingID,'')) as sales_order_booking_id,
+	rtrim('') as approval_status,
+	sor.ayo_so_code as ayo_so_code,
+	CONVERT(VARCHAR,so.SalesOrderModDate,120) as updated_at,
+	ROW_NUMBER() OVER (PARTITION BY journey.JourneyCode , so.SalesOrderCode  ORDER BY wms.log_moddate DESC) AS RowNum
+	from SalesOrder so
+	inner join SalesType st WITH (NOLOCK) on so.SalesOrder_SalesTypeId =st.SalesTypeId 
+	inner join Customer c WITH (NOLOCK) on c.CustomerId =so.SalesOrder_CustomerId
+	INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON c.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+	INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+	INNER JOIN GeoTreeArea WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId 
+	INNER JOIN GeoTreeArea AS GeoTreeArea_1 WITH (NOLOCK) ON GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId 
+	INNER JOIN GeoTreeArea AS GeoTreeArea_2 WITH (NOLOCK) ON GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId 
+	INNER JOIN GeoTreeArea AS GeoTreeArea_3 WITH (NOLOCK) ON GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId
+	inner join PriceList pl WITH (NOLOCK) on pl.PriceListId =so.SalesOrder_PriceListId 
+	LEFT join Invoice i WITH (NOLOCK) on i.Invoice_SalesOrderId = so.SalesOrderId 
+	LEFT JOIN Visit WITH (NOLOCK) ON so.SalesOrder_VisitId = Visit.VisitId
+	LEFT JOIN Journey WITH (NOLOCK) ON Visit.Visit_JourneyId = Journey.JourneyId 
+	LEFT JOIN Employee WITH (NOLOCK) ON Journey.Journey_EmployeeId = Employee.EmployeeId 
+	LEFT JOIN UserAccount WITH (NOLOCK) ON Employee.Employee_UserAccountId = UserAccount.UserAccountId
+	OUTER APPLY (
+	   select top 1 x.bppb_number, x.log_moddate  from ISMSINTDB_ID.dbo.iSMSBV1_BPPB_Number x WITH (NOLOCK) 
+	   where x.journey_code = Journey.JourneyCode
+	   order by x.log_moddate desc
+	) wms
+	LEFT JOIN CancellationReason cr WITH (NOLOCK) on cr.CancellationReasonId =so.SalesOrder_CancellationReasonId 
+	LEFT JOIN ISMSINTDB_ID.dbo.iSMSBV1_SalesOrderResult sor on sor.sales_order_code = so.salesordercode
+	WHERE 
+	RTRIM(so.SalesOrderStatus) IN ('E','X','S','C','I') AND LEFT(so.SalesOrderReferenceNumber,1) IN ('B','C','O') 
+	AND ((so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)) OR (i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)))
+	AND (GeoTree.GeoTreeCode = 'SALESTREE')
+	)
+	select
+	distinct
+	sales_order_code,salesman_code,salesman_name,bppb_number,sales_type,customer_code,sales_point_code,area_code,sales_order_date,
+	delivery_date,price_list_code,sales_order_net_amount,sales_order_status,cancellation_reason,confirmation_no_block_customer,
+	sales_order_ipad_order_id,sales_order_booking_id,approval_status,ayo_so_code,updated_at
+	from SalesOrder2
+	WHERE RowNum = 1
+END
+ELSE
+BEGIN
+	SELECT '' sales_order_code,'' salesman_code,'' salesman_name,'' bppb_number,'' sales_type,'' customer_code,'' sales_point_code,'' area_code,'' sales_order_date,'' delivery_date,'' price_list_code,
+	'' sales_order_net_amount,'' sales_order_status,'' cancellation_reason,'' confirmation_no_block_customer,'' sales_order_ipad_order_id,'' sales_order_booking_id,
+	'' approval_status,'' ayo_so_code,'' updated_at
+	WHERE 1=0
+END

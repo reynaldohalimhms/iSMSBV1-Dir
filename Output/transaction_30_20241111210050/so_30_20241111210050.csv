@@ -1,0 +1,2 @@
+sales_order_code,salesman_code,salesman_name,bppb_number,sales_type,customer_code,sales_point_code,area_code,sales_order_date,delivery_date,price_list_code,sales_order_net_amount,sales_order_status,cancellation_reason,confirmation_no_block_customer,sales_order_ipad_order_id,sales_order_booking_id,approval_status,ayo_so_code,updated_at
+"SRW0347818","C05F5E0C14EF6FE3B48F301A285EE4D3","Muhammad Yusuf Anis","","HHPSNEXTDAY","SRW0000092","SSRW","SLSSRW","2024-11-11 00:00:00","2024-11-12 00:00:00","SLSWS578","410850.0000","C","","","","","A","","2024-11-11 20:56:01"

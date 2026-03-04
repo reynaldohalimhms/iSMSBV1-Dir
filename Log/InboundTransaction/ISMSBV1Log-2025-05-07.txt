@@ -1,0 +1,44 @@
+2025-05-07 13:35:53.0431 Info ------Start Job------
+2025-05-07 13:36:05.7858 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 13:36:30.8018 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 13:40:41.2427 Info ------Start Job------
+2025-05-07 13:40:42.9194 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 13:40:44.6446 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 13:43:40.8428 Info ------Start Job------
+2025-05-07 13:43:43.2059 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 13:43:45.6136 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 13:49:28.6987 Info ------Start Job------
+2025-05-07 13:49:30.4756 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 13:49:31.6305 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 13:50:08.2718 Info 10. insert csv purchase order BDW. total data 1
+2025-05-07 13:50:13.7103 Info 11. insert csv purchase order product BDW. total data 3
+2025-05-07 13:50:14.9350 Info 13. insert csv purchase order credit note BDW. total data 1
+2025-05-07 13:50:15.9652 Info 14. insert csv purchase order credit note product BDW. total data 3
+2025-05-07 14:13:15.8034 Info ------Start Job------
+2025-05-07 14:13:17.7841 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 14:13:18.9570 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 14:13:43.2398 Info 10. insert csv purchase order BDW. total data 1
+2025-05-07 14:13:46.7271 Info 11. insert csv purchase order product BDW. total data 3
+2025-05-07 14:14:02.1748 Info 13. insert csv purchase order credit note BDW. total data 1
+2025-05-07 14:14:10.2110 Info 14. insert csv purchase order credit note product BDW. total data 3
+2025-05-07 14:53:28.5950 Info ------Start Job------
+2025-05-07 14:53:34.8780 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 14:53:36.0757 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 14:54:07.6253 Info 10. insert csv purchase order BDW. total data 1
+2025-05-07 14:54:10.3816 Info 11. insert csv purchase order product BDW. total data 3
+2025-05-07 14:54:11.6020 Info 13. insert csv purchase order credit note BDW. total data 1
+2025-05-07 14:54:12.6366 Info 14. insert csv purchase order credit note product BDW. total data 3
+2025-05-07 14:56:34.4826 Info ------Start Job------
+2025-05-07 14:56:35.5768 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 14:56:35.6899 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 14:56:45.4005 Info 10. insert csv purchase order BDW. total data 1
+2025-05-07 14:56:46.6243 Info 11. insert csv purchase order product BDW. total data 3
+2025-05-07 14:56:47.8549 Info 13. insert csv purchase order credit note BDW. total data 1
+2025-05-07 14:56:49.0848 Info 14. insert csv purchase order credit note product BDW. total data 3
+2025-05-07 14:58:37.3836 Info ------Start Job------
+2025-05-07 14:58:37.8768 Info extract file:transaction_1378_20250507101611.zip
+2025-05-07 14:58:37.9696 Info ----------------------READ FILE ZIP transaction_1378_20250507101611.zip---------------------
+2025-05-07 14:58:47.9565 Info 10. insert csv purchase order BDW. total data 1
+2025-05-07 14:58:49.1846 Info 11. insert csv purchase order product BDW. total data 3
+2025-05-07 14:58:50.2114 Info 13. insert csv purchase order credit note BDW. total data 1
+2025-05-07 14:58:51.2238 Info 14. insert csv purchase order credit note product BDW. total data 3

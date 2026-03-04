@@ -1,0 +1,35 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) = '1753')
+BEGIN
+	SET
+	@endjob = NULL
+END
+
+
+SELECT
+rtrim(CreditNote.CreditNoteCode) as credit_note_code,
+rtrim(PurchaseOrder.PurchaseOrderCode) as purchase_order_code,
+rtrim(Customer.CustomerCode) as customer_code,
+rtrim(CreditNote.CreditNoteLegalNumber) as credit_note_legal_number,
+FORMAT(CreditNote.CreditNoteIssueDate,'yyyy-MM-dd') as credit_note_issue_date,
+CreditNote.CreditNoteNetAmountDocCur credit_note_net_amount, 
+rtrim(CreditNote.CreditNoteStatus) as credit_note_status,
+rtrim(isnull(CancellationReason.CancellationReasonDescription, '')) as cancellation_reason,
+CONVERT(VARCHAR,CreditNote.CreditNoteModDate,120) as updated_at
+FROM
+	CreditNote WITH (nolock)
+INNER JOIN PurchaseOrder WITH (nolock) ON CreditNote.CreditNote_PurchaseOrderId = PurchaseOrder.PurchaseOrderId
+INNER JOIN Customer WITH (nolock) on PurchaseOrder.PurchaseOrderOrder_CustomerId = Customer.CustomerId
+LEFT OUTER JOIN CancellationReason WITH (nolock) ON CreditNote.CreditNote_CancellationReasonId = CancellationReason.CancellationReasonId
+WHERE
+	(
+		(RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'E'	AND RTRIM(CreditNote.CreditNoteStatus) = 'I') OR
+		(RTRIM(PurchaseOrder.PurchaseOrderStatus) in ('X', 'C') AND RTRIM(CreditNote.CreditNoteStatus) in ('X')) OR
+		RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'C'
+	) AND (CreditNote.CreditNoteModDate > @startjob AND (@endjob IS NULL OR CreditNote.CreditNoteModDate <= @endjob))
+	AND LEFT(CreditNote.CreditNoteLegalNumber,1) in ('B', 'C', 'O')
+	AND (RTRIM(PurchaseOrder.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(PurchaseOrder.PurchaseOrderReferenceNumber,1)='O') 
+order by PurchaseOrder.PurchaseOrderCode desc;

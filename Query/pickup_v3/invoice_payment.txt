@@ -1,0 +1,81 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedReceipts;
+DROP TABLE IF EXISTS #LogAggReceipt;
+
+------------------------------------------------------------
+-- 1) collect all receipt base on filter job
+------------------------------------------------------------
+SELECT DISTINCT r.ReceiptId
+INTO #ChangedReceipts
+FROM dbo.Receipt r WITH (NOLOCK)
+WHERE r.ReceiptModDate > @startjob AND r.ReceiptModDate <= @endjob
+UNION
+SELECT DISTINCT ri.ReceiptInvoice_ReceiptId
+FROM dbo.ReceiptInvoice ri WITH (NOLOCK)
+WHERE ri.ReceiptInvoiceModDate > @startjob AND ri.ReceiptInvoiceModDate <= @endjob;
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAggReceipt
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('receipt','receiptinvoice') and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+        i.InvoiceCode                                   AS invoice_code,
+        r.ReceiptCode                                   AS receipt_code,
+        ri.ReceiptInvoiceInvoiceAmountDocCur            AS allocated_amount,
+        ri.ReceiptInvoiceModDate                        AS updated_at,
+        so.SalesOrderCode                               AS so_code,
+        r.ReceiptState                                  AS receipt_state
+    FROM #ChangedReceipts cr
+    JOIN dbo.Receipt r         WITH (NOLOCK) ON r.ReceiptId = cr.ReceiptId
+    JOIN dbo.ReceiptInvoice ri WITH (NOLOCK) ON ri.ReceiptInvoice_ReceiptId = r.ReceiptId
+    JOIN dbo.Invoice i         WITH (NOLOCK) ON i.InvoiceId = ri.ReceiptInvoice_InvoiceId
+    JOIN dbo.SalesOrder so     WITH (NOLOCK) ON so.SalesOrderId = i.Invoice_SalesOrderId
+    WHERE
+        LEFT(i.InvoiceLegalNumber,1) IN('B','C','O')
+        AND LEFT(r.ReceiptLegalNumber,1) IN('B','C','O')
+        AND r.ReceiptState IN ('I','X')
+)
+select 
+RTRIM(r.invoice_code) invoice_code,
+RTRIM(r.receipt_code) receipt_code, 
+r.allocated_amount,
+CONVERT(VARCHAR, r.updated_at, 120) updated_at 
+from Base r 
+left join #LogAggReceipt ilog on ilog.transaction_code = r.receipt_code
+where ilog.transaction_code IS NULL
+OR (
+NOT EXISTS ( 
+	SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+	and log.transaction_code = r.receipt_code
+	and log.transaction_type IN ('receipt','receiptinvoice')	
+)
+OR ilog.last_updated_at < r.updated_at)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  
+	WHERE log.transaction_code = r.so_code AND log.transaction_type IN ('salesorder')	
+)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  
+	WHERE log.transaction_code = r.invoice_code AND log.transaction_type IN ('invoice')	
+)

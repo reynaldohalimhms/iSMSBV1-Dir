@@ -1,0 +1,64 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+
+;
+WITH IncompleteLogs AS (	
+	SELECT transaction_code, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('creditnoteinvoice') and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code	
+	HAVING COUNT(transaction_type) >= 1
+),
+LatestTransaction AS (
+	SELECT
+		i.InvoiceCode,
+		CreditNote.CreditNoteCode,
+		CreditNoteInvoice.CreditNoteInvoiceAmountDocCur,
+		CreditNoteInvoice.CreditNoteInvoiceModDate,
+		i.InvoiceModDate,
+		so.SalesOrderModDate,
+		CreditNote.CreditNoteModDate,
+		po.PurchaseOrderModDate,
+		po.PurchaseOrderStatus
+	FROM
+		CreditNote with (nolock)
+	INNER JOIN CreditNoteInvoice with (nolock) ON CreditNote.CreditNoteId = CreditNoteInvoice.CreditNoteInvoice_CreditNoteId
+	INNER JOIN Invoice i with (nolock) ON i.InvoiceId = CreditNoteInvoice.CreditNoteInvoice_InvoiceId
+	INNER JOIN PurchaseOrder po with (nolock) ON po.PurchaseOrderId = CreditNote.CreditNote_PurchaseOrderId
+	INNER JOIN SalesOrder so with (nolock) ON so.SalesOrderId = i.Invoice_SalesOrderId
+	LEFT JOIN IncompleteLogs ilog on ilog.transaction_code = CreditNote.CreditNoteCode OR ilog.transaction_code = po.PurchaseOrderCode
+	OR ilog.transaction_code = i.InvoiceCode OR ilog.transaction_code = CreditNote.CreditNoteCode
+	WHERE
+	(
+    	ilog.transaction_code IS NULL
+		OR (NOT EXISTS ( 
+			SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+			and log.transaction_code = so.SalesOrderCode OR log.transaction_code = po.PurchaseOrderCode OR log.transaction_code = i.InvoiceCode OR log.transaction_code = CreditNote.CreditNoteCode
+			and log.transaction_type IN ('creditnoteinvoice')	
+		)
+		OR ilog.last_updated_at < so.SalesOrderModDate
+		OR ilog.last_updated_at < po.PurchaseOrderModDate
+		OR ilog.last_updated_at < i.InvoiceModDate
+		OR ilog.last_updated_at < CreditNote.CreditNoteModDate
+		OR ilog.last_updated_at < CreditNoteInvoice.CreditNoteInvoiceModDate
+		)
+    )
+    AND
+    (
+        CreditNote.CreditNoteModDate > @startjob AND CreditNote.CreditNoteModDate <= @endjob AND
+    	((po.PurchaseOrderStatus = 'E' AND CreditNote.CreditNoteStatus = 'I') OR (po.PurchaseOrderStatus = 'X' AND CreditNote.CreditNoteStatus = 'X') OR (po.PurchaseOrderStatus = 'C'))
+    )
+)
+SELECT
+	DISTINCT RTRIM(InvoiceCode) AS invoice_code,RTRIM(CreditNoteCode) AS credit_note_code,CreditNoteInvoiceAmountDocCur AS allocated_amount, CONVERT(VARCHAR, CreditNoteInvoiceModDate, 120) AS updated_at
+FROM
+	LatestTransaction

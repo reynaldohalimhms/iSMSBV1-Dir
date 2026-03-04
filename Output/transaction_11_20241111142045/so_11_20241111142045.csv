@@ -1,0 +1,2 @@
+sales_order_code,salesman_code,salesman_name,bppb_number,sales_type,customer_code,sales_point_code,area_code,sales_order_date,delivery_date,price_list_code,sales_order_net_amount,sales_order_status,cancellation_reason,confirmation_no_block_customer,sales_order_ipad_order_id,sales_order_booking_id,approval_status,ayo_so_code,updated_at
+"TEW0301068","5DABDCA97ED3C7B42D0FBF168B99767A","Achmad Hasan Noor Majjid","","HHPSNEXTDAY","TEG0000689","STEW","SLSTEW","2024-11-11 00:00:00","2024-11-12 00:00:00","SLSWS578","1643400.0000","C","","","","","A","","2024-11-11 14:16:02"

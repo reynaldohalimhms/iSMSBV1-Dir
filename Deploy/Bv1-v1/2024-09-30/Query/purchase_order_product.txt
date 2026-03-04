@@ -1,0 +1,36 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) = '1753')
+BEGIN
+	SET @endjob = NULL
+END
+SELECT
+	DISTINCT
+	rtrim(PurchaseOrder.PurchaseOrderCode) as purchase_order_code,
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(PurchaseOrderProduct.PurchaseOrderProductNetAmountDocCur) as price,
+	rtrim(PurchaseOrderProduct.PurchaseOrderProductQuantity) as quantity,
+	rtrim(por.ayo_po_code) as ayo_po_code,
+	convert(VARCHAR,PurchaseOrderProduct.PurchaseOrderProductModDate,120) as updated_at
+FROM
+	PurchaseOrder WITH (nolock)
+	LEFT JOIN [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_PurchaseOrderResult por on por.purchase_order_id =  PurchaseOrder.PurchaseOrderId 
+LEFT JOIN CreditNote cn WITH (NOLOCK) on
+	purchaseorder.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+INNER JOIN PurchaseOrderProduct WITH (NOLOCK) ON
+	PurchaseOrder.PurchaseOrderId = PurchaseOrderProduct.PurchaseOrderProduct_PurchaseOrderId
+INNER JOIN
+  ProductConversionRule WITH (NOLOCK) ON
+	PurchaseOrderProduct.PurchaseOrderProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId
+INNER JOIN
+  Product WITH (NOLOCK) ON
+	ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId
+INNER JOIN ProductManufacturer pm WITH (NOLOCK) ON Product.Product_ProductManufacturerId = pm.ProductManufacturerId
+WHERE
+	RTRIM(PurchaseOrder.PurchaseOrderStatus) IN ('E', 'X', 'C')
+	AND (PurchaseOrder.PurchaseOrderModDate > @startjob AND (@endjob IS NULL OR PurchaseOrder.PurchaseOrderModDate <= @endjob))
+	AND RTRIM(pm.ProductManufacturerCode) NOT IN ('HMS', 'PMI')
+	--AND (LEFT(cn.CreditNoteLegalNumber, 1) in ('B', 'C', 'O')  OR LEFT(PurchaseOrder.PurchaseOrderReferenceNumber,1)='O')
+	AND (RTRIM(PurchaseOrder.PurchaseOrderReferenceNumber)<>'BV1-X')
+--ORDER BY PurchaseOrder.PurchaseOrderCode;

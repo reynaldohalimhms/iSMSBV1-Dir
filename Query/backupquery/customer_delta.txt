@@ -1,0 +1,122 @@
+SELECT DISTINCT
+    c.customer_code,
+    c.customer_name,
+    c.customer_registered_name,
+    c.customer_type_code,
+    c.customer_type_description,
+    c.contact_name,
+    c.customer_address,
+    c.trade_category_code,
+    c.customer_is_credit,
+    c.geographical_x,
+    c.geographical_y,
+    c.customer_bank_account_name_1,
+    c.customer_bank_account_number_1,
+    c.customer_bank_account_name_2,
+    c.customer_bank_account_number_2,
+    c.customer_bank_account_name_3,
+    c.customer_bank_account_number_3,
+    c.customer_bank_account_name_4,
+    c.customer_bank_account_number_4,
+    c.customer_bank_account_name_5,
+    c.customer_bank_account_number_5,
+    c.customer_cluster,
+    c.customer_is_preorder,
+    c.customer_is_pkp,
+    c.identification_number,
+    c.customer_tax_number,
+    c.customer_address_city,
+    c.territory_code,
+    c.district_code,
+    c.sales_point_code,
+    c.area_code,
+    c.salesman_code,
+    c.salesman_name,
+    c.sales_price_category_type_code,
+    c.purchase_price_category_type_code,
+    CASE
+        WHEN ISNULL(d.customer_code, '') = '' THEN 'N'
+        WHEN ISNULL(d.customer_code, '') <> '' AND (
+            c.customer_name <> d.customer_name OR
+            c.customer_registered_name <> d.customer_registered_name OR
+            c.customer_type_code <> d.customer_type_code OR
+            c.customer_type_description <> d.customer_type_description OR
+            c.contact_name <> d.contact_name OR
+            c.customer_address <> d.customer_address OR
+            c.trade_category_code <> d.trade_category_code OR
+            c.customer_is_credit <> d.customer_is_credit OR
+            c.geographical_x <> d.geographical_x OR
+            c.geographical_y <> d.geographical_y OR
+            c.customer_bank_account_name_1 <> d.customer_bank_account_name_1 OR
+            c.customer_bank_account_number_1 <> d.customer_bank_account_number_1 OR
+            c.customer_bank_account_name_2 <> d.customer_bank_account_name_2 OR
+            c.customer_bank_account_number_2 <> d.customer_bank_account_number_2 OR
+            c.customer_bank_account_name_3 <> d.customer_bank_account_name_3 OR
+            c.customer_bank_account_number_3 <> d.customer_bank_account_number_3 OR
+            c.customer_bank_account_name_4 <> d.customer_bank_account_name_4 OR
+            c.customer_bank_account_number_4 <> d.customer_bank_account_number_4 OR
+            c.customer_bank_account_name_5 <> d.customer_bank_account_name_5 OR
+            c.customer_bank_account_number_5 <> d.customer_bank_account_number_5 OR
+            c.customer_cluster <> d.customer_cluster OR
+            c.customer_is_preorder <> d.customer_is_preorder OR
+            c.customer_is_pkp <> d.customer_is_pkp OR
+            c.identification_number <> d.identification_number OR
+            c.customer_tax_number <> d.customer_tax_number OR
+            c.customer_address_city <> d.customer_address_city OR
+            c.territory_code <> d.territory_code OR
+            c.district_code <> d.district_code OR
+            c.sales_point_code <> d.sales_point_code OR
+            c.area_code <> d.area_code OR
+            c.salesman_code <> d.salesman_code OR
+            c.salesman_name <> d.salesman_name OR
+            c.sales_price_category_type_code <> d.sales_price_category_type_code OR
+            c.purchase_price_category_type_code <> d.purchase_price_category_type_code
+        ) THEN 'U'
+        ELSE 'K'
+    END AS [status],
+    c.updated_at
+FROM
+    iSMSBV1_Customer c WITH (NOLOCK)
+LEFT JOIN iSMSBV1_CustomerDelta d WITH (NOLOCK) ON c.customer_code = d.customer_code
+UNION
+SELECT 
+DISTINCT
+    c.customer_code,
+    c.customer_name,
+    c.customer_registered_name,
+    c.customer_type_code,
+    c.customer_type_description,
+    c.contact_name,
+    c.customer_address,
+    c.trade_category_code,
+    c.customer_is_credit,
+    c.geographical_x,
+    c.geographical_y,
+    c.customer_bank_account_name_1,
+    c.customer_bank_account_number_1,
+    c.customer_bank_account_name_2,
+    c.customer_bank_account_number_2,
+    c.customer_bank_account_name_3,
+    c.customer_bank_account_number_3,
+    c.customer_bank_account_name_4,
+    c.customer_bank_account_number_4,
+    c.customer_bank_account_name_5,
+    c.customer_bank_account_number_5,
+    c.customer_cluster,
+    c.customer_is_preorder,
+    c.customer_is_pkp,
+    c.identification_number,
+    c.customer_tax_number,
+    c.customer_address_city,
+    c.territory_code,
+    c.district_code,
+    c.sales_point_code,
+    c.area_code,
+    c.salesman_code,
+    c.salesman_name,
+    c.sales_price_category_type_code,
+    c.purchase_price_category_type_code,
+    'D' AS [status],
+    c.updated_at
+FROM
+    iSMSBV1_CustomerDelta c WITH (NOLOCK) WHERE c.customer_code NOT IN (SELECT distinct customer_code from iSMSBV1_Customer)

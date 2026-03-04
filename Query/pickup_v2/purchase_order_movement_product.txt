@@ -1,0 +1,58 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+
+;
+WITH IncompleteLogs AS (
+    SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('movement', 'movementproduct') and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+),
+LatestTransaction AS (
+	Select m.MovementCode,m.MovementFrom_MovementEndPointId, m.Movement_PurchaseOrderId,ismlj.updated_at,
+	po.PurchaseOrderModDate
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob ismlj 
+	INNER JOIN Movement m On m.MovementCode = ismlj.Movement_Code
+	INNER JOIN PurchaseOrder po ON m.Movement_PurchaseOrderId = po.PurchaseOrderId
+	LEFT JOIN IncompleteLogs ilog ON ilog.transaction_code = m.MovementCode
+	WHERE
+	(
+    	ilog.transaction_code IS NULL
+		OR (NOT EXISTS ( SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+		and log.transaction_code = po.purchaseordercode AND log.transaction_type IN ('purchaseorder', 'purchaseorderproduct')	
+		)
+		OR ilog.last_updated_at < po.PurchaseOrderModDate)
+    )
+    AND
+	ISNULL(ismlj.plant_code,'') <> ''
+	and isnull(ismlj.movement_type_code,'') <> ''
+    AND(ISNULL(ismlj.sales_order_code,'') = '' 
+    AND ISNULL(ismlj.purchase_order_code,'') <> '')
+    AND ((ismlj.updated_at BETWEEN @startjob AND @endjob) OR (po.PurchaseOrderModDate BETWEEN @startjob AND @endjob))
+)
+SELECT
+DISTINCT
+rtrim(PurchaseOrder.PurchaseOrderCode) as purchase_order_code, 
+rtrim(CteMovement.MovementCode) as movement_code, 
+rtrim(MovementEndPoint.MovementEndPointStockStatus) as movement_qty_status,
+rtrim(MovementProduct.MovementProductQuantity) as movement_qty,
+rtrim(Product.ProductCode) as product_code, 
+CONVERT(VARCHAR,MovementProduct.MovementProductModDate,120) as updated_at
+FROM     
+  MovementProduct
+  INNER JOIN ProductConversionRule WITH (NOLOCK) ON MovementProduct.MovementProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId 
+  INNER JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 
+  INNER JOIN MovementProductList WITH (NOLOCK) ON MovementProduct.MovementProduct_MovementProductListId = MovementProductList.MovementProductListId 
+  INNER JOIN MovementEndPoint WITH (NOLOCK) ON MovementProductList.MovementProductListId = MovementEndPoint.MovementEndPoint_MovementProductListId 
+  INNER JOIN LatestTransaction CteMovement ON MovementEndPoint.MovementEndPointId = CteMovement.MovementFrom_MovementEndPointId 
+  INNER JOIN PurchaseOrder WITH (NOLOCK) ON CteMovement.Movement_PurchaseOrderId = PurchaseOrder.PurchaseOrderId

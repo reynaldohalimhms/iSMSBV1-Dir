@@ -1,0 +1,2 @@
+receipt_code,receipt_date,receipt_type,is_payment_collection,payment_form_code,receipt_legal_number,salesman_code,salesman_name,confirmation_no,customer_code,sales_point_code,area_code,receipt_due_date,receipt_reference_number,receipt_amount,receipt_status,cancellation_reason,ayo_receipt_code,updated_at
+"TEW0385554","2024-11-11 00:00:00","HHRECEIPT","0","KREDITBV1","BTEW0064560716","D01F6AC1B4B18764F556B8E6A10D559F","Alfin Nur Cahya Kusuma","","TEG0000739","SPKW","SLSTEW","2024-11-17 07:00:00","","13147200.0000","I","","","1970-01-01 00:00:00"

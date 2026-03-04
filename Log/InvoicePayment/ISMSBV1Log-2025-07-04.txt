@@ -1,0 +1,25 @@
+2025-07-04 10:57:59.8104 Info Starting Job BV1-TRANSACTION - invoice_payment JobId: e3eab7bcbb87474e8f1db09a76c92114 => invoice_payment
+2025-07-04 10:58:00.4373 Info ----------invoice_payment::Query for CSV----------
+2025-07-04 10:58:00.4373 Info Query from The database : SMSIndonesia_BDG_QAS is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4529 Info Query from The database : SMSIndonesia_BDJ_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4529 Info Query from The database : SMSIndonesia_BDW_QAS is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4529 Info Query from The database : SMSIndonesia_BJW_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4719 Info Query from The database : SMSIndonesia_JI1_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4719 Info Query from The database : SMSIndonesia_JKB_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4719 Info Query from The database : SMSIndonesia_JOG_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4877 Info Query from The database : SMSIndonesia_JOW_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4877 Info Query from The database : SMSIndonesia_MAK_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.4877 Info Query from The database : SMSIndonesia_MDN_QAS is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5037 Info Query from The database : SMSIndonesia_MEW_QAS is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5037 Info Query from The database : SMSIndonesia_MNW_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5037 Info Query from The database : SMSIndonesia_PLM_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5203 Info Query from The database : SMSIndonesia_PLW_DEV is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5203 Info Query from The database : SMSIndonesia_SBW_QAS is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5203 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-07-03 11:35:56, Filter Date End:2025-07-04 10:57:14
+2025-07-04 10:58:00.5203 Info ----------invoice_payment::Query for CSV Done----------
+2025-07-04 10:58:00.5360 Info ---------Collection data invoice_payment---------------
+2025-07-04 10:59:03.8935 Info Collect data found invoice_payment 3
+2025-07-04 10:59:03.8935 Info Converting invoice_payment_10908_20250704105713.csv to csv...
+2025-07-04 10:59:03.8935 Info Convert invoice_payment_10908_20250704105713.csv to csv done
+2025-07-04 10:59:03.8935 Info End Job BV1-TRANSACTION - invoice_payment JobId: e3eab7bcbb87474e8f1db09a76c92114. Duration 64 seconds
+2025-07-04 10:59:03.8935 Info =====================================================

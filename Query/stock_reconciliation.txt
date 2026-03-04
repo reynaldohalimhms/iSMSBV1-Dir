@@ -1,0 +1,15 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT DISTINCT
+	RTRIM(isbn.bppb_number) AS bppb_number,
+	CONVERT(VARCHAR,j.JourneyModDate, 120) AS reconciliation_date
+FROM Journey j
+INNER JOIN ISMSINTDB_ID.dbo.iSMSBV1_BPPB_Number isbn ON RTRIM(j.JourneyCode) = RTRIM(isbn.journey_code)
+WHERE (j.JourneyModDate > @startjob AND (@endjob IS NULL OR j.JourneyModDate <= @endjob))
+AND j.JourneyStatus = 'F'

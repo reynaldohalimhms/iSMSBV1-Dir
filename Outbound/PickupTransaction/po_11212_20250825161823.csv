@@ -1,0 +1,3 @@
+purchase_order_code,salesman_code,salesman_name,bppb_number,purchase_type,customer_code,sales_point_code,area_code,purchase_order_date,pickup_date,price_list_code,purchase_order_net_amount,status,cancellation_reason,approval_status,ayo_po_code,updated_at,RowNum
+"SUB0369135","6912661C12E197847C0BE36E20D69E5F","Fenny Putri","HHSSUB011SUB0225617","HHRETGOODS","SUB0062399","SSUB","SLSSUB","2025-08-25","2025-08-25","PURCTM609","23500.0000","E","","","","2025-08-25 15:29:12","1"
+"SUB0369132","9C7C0BE91CD78B52BD2034D6C1EFF0BC","Angelita Jesslyn","","HHRETGOODS","SUB0006294","SSUB","SLSSUB","2025-08-25","2025-08-26","PURCTM609","89500.0000","E","","","","2025-08-25 14:16:46","1"

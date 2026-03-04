@@ -1,0 +1,88 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all data base on filter job
+------------------------------------------------------------
+SELECT DISTINCT so.SalesOrderId as SalesOrderId
+INTO #ChangedDataFilter
+FROM SalesOrder so WITH (NOLOCK)
+WHERE so.SalesOrderModDate > @startjob AND so.SalesOrderModDate <= @endjob
+UNION
+SELECT DISTINCT i.Invoice_SalesOrderId as SalesOrderId
+From Invoice i WITH (NOLOCK)
+Where i.InvoiceModDate > @startjob AND i.InvoiceModDate <= @endjob
+and LEFT(i.InvoiceLegalNumber, 1) IN ('B', 'C', 'O')
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('invoice', 'invoiceproduct')  and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+	    rtrim(i.InvoiceCode) 							as invoice_code, 
+		RTRIM(so.SalesOrderCode) 						as sales_order_code,
+		rtrim(st.SalesTypeCode) 						as sales_type, 
+		RTRIM(i.InvoiceLegalNumber) 					as invoice_legal_number, 
+		RTRIM(c.CustomerCode) 							as customer_code, 
+		CONVERT(VARCHAR(10),i.InvoiceIssueDate, 23) 	as invoice_issue_date,
+		CONVERT(VARCHAR(10),i.InvoiceDueDate, 23) 		as invoice_due_date, 
+		RTRIM(pl.PriceListCode) 						as price_list_code, 
+		RTRIM(i.InvoiceNetAmountDocCur) 				as invoice_net_amount, 
+		RTRIM(i.InvoiceStatus) 							as status, 
+		RTRIM(ISNULL(cr.CancellationReasonDescription,'')) 		as cancellation_reason,
+		CONVERT(VARCHAR,i.InvoiceModDate,120) 			as updated_at 														
+     FROM 
+	 	Invoice i WITH (NOLOCK)
+	 JOIN SalesOrder so WITH (NOLOCK) ON so.SalesOrderId = i.Invoice_SalesOrderId 
+	 JOIN #ChangedDataFilter d On d.SalesOrderId = so.SalesOrderId
+	 JOIN SalesType st WITH (NOLOCK) on so.SalesOrder_SalesTypeId =st.SalesTypeId 
+     JOIN Customer c WITH (NOLOCK) on so.SalesOrder_CustomerId = c.CustomerId 
+     JOIN PriceList pl WITH (NOLOCK) on i.Invoice_PriceListId  =pl.PriceListId 
+     LEFT JOIN CancellationReason cr WITH (NOLOCK) on cr.CancellationReasonId = i.Invoice_CancellationReasonId 
+	 WHERE
+	 (so.SalesOrderStatus = 'E' AND i.InvoiceStatus = 'I') OR
+     (so.SalesOrderStatus = 'S' AND i.InvoiceStatus = 'O') OR
+     (so.SalesOrderStatus = 'I' AND i.InvoiceStatus = 'I') OR
+     (so.SalesOrderStatus = 'C' OR (so.SalesOrderStatus = 'X' AND i.InvoiceStatus = 'X'))
+)
+select 
+invoice_code,sales_order_code,sales_type,invoice_legal_number,customer_code,invoice_issue_date,invoice_due_date,price_list_code,invoice_net_amount,status,cancellation_reason,updated_at
+from Base b
+LEFT JOIN #LogAgg ilog on ilog.transaction_code = b.invoice_code
+WHERE 
+ilog.transaction_code IS NULL
+OR (
+	NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  WITH (NOLOCK) WHERE last_updated_at between @startjob_log and @endjob_log 
+	and log.transaction_code = b.invoice_code  AND log.transaction_type IN ('invoice', 'invoiceproduct')	
+)
+OR ilog.last_updated_at < b.updated_at 
+)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  WITH (NOLOCK)  
+	WHERE log.transaction_code = b.sales_order_code AND log.transaction_type IN ('salesorder')	
+)
+GROUP BY 
+invoice_code,sales_order_code,sales_type,invoice_legal_number,customer_code,invoice_issue_date,invoice_due_date,price_list_code,invoice_net_amount,status,cancellation_reason,updated_at

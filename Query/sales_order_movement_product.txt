@@ -1,0 +1,27 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+SELECT DISTINCT
+  RTRIM(so.SalesOrderCode) AS sales_order_code, 
+  rtrim(Movement.MovementCode) as movement_code, 
+  RTRIM(Product.ProductCode) AS product_code, 
+  RTRIM(MovementProduct.MovementProductQuantity) AS movement_quantity,
+  CONVERT(VARCHAR,MovementProduct.MovementProductModDate ,120) as updated_at
+  FROM  MovementProduct INNER JOIN
+    ProductConversionRule WITH (NOLOCK) ON MovementProduct.MovementProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId INNER JOIN
+    Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId INNER JOIN
+    MovementProductList WITH (NOLOCK) ON MovementProduct.MovementProduct_MovementProductListId = MovementProductList.MovementProductListId INNER JOIN
+    MovementEndPoint WITH (NOLOCK) ON MovementProductList.MovementProductListId = MovementEndPoint.MovementEndPoint_MovementProductListId INNER JOIN
+    Movement WITH (NOLOCK) ON MovementEndPoint.MovementEndPointId = Movement.MovementFrom_MovementEndPointId INNER JOIN
+    SalesOrder so WITH (NOLOCK) ON Movement.Movement_SalesOrderId = so.SalesOrderId 
+    INNER JOIN ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob ismlj on ismlj.movement_code = Movement.MovementCode  
+  WHERE
+    ISNULL(ismlj.plant_code,'') <> ''
+    AND(ISNULL(ismlj.sales_order_code,'') <> '' 
+    AND ISNULL(ismlj.purchase_order_code,'') = '')
+    AND LEFT(ismlj.movement_code,3) ='$$AREACODE$$'
+    AND  ISNULL(ismlj.movement_type_code,'') <> '' 
+    AND (ismlj.updated_at > @startjob AND ismlj.updated_at <= @endjob)

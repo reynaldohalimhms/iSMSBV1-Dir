@@ -1,0 +1,108 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all data base on filter job
+------------------------------------------------------------
+SELECT DISTINCT po.PurchaseOrderId as PurchaseOrderId
+INTO #ChangedDataFilter
+FROM PurchaseOrder po
+WHERE po.PurchaseOrderModDate > @startjob AND po.PurchaseOrderModDate <= @endjob
+UNION
+SELECT DISTINCT cn.CreditNote_PurchaseOrderId as PurchaseOrderId
+From CreditNote cn
+Where cn.CreditNoteModDate > @startjob AND cn.CreditNoteModDate <= @endjob
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('purchaseorder', 'purchaseorderproduct')  and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+        RTRIM(po.PurchaseOrderCode) AS purchase_order_code,
+		RTRIM(ISNULL(CONVERT(VARCHAR(32), HASHBYTES('MD5', UserAccount.UserAccountcode), 2), '')) AS salesman_code,
+		RTRIM(isnull(Employee.EmployeeFirstName + ' ' + Employee.EmployeeLastName, '')) AS salesman_name,
+		case
+			when st.SalesTypeCode = 'HHSALES' then rtrim(isnull(wms.bppb_number, '')) else rtrim('')
+		end as bppb_number,
+		RTRIM(pot.PurchaseTypeCode) purchase_type,
+		RTRIM(c.CustomerCode) customer_code,
+		RTRIM(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,
+		RTRIM(GeoTreeArea_3.GeoTreeAreaCode) AS area_code,
+		CONVERT(VARCHAR(10),po.PurchaseOrderOrderDate,23) as purchase_order_date,
+		CONVERT(VARCHAR(10),po.PurchaseOrderDeliveryDate,23) as pickup_date,
+		RTRIM(pl.PriceListCode) price_list_code,
+		po.PurchaseOrderNetAmountDocCur purchase_order_net_amount,
+		po.PurchaseOrderStatus status,
+		RTRIM(ISNULL(cr.CancellationReasonDescription, '')) cancellation_reason,
+		rtrim('') as approval_status,
+		ispor.ayo_po_code as ayo_po_code,
+		CONVERT(VARCHAR,po.PurchaseOrderModDate,120) updated_at,
+		ROW_NUMBER() OVER (PARTITION BY Journey.JourneyCode ,po.PurchaseOrderCode ORDER BY wms.log_moddate DESC) AS RowNum
+    FROM 
+	 	#ChangedDataFilter d
+	  	JOIN PurchaseOrder po WITH (NOLOCK) ON po.PurchaseOrderId = d.PurchaseOrderId
+	  	LEFT JOIN CreditNote cn  WITH (NOLOCK) On po.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+	  	LEFT JOIN [ISMSINTDB_ID].dbo.iSMSBV1_PurchaseOrderResult ispor WITH (nolock) ON ispor.purchase_order_id = po.PurchaseOrderId  
+		LEFT JOIN VisitActivity WITH (NOLOCK) on VisitActivity.VisitActivityEntityId = po.PurchaseOrderId
+		LEFT JOIN Visit WITH (NOLOCK) ON VisitActivity.VisitActivity_VisitId = Visit.VisitId
+		LEFT JOIN Journey Journey WITH (NOLOCK) ON Visit.Visit_JourneyId = Journey.JourneyId
+		LEFT JOIN Employee WITH (NOLOCK) ON Journey.Journey_EmployeeId = Employee.EmployeeId
+		LEFT JOIN UserAccount WITH (NOLOCK) ON Employee.Employee_UserAccountId = UserAccount.UserAccountId
+		LEFT JOIN creditnoteinvoice cni WITH (NOLOCK) on cni.CreditNoteInvoice_CreditNoteId = cn.CreditNoteId
+		LEFT JOIN invoice i WITH (NOLOCK) on i.InvoiceId = cni.CreditNoteInvoice_InvoiceId
+		LEFT JOIN salesorder so WITH (NOLOCK) on so.SalesOrderId = i.Invoice_SalesOrderId
+		LEFT JOIN SalesType st WITH (NOLOCK) on st.SalesTypeId = so.SalesOrder_SalesTypeId
+		INNER JOIN PurchaseType pot WITH (NOLOCK) on pot.PurchaseTypeId = po.PurchaseOrder_PurchaseTypeId
+		INNER JOIN Customer c WITH (NOLOCK) on c.CustomerId = po.PurchaseOrderOrder_CustomerId
+		INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON c.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId
+		INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId
+		INNER JOIN GeoTreeArea WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId
+		INNER JOIN GeoTreeArea AS GeoTreeArea_1 WITH (NOLOCK) ON GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId
+		INNER JOIN GeoTreeArea AS GeoTreeArea_2 WITH (NOLOCK) ON GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId
+		INNER JOIN GeoTreeArea AS GeoTreeArea_3 WITH (NOLOCK) ON GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId
+		INNER JOIN PriceList pl WITH (NOLOCK) on pl.PriceListId = po.PurchaseOrder_PriceListId
+		OUTER APPLY (
+			select top 1 x.bppb_number, x.log_moddate  from ISMSINTDB_ID.dbo.iSMSBV1_BPPB_Number x WITH (NOLOCK) 
+			where x.journey_code = Journey.JourneyCode
+			order by x.log_moddate desc
+		) wms
+		LEFT JOIN CancellationReason cr WITH (NOLOCK) on cr.CancellationReasonId = po.PurchaseOrder_CancellationReasonId
+		WHERE GeoTree.GeoTreeCode = 'SALESTREE' 
+	    AND (RTRIM(po.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(po.PurchaseOrderReferenceNumber,1)='O') 
+		AND po.PurchaseOrderStatus IN ('E', 'X', 'C')
+)
+select 
+purchase_order_code,salesman_code,salesman_name,bppb_number,purchase_type,customer_code,sales_point_code,area_code,purchase_order_date,pickup_date,price_list_code,purchase_order_net_amount,status,cancellation_reason,approval_status,ayo_po_code,updated_at
+from Base b
+LEFT JOIN #LogAgg ilog on ilog.transaction_code = b.purchase_order_code
+WHERE 
+RowNum = 1
+AND ilog.transaction_code IS NULL
+OR (NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log  WITH (NOLOCK) WHERE last_updated_at between @startjob_log and @endjob_log 
+	and log.transaction_code = b.purchase_order_code AND log.transaction_type IN ('purchaseorder', 'purchaseorderproduct')	
+)
+OR ilog.last_updated_at < b.updated_at)

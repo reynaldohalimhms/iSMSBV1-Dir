@@ -1,0 +1,33 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT 
+RTRIM(so.SalesOrderCode) AS sales_order_code, 
+rtrim(Invoice.InvoiceCode) AS invoice_code, 
+rtrim(Product.ProductCode) as product_code, 
+rtrim(SalesOrderProduct.SalesOrderProductQuantity) as sales_order_quantity,
+rtrim(SalesOrderProduct.SalesOrderProductNetAmountDocCur) as net_amount,
+CONVERT(VARCHAR,SalesOrderProduct.SalesOrderProductModDate ,120) as updated_at
+FROM     
+ProductConversionRule WITH (nolock) INNER JOIN
+Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 
+INNER JOIN SalesOrderProduct WITH (NOLOCK) ON ProductConversionRule.ProductConversionRuleId = SalesOrderProduct.SalesOrderProduct_ProductConversionRuleId 
+INNER JOIN SalesOrder AS so WITH (NOLOCK) ON SalesOrderProduct.SalesOrderProduct_SalesOrderId = so.SalesOrderId
+INNER JOIN Invoice WITH (NOLOCK) on Invoice.Invoice_SalesOrderId =so.SalesOrderId 
+WHERE
+(
+(RTRIM(so.SalesOrderStatus) ='E' AND RTRIM(Invoice.InvoiceStatus) = 'I') OR
+(RTRIM(so.SalesOrderStatus) ='S' AND RTRIM(Invoice.InvoiceStatus) = 'O') OR
+(RTRIM(so.SalesOrderStatus) ='I' AND RTRIM(Invoice.InvoiceStatus) = 'I') OR
+(RTRIM(so.SalesOrderStatus) ='C') OR
+(RTRIM(so.SalesOrderStatus) ='X' AND RTRIM(Invoice.InvoiceStatus) = 'X')
+)
+AND (Invoice.InvoiceModDate > @startjob AND (@endjob IS NULL OR Invoice.InvoiceModDate <= @endjob)) AND 
+LEFT(invoice.InvoiceLegalNumber,1) in ('B','C','O') 
+order by so.SalesOrderCode desc;

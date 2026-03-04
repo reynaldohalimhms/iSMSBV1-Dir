@@ -1,0 +1,23 @@
+SELECT DISTINCT
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(substring(db_name(), 14, 3)) as area_code,
+	CONVERT(VARCHAR,productmoddate,	120) as updated_at
+FROM
+	Product
+INNER JOIN ProductManufacturer ON
+	Product.Product_ProductManufacturerId = ProductManufacturer.ProductManufacturerId
+INNER JOIN ProductSubFamily ON
+	Product.Product_ProductSubFamilyId = ProductSubFamily.ProductSubFamilyId
+INNER JOIN ProductFamily ON
+	Product.Product_ProductFamilyId = ProductFamily.ProductFamilyId
+INNER JOIN ProductConversionRule ON
+	Product.ProductId = ProductConversionRule.ProductConversionRule_ProductId 
+INNER JOIN PriceListProduct ON
+	ProductConversionRule.ProductConversionRuleId = PriceListProduct.PriceListProduct_ProductConversionRuleId 
+INNER JOIN PriceList ON
+	PriceListProduct.PriceListProduct_PriceListId = PriceList.PriceListId 
+where ProductManufacturercode NOT IN ('HMS', 'PMI')
+	and ProductHHSaleable  = 1
+	--and RIGHT(PriceList.PriceListCode,3) IN ('545','273')
+order by
+	product_code;

@@ -1,0 +1,20 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT DISTINCT
+	r.ReceiptCode AS receipt_code,
+	CONVERT(VARCHAR,j.JourneyModDate, 120) AS reconciliation_date
+FROM dbo.Journey j
+INNER JOIN dbo.Visit v WITH (NOLOCK) ON j.JourneyId = v.Visit_JourneyId 
+INNER JOIN dbo.Receipt r ON v.VisitId = r.Receipt_VisitId
+INNER JOIN dbo.ReceiptType rt WITH (NOLOCK) ON r.Receipt_ReceiptTypeId = rt.ReceiptTypeId  
+WHERE (j.JourneyModDate > @startjob AND (@endjob IS NULL OR j.JourneyModDate <= @endjob))
+AND j.JourneyStatus = 'F'
+AND r.ReceiptState <> 'X'
+AND LEFT(r.ReceiptLegalNumber, 1) IN ('B', 'C')
+AND rt.ReceiptTypeCode IN ('HHRECEIPT')

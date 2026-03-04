@@ -1,0 +1,10 @@
+2024-11-18 18:09:27.8948 Info Starting Job BV1-TRANSACTION - payment JobId: 30a58e1cd2c14a6faef5c06f2b05151d => payment
+2024-11-18 18:10:40.3629 Info Starting Job BV1-TRANSACTION - payment JobId: 748082e3ec644d7d9a3782d18274ab41 => payment
+2024-11-18 18:20:23.3796 Info Starting Job BV1-TRANSACTION - payment JobId: 1e5807ed3fb845928a26b0fa00a24689 => payment
+2024-11-18 18:24:12.2435 Info Starting Job BV1-TRANSACTION - payment JobId: 866ad0315de54413853eab26bc24cf2e => payment
+2024-11-18 18:27:32.5972 Info Starting Job BV1-TRANSACTION - payment JobId: 1a47e11744fd447f8b4db1d53da84141 => payment
+2024-11-18 18:46:03.5953 Info Starting Job BV1-TRANSACTION - payment JobId: 986c2432d147423e95df3a7de39a4d00 => payment
+2024-11-18 18:46:03.6023 Info -----Process invoice_payment------
+2024-11-18 19:25:46.9850 Info Starting Job BV1-TRANSACTION - payment JobId: 58dcbcbfb991486ea59fb87abc7d2e1b => payment
+2024-11-18 19:32:11.0653 Info Starting Job BV1-TRANSACTION - payment JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74 => payment
+2024-11-18 20:48:25.7136 Info Starting Job BV1-TRANSACTION - payment JobId: b2ce716a37f74ddf929684538c754e80 => payment

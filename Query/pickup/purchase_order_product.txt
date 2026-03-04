@@ -1,0 +1,54 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, 1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+
+;
+WITH IncompleteLogs AS (
+	SELECT transaction_code, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('purchaseorder', 'purchaseorderproduct') and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code
+	HAVING COUNT(transaction_type) >= 2
+),
+DataTransactions AS (
+	SELECT po.PurchaseOrderId, po.PurchaseOrderCode, po.PurchaseOrderOrderDate,po.PurchaseOrderDeliveryDate,po.PurchaseOrderNetAmountDocCur,
+	po.PurchaseOrderStatus,po.PurchaseOrderModDate, po.PurchaseOrder_PurchaseTypeId,po.PurchaseOrderOrder_CustomerId, po.PurchaseOrder_CancellationReasonId,
+	po.PurchaseOrder_PriceListId,cn.CreditNoteId
+	from PurchaseOrder po
+	LEFT JOIN CreditNote cn On po.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+	LEFT JOIN IncompleteLogs ilog ON ilog.transaction_code = po.PurchaseOrderCode 
+	WHERE 
+	(
+    	ilog.transaction_code IS NULL
+		OR ( NOT EXISTS ( SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+		and log.transaction_code = po.purchaseordercode AND log.transaction_type IN ('purchaseorder', 'purchaseorderproduct')	
+		)
+		OR ilog.last_updated_at < po.PurchaseOrderModDate)
+    )
+    AND
+	((po.PurchaseOrderModDate > @startjob AND (@endjob IS NULL OR po.PurchaseOrderModDate <= @endjob)) OR (cn.CreditNoteModDate > @startjob AND (@endjob IS NULL OR cn.CreditNoteModDate <= @endjob)))
+	AND (RTRIM(po.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(po.PurchaseOrderReferenceNumber,1)='O') 
+	AND po.PurchaseOrderStatus IN ('E', 'X', 'C')
+)
+SELECT
+DISTINCT
+rtrim(CtePO.PurchaseOrderCode) as purchase_order_code,
+rtrim(Product.ProductCode) as product_code,
+PurchaseOrderProduct.PurchaseOrderProductNetAmountDocCur as price,
+PurchaseOrderProduct.PurchaseOrderProductQuantity as quantity,
+rtrim(por.ayo_po_code) as ayo_po_code,
+convert(VARCHAR,PurchaseOrderProduct.PurchaseOrderProductModDate,120) as updated_at
+FROM
+DataTransactions CtePO 
+LEFT JOIN [ISMSINTDB_ID].dbo.iSMSBV1_PurchaseOrderResult por on por.purchase_order_id =  CtePO.PurchaseOrderId 
+INNER JOIN PurchaseOrderProduct ON CtePO.PurchaseOrderId = PurchaseOrderProduct.PurchaseOrderProduct_PurchaseOrderId
+INNER JOIN ProductConversionRule WITH (NOLOCK) ON PurchaseOrderProduct.PurchaseOrderProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId
+INNER JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 

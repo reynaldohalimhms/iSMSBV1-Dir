@@ -1,0 +1,21 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT DISTINCT
+	so.SalesOrderCode AS sales_order_code,
+	CONVERT(VARCHAR,j.JourneyModDate, 120) AS reconciliation_date
+FROM dbo.Journey j
+INNER JOIN dbo.Visit v WITH (NOLOCK) ON j.JourneyId = v.Visit_JourneyId 
+INNER JOIN dbo.SalesOrder so ON v.VisitId = so.SalesOrder_VisitId
+INNER JOIN dbo.SalesType st WITH (NOLOCK) ON so.SalesOrder_SalesTypeId = st.SalesTypeId
+INNER JOIN dbo.Invoice i ON so.SalesOrderId = i.Invoice_SalesOrderId
+WHERE (j.JourneyModDate > @startjob AND (@endjob IS NULL OR j.JourneyModDate <= @endjob))
+AND j.JourneyStatus = 'F'
+AND so.SalesOrderStatus <> 'X'
+AND LEFT(i.InvoiceLegalNumber,1) IN ('B', 'C')
+AND st.SalesTypeCode IN ('HHSALES', 'HHPSNEXTDAY', 'HHPSSAMEDAY')

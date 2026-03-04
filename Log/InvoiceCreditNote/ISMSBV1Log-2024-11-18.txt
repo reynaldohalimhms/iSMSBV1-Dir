@@ -1,0 +1,1870 @@
+2024-11-18 18:09:27.9098 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 30a58e1cd2c14a6faef5c06f2b05151d => invoice_credit_note
+2024-11-18 18:10:40.4015 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 748082e3ec644d7d9a3782d18274ab41 => invoice_credit_note
+2024-11-18 18:20:23.3966 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 1e5807ed3fb845928a26b0fa00a24689 => invoice_credit_note
+2024-11-18 18:24:12.3105 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 866ad0315de54413853eab26bc24cf2e => invoice_credit_note
+2024-11-18 18:27:32.6302 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 1a47e11744fd447f8b4db1d53da84141 => invoice_credit_note
+2024-11-18 18:46:03.6319 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 986c2432d147423e95df3a7de39a4d00 => invoice_credit_note
+2024-11-18 18:46:04.1899 Info ----------sales_order::Query for CSV----------
+2024-11-18 18:46:04.1979 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:04.1979 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.1979 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:04.2089 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2089 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:04.2089 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2089 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:04.2239 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2239 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:04.2239 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2239 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:04.2379 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2379 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:04.2379 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2379 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:04.2379 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2379 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:04.2539 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2539 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:04.2539 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2539 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:04.2539 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2539 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:04.2539 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2689 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:04.2689 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2689 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:04.2689 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2689 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:04.2689 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2689 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:04.2879 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2879 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:04.2879 Info Filter Date Start:2024-10-19 18:46:04, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:04.2879 Info ----------sales_order::Query for CSV Done----------
+2024-11-18 18:46:04.2879 Info ---------Collection data sales_order---------------
+2024-11-18 18:46:06.3335 Info ----------sales_order_invoice::Query for CSV----------
+2024-11-18 18:46:06.3335 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:06.3335 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.3335 Info ----------sales_order_product::Query for CSV----------
+2024-11-18 18:46:06.3335 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:06.3335 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.3745 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:06.3745 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.3885 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:06.3885 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.3885 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:06.4225 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.3945 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:06.4225 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.4225 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:06.4255 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.4556 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:06.4575 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.4225 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:06.4575 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.4575 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:06.4996 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.4575 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:06.4996 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.4996 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:06.5036 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:06.5268 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.5268 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:06.5268 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.5268 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.5268 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:06.5604 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.5604 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:06.6053 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6053 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:06.6053 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.5673 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:06.6053 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6053 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:06.6053 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6053 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:06.6153 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6153 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:06.6153 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6153 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:06.6484 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6153 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:06.6484 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6484 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:06.6746 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6484 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:06.6746 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6746 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:06.6746 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6746 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:06.7079 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.6746 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:06.7079 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7079 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:06.7079 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7079 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:06.7079 Info ----------sales_order_invoice::Query for CSV Done----------
+2024-11-18 18:46:06.7079 Info ---------Collection data sales_order_invoice---------------
+2024-11-18 18:46:06.7079 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7079 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:06.7079 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7220 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:06.7220 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7220 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:06.7220 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7220 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:06.7220 Info Filter Date Start:2024-10-19 18:46:06, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:06.7220 Info ----------sales_order_product::Query for CSV Done----------
+2024-11-18 18:46:06.7220 Info ---------Collection data sales_order_product---------------
+2024-11-18 18:46:07.9558 Info ----------Generate temp table data----------
+2024-11-18 18:46:07.9558 Info ----------Generate temp table data done----------
+2024-11-18 18:46:07.9808 Info ----------sales_order_movement_product::Query for CSV----------
+2024-11-18 18:46:07.9808 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:07.9808 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9808 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:07.9808 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9808 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:07.9808 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9808 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:07.9808 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9808 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:07.9878 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:07.9878 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:08.0028 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0028 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-11-18 18:46:08.0028 Info ---------Collection data sales_order_invoice_product---------------
+2024-11-18 18:46:08.0028 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:08.0188 Info Filter Date Start:2024-10-19 18:46:07, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:08.0188 Info ----------sales_order_movement_product::Query for CSV Done----------
+2024-11-18 18:46:08.0188 Info ---------Collection data sales_order_movement_product---------------
+2024-11-18 18:46:10.1908 Info ----------purchase_order_product::Query for CSV----------
+2024-11-18 18:46:10.1908 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:10.1908 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.1908 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:10.1908 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.1908 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:10.2094 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2094 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:10.2094 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2094 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:10.2224 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2224 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:10.2224 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2224 Info ----------purchase_order_credit_note::Query for CSV----------
+2024-11-18 18:46:10.2224 Info ----------purchase_order::Query for CSV----------
+2024-11-18 18:46:10.2224 Info ----------purchase_order_credit_note_product::Query for CSV----------
+2024-11-18 18:46:10.2394 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:10.2394 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2394 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:10.2394 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2394 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2394 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2224 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2535 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2535 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2535 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2394 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:10.2535 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2535 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2535 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2535 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:10.2684 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.2844 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:10.2844 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3005 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3154 Info ----------purchase_order_product::Query for CSV Done----------
+2024-11-18 18:46:10.3309 Info ---------Collection data purchase_order_product---------------
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info ----------purchase_order_credit_note_product::Query for CSV Done----------
+2024-11-18 18:46:10.3309 Info ---------Collection data purchase_order_credit_note_product---------------
+2024-11-18 18:46:10.3309 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:10.3154 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:10.3309 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3465 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:10.3465 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3309 Info ----------purchase_order::Query for CSV Done----------
+2024-11-18 18:46:10.3465 Info ---------Collection data purchase_order---------------
+2024-11-18 18:46:10.3465 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:10.3465 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3465 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:10.3465 Info Filter Date Start:2024-10-19 18:46:10, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:10.3465 Info ----------purchase_order_credit_note::Query for CSV Done----------
+2024-11-18 18:46:10.3465 Info ---------Collection data purchase_order_credit_note---------------
+2024-11-18 18:46:11.8248 Info ----------invoice_credit_note::Query for CSV----------
+2024-11-18 18:46:11.8248 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:11.8248 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8248 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:11.8311 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8311 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:11.8311 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8311 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:11.8311 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8311 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:11.8311 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8311 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:11.8311 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8311 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:11.8311 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info ----------Generate temp table data----------
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:11.8472 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8628 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:11.8628 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8472 Info ----------Generate temp table data done----------
+2024-11-18 18:46:11.8628 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:11.8628 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8628 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:11.8628 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.8628 Info ----------invoice_credit_note::Query for CSV Done----------
+2024-11-18 18:46:11.8628 Info ---------Collection data invoice_credit_note---------------
+2024-11-18 18:46:11.9475 Info ----------payment::Query for CSV----------
+2024-11-18 18:46:11.9475 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:11.9475 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9475 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:11.9475 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9475 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:11.9565 Info ----------invoice_payment::Query for CSV----------
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:46:11.9565 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9565 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:11.9715 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:11.9892 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:12.0031 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0031 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-11-18 18:46:12.0189 Info ---------Collection data purchase_order_movement_product---------------
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:12.0189 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0189 Info ----------payment::Query for CSV Done----------
+2024-11-18 18:46:12.0349 Info ---------Collection data payment---------------
+2024-11-18 18:46:12.0189 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:46:12.0349 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0349 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:46:12.0349 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:46:12.0349 Info ----------invoice_payment::Query for CSV Done----------
+2024-11-18 18:46:12.0349 Info ---------Collection data invoice_payment---------------
+2024-11-18 18:46:46.9149 Info Collect data found 620
+2024-11-18 18:46:46.9149 Info Collect data done
+2024-11-18 18:46:46.9149 Info Converting so_9301_20241118184554.csv to csv...
+2024-11-18 18:46:46.9310 Info Convert so_9301_20241118184554.csv to csv done
+2024-11-18 18:46:46.9528 Info End Job BV1-TRANSACTION - sales_order JobId: 986c2432d147423e95df3a7de39a4d00. Duration 43 seconds
+2024-11-18 18:46:46.9528 Info =====================================================
+2024-11-18 18:46:46.9528 Info -----sales_order Done-----
+2024-11-18 18:48:27.5077 Error BV1-TRANSACTION Error: <target>.purchase_order_net_amount and <source>.purchase_order_net_amount have conflicting properties: DataType property mismatch.
+2024-11-18 18:48:27.5274 Info End Job BV1-TRANSACTION - purchase_order JobId: 986c2432d147423e95df3a7de39a4d00. Duration 144 seconds
+2024-11-18 18:48:27.5274 Info =====================================================
+2024-11-18 18:48:39.6061 Info Collect data found 612
+2024-11-18 18:48:39.6061 Info Collect data done
+2024-11-18 18:48:39.6061 Info Converting so_invoice_9301_20241118184554.csv to csv...
+2024-11-18 18:48:39.6131 Info Convert so_invoice_9301_20241118184554.csv to csv done
+2024-11-18 18:48:39.6131 Info End Job BV1-TRANSACTION - sales_order_invoice JobId: 986c2432d147423e95df3a7de39a4d00. Duration 156 seconds
+2024-11-18 18:48:39.6306 Info =====================================================
+2024-11-18 18:48:43.6801 Info Collect data found 218
+2024-11-18 18:48:43.6801 Info Collect data done
+2024-11-18 18:48:43.6801 Info Converting po_product_9301_20241118184554.csv to csv...
+2024-11-18 18:48:43.6916 Info Convert po_product_9301_20241118184554.csv to csv done
+2024-11-18 18:48:43.7112 Info End Job BV1-TRANSACTION - purchase_order_product JobId: 986c2432d147423e95df3a7de39a4d00. Duration 160 seconds
+2024-11-18 18:48:43.7112 Info =====================================================
+2024-11-18 18:48:44.3933 Info Collect data found 187
+2024-11-18 18:48:44.3933 Info Collect data done
+2024-11-18 18:48:44.3933 Info Converting po_movement_product_9301_20241118184554.csv to csv...
+2024-11-18 18:48:44.3933 Info Convert po_movement_product_9301_20241118184554.csv to csv done
+2024-11-18 18:48:44.3933 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: 986c2432d147423e95df3a7de39a4d00. Duration 160 seconds
+2024-11-18 18:48:44.3933 Info =====================================================
+2024-11-18 18:48:46.0178 Info Collect data not found
+2024-11-18 18:48:46.0198 Info Collect data done
+2024-11-18 18:48:46.0198 Info Converting so_movement_product_9301_20241118184554.csv to csv...
+2024-11-18 18:48:46.0198 Info Convert so_movement_product_9301_20241118184554.csv to csv done
+2024-11-18 18:48:46.0198 Info End Job BV1-TRANSACTION - sales_order_movement_product JobId: 986c2432d147423e95df3a7de39a4d00. Duration 162 seconds
+2024-11-18 18:48:46.0198 Info =====================================================
+2024-11-18 18:48:49.3304 Info ----------purchase_order_movement::Query for CSV----------
+2024-11-18 18:48:49.3310 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:48:49.3310 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3310 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:48:49.3310 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3310 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:48:49.3310 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3310 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:48:49.3310 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3310 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:48:49.3310 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3310 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3464 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3464 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3464 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3464 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3464 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3464 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:48:49.3464 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3630 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:48:49.3630 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3630 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:48:49.3630 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3630 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:48:49.3630 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3630 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:48:49.3630 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3630 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:48:49.3630 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.3630 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-11-18 18:48:49.3630 Info ---------Collection data purchase_order_movement---------------
+2024-11-18 18:48:49.9815 Info Collect data found 209
+2024-11-18 18:48:49.9815 Info Collect data done
+2024-11-18 18:48:49.9815 Info Converting po_movement_9301_20241118184554.csv to csv...
+2024-11-18 18:48:49.9925 Info Convert po_movement_9301_20241118184554.csv to csv done
+2024-11-18 18:48:49.9925 Info ----------INSERT INTO MOVEMENTLOG----------
+2024-11-18 18:48:49.9925 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:48:49.9925 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.9925 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:48:49.9925 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.9925 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:48:49.9925 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:49.9925 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0035 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:48:50.0035 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0192 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:48:50.0192 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0192 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:48:50.0192 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0192 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:48:50.0192 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0192 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:48:50.0192 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0192 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:48:50.0192 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0192 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:48:50.0192 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:48:50.0342 Info ----------INSERT INTO MOVEMENTLOG DONE----------
+2024-11-18 18:48:50.3865 Error BV1-TRANSACTION Error: <target>.credit_note_net_amount and <source>.credit_note_net_amount have conflicting properties: DataType property mismatch.
+2024-11-18 18:48:50.4005 Info End Job BV1-TRANSACTION - purchase_order_credit_note JobId: 986c2432d147423e95df3a7de39a4d00. Duration 166 seconds
+2024-11-18 18:48:50.4005 Info =====================================================
+2024-11-18 18:48:52.6754 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 986c2432d147423e95df3a7de39a4d00. Duration 169 seconds
+2024-11-18 18:48:52.6754 Info =====================================================
+2024-11-18 18:48:53.7195 Info Collect data found 218
+2024-11-18 18:48:53.7525 Info Collect data done
+2024-11-18 18:48:53.7566 Info Converting po_credit_note_product_9301_20241118184554.csv to csv...
+2024-11-18 18:48:53.7566 Info Convert po_credit_note_product_9301_20241118184554.csv to csv done
+2024-11-18 18:48:53.7879 Info End Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 986c2432d147423e95df3a7de39a4d00. Duration 170 seconds
+2024-11-18 18:48:53.7879 Info =====================================================
+2024-11-18 18:48:58.2274 Info Collect data found 690
+2024-11-18 18:48:58.2274 Info Collect data done
+2024-11-18 18:48:58.2274 Info Converting so_product_9301_20241118184554.csv to csv...
+2024-11-18 18:48:58.2383 Info Convert so_product_9301_20241118184554.csv to csv done
+2024-11-18 18:48:58.2573 Info End Job BV1-TRANSACTION - sales_order_product JobId: 986c2432d147423e95df3a7de39a4d00. Duration 174 seconds
+2024-11-18 18:48:58.2573 Info =====================================================
+2024-11-18 18:48:58.2573 Info -----sales_order_product Done-----
+2024-11-18 18:48:58.2573 Info -----sales_order_invoice Done-----
+2024-11-18 18:48:59.9112 Info Collect data found 682
+2024-11-18 18:48:59.9112 Info Collect data done
+2024-11-18 18:48:59.9112 Info Converting so_invoice_product_9301_20241118184554.csv to csv...
+2024-11-18 18:48:59.9112 Info Convert so_invoice_product_9301_20241118184554.csv to csv done
+2024-11-18 18:48:59.9278 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 986c2432d147423e95df3a7de39a4d00. Duration 176 seconds
+2024-11-18 18:48:59.9278 Info =====================================================
+2024-11-18 18:48:59.9278 Info -----sales_order_invoice_product Done-----
+2024-11-18 18:49:05.6960 Info Collect data found 561
+2024-11-18 18:49:05.6960 Info Collect data done
+2024-11-18 18:49:05.6960 Info Converting invoice_payment_9301_20241118184554.csv to csv...
+2024-11-18 18:49:05.6960 Info Convert invoice_payment_9301_20241118184554.csv to csv done
+2024-11-18 18:49:05.7153 Info End Job BV1-TRANSACTION - invoice_payment JobId: 986c2432d147423e95df3a7de39a4d00. Duration 182 seconds
+2024-11-18 18:49:05.7153 Info =====================================================
+2024-11-18 18:49:07.8424 Info Collect data found 425
+2024-11-18 18:49:07.8424 Info Collect data done
+2024-11-18 18:49:07.8484 Info Converting invoice_credit_note_9301_20241118184554.csv to csv...
+2024-11-18 18:49:07.8484 Info Convert invoice_credit_note_9301_20241118184554.csv to csv done
+2024-11-18 18:49:07.8694 Info End Job BV1-TRANSACTION - invoice_credit_note JobId: 986c2432d147423e95df3a7de39a4d00. Duration 184 seconds
+2024-11-18 18:49:07.8694 Info =====================================================
+2024-11-18 18:49:08.5588 Info Collect data found 594
+2024-11-18 18:49:08.5588 Info Collect data done
+2024-11-18 18:49:08.5588 Info Converting payment_9301_20241118184554.csv to csv...
+2024-11-18 18:49:08.5670 Info Convert payment_9301_20241118184554.csv to csv done
+2024-11-18 18:49:08.5670 Info End Job BV1-TRANSACTION - payment JobId: 986c2432d147423e95df3a7de39a4d00. Duration 184 seconds
+2024-11-18 18:49:08.5670 Info =====================================================
+2024-11-18 18:56:34.2145 Info ----------sales_order_movement::Query for CSV----------
+2024-11-18 18:56:34.2145 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:56:34.2145 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2145 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:56:34.2145 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2226 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:56:34.2226 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2226 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:56:34.2226 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2226 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:56:34.2226 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2226 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:56:34.2226 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2226 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:56:34.2376 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2376 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:56:34.2376 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2376 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:56:34.2376 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2376 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:56:34.2535 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2535 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:56:34.2535 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2765 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:56:34.2765 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2765 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:56:34.2855 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2855 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:56:34.2855 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.2855 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:56:34.3005 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.3005 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:56:34.3005 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.3005 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:56:34.3005 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:34.3005 Info ----------sales_order_movement::Query for CSV Done----------
+2024-11-18 18:56:34.3005 Info ---------Collection data sales_order_movement---------------
+2024-11-18 18:56:36.9186 Info Collect data not found
+2024-11-18 18:56:36.9186 Info Collect data done
+2024-11-18 18:56:36.9186 Info Converting so_movement_9301_20241118184554.csv to csv...
+2024-11-18 18:56:36.9186 Info Convert so_movement_9301_20241118184554.csv to csv done
+2024-11-18 18:56:36.9186 Info ----------INSERT INTO MOVEMENTLOG----------
+2024-11-18 18:56:36.9186 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 18:56:36.9186 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9264 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 18:56:36.9264 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9264 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 18:56:36.9264 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9264 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 18:56:36.9264 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9264 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 18:56:36.9264 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9403 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 18:56:36.9403 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9403 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 18:56:36.9403 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9403 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 18:56:36.9403 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9403 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 18:56:36.9403 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9403 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 18:56:36.9403 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9573 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 18:56:36.9573 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9573 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 18:56:36.9573 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9573 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 18:56:36.9573 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9573 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 18:56:36.9573 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9573 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 18:56:36.9573 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9573 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 18:56:36.9733 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9733 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 18:56:36.9733 Info Filter Date Start:2024-10-19 18:46:11, Filter Date End:2024-11-18 18:45:55
+2024-11-18 18:56:36.9733 Info ----------INSERT INTO MOVEMENTLOG DONE----------
+2024-11-18 18:56:37.7204 Info End Job BV1-TRANSACTION - sales_order_movement JobId: 986c2432d147423e95df3a7de39a4d00. Duration 634 seconds
+2024-11-18 18:56:37.7214 Info =====================================================
+2024-11-18 18:56:37.7214 Info -----sales_order_movement Done-----
+2024-11-18 18:56:37.7214 Info -----sales_order_movement_product Done-----
+2024-11-18 18:56:37.7214 Info -----purchase_order Done-----
+2024-11-18 18:56:37.7214 Info -----purchase_order_product Done-----
+2024-11-18 18:56:37.7214 Info -----purchase_order_credit_note Done-----
+2024-11-18 18:56:37.7214 Info -----purchase_order_credit_note_product Done-----
+2024-11-18 18:56:37.7214 Info -----purchase_order_movement Done-----
+2024-11-18 18:56:37.7214 Info -----purchase_order_movement_product Done-----
+2024-11-18 18:56:37.7214 Info -----payment Done-----
+2024-11-18 18:56:37.7214 Info -----invoice_payment Done-----
+2024-11-18 18:56:37.7214 Info -----invoice_credit_note Done-----
+2024-11-18 19:25:47.0360 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 58dcbcbfb991486ea59fb87abc7d2e1b => invoice_credit_note
+2024-11-18 19:25:47.4800 Info ----------sales_order::Query for CSV----------
+2024-11-18 19:25:47.4800 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:47.4870 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.4870 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:47.4870 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.4870 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:47.4870 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.4870 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:47.4870 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5050 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:47.5050 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5050 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:47.5050 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5050 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:47.5250 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5250 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:47.5250 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5340 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:47.5340 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5340 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:47.5340 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5340 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:47.5340 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5340 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:47.5340 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5510 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:47.5510 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5510 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:47.5670 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5670 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:47.5670 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5670 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:47.5810 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5810 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:47.5810 Info Filter Date Start:2024-10-19 19:25:47, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:47.5810 Info ----------sales_order::Query for CSV Done----------
+2024-11-18 19:25:47.5971 Info ---------Collection data sales_order---------------
+2024-11-18 19:25:50.4732 Info ----------sales_order_invoice::Query for CSV----------
+2024-11-18 19:25:50.4732 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:50.4732 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.4732 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:50.4882 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.4882 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:50.4882 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.4882 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:50.4882 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.4882 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:50.5042 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5042 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:50.5042 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5042 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:50.5042 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5042 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:50.5042 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5192 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:50.5192 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5192 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:50.5192 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5192 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:50.5192 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5192 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:50.5342 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5342 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:50.5342 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5342 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:50.5342 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5342 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:50.5342 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5342 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:50.5342 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5502 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:50.5502 Info Filter Date Start:2024-10-19 19:25:50, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:50.5502 Info ----------sales_order_invoice::Query for CSV Done----------
+2024-11-18 19:25:50.5502 Info ---------Collection data sales_order_invoice---------------
+2024-11-18 19:25:51.4718 Info ----------sales_order_product::Query for CSV----------
+2024-11-18 19:25:51.4718 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:51.4718 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.4718 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:51.4718 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.4718 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:51.4718 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.4878 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:51.4878 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.4878 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:51.4878 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.4878 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:51.4878 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.4878 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:51.4878 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5028 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:51.5028 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5028 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:51.5028 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5028 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:51.5028 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5028 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:51.5028 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5028 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:51.5028 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5028 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:51.5199 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5199 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:51.5199 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5199 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:51.5199 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5199 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:51.5199 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5199 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:51.5199 Info Filter Date Start:2024-10-19 19:25:51, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:51.5199 Info ----------sales_order_product::Query for CSV Done----------
+2024-11-18 19:25:51.5199 Info ---------Collection data sales_order_product---------------
+2024-11-18 19:25:53.0416 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-11-18 19:25:53.0416 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:53.0416 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0416 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:53.0416 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0416 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0497 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0497 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0497 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0497 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0497 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0497 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:53.0497 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:53.0653 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.0653 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-11-18 19:25:53.0653 Info ---------Collection data sales_order_invoice_product---------------
+2024-11-18 19:25:53.4949 Info ----------Generate temp table data----------
+2024-11-18 19:25:53.5063 Info ----------Generate temp table data done----------
+2024-11-18 19:25:53.7399 Info ----------sales_order_movement_product::Query for CSV----------
+2024-11-18 19:25:53.7399 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:53.7399 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7399 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:53.7399 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7399 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:53.7399 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7399 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:53.7399 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7543 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:53.7543 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7543 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:53.7543 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7543 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:53.7543 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7543 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:53.7543 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7712 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:53.7712 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7712 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:53.7712 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7712 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:53.7712 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7712 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:53.7842 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7842 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:53.7842 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7842 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:53.7842 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7842 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:53.7842 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.7842 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:53.7842 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.8002 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:53.8002 Info Filter Date Start:2024-10-19 19:25:53, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:53.8002 Info ----------sales_order_movement_product::Query for CSV Done----------
+2024-11-18 19:25:53.8002 Info ---------Collection data sales_order_movement_product---------------
+2024-11-18 19:25:55.2649 Info ----------purchase_order_credit_note_product::Query for CSV----------
+2024-11-18 19:25:55.2649 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:55.2649 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2708 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:55.2708 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2708 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:55.2708 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2708 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:55.2708 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2708 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:55.2878 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2878 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:55.2878 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2878 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:55.2878 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2878 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:55.2998 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2998 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:55.2998 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2998 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:55.2998 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2998 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:55.2998 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.2998 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:55.3168 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3168 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:55.3168 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3168 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:55.3168 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3168 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:55.3168 Info ----------purchase_order_product::Query for CSV----------
+2024-11-18 19:25:55.3168 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:55.3318 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3168 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3318 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:55.3318 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3318 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:55.3318 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3318 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:55.3318 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3318 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:55.3469 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3469 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:55.3469 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3469 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:55.3469 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3469 Info ----------purchase_order_credit_note_product::Query for CSV Done----------
+2024-11-18 19:25:55.3469 Info ---------Collection data purchase_order_credit_note_product---------------
+2024-11-18 19:25:55.3469 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:55.3638 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3638 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:55.3638 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3638 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:55.3638 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3638 Info ----------purchase_order_credit_note::Query for CSV----------
+2024-11-18 19:25:55.3638 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:55.3638 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3638 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:55.3638 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:55.3798 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:55.3798 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3638 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:55.3798 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:55.3798 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:55.3798 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info ----------purchase_order::Query for CSV----------
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3798 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.3938 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:55.4098 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4248 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:55.4248 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4248 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:55.4248 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4248 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:55.4248 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4248 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:55.4248 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4098 Info ----------purchase_order_product::Query for CSV Done----------
+2024-11-18 19:25:55.4248 Info ---------Collection data purchase_order_product---------------
+2024-11-18 19:25:55.3938 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4248 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:55.4248 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4438 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:55.4438 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4248 Info ----------purchase_order_credit_note::Query for CSV Done----------
+2024-11-18 19:25:55.4438 Info ---------Collection data purchase_order_credit_note---------------
+2024-11-18 19:25:55.4438 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:55.4438 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4438 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:55.4438 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4558 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:55.4558 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4558 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:55.4558 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4558 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:55.4558 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4558 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:55.4558 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4558 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:55.4558 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4558 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:55.4558 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4801 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:55.4801 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4801 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:55.4801 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4801 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:55.4870 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4870 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:55.4870 Info Filter Date Start:2024-10-19 19:25:55, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:55.4870 Info ----------purchase_order::Query for CSV Done----------
+2024-11-18 19:25:55.4870 Info ---------Collection data purchase_order---------------
+2024-11-18 19:25:57.7147 Info ----------invoice_credit_note::Query for CSV----------
+2024-11-18 19:25:57.7147 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:57.7147 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7147 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:57.7227 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7227 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:57.7227 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7227 Info ----------payment::Query for CSV----------
+2024-11-18 19:25:57.7227 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-11-18 19:25:57.7147 Info ----------invoice_payment::Query for CSV----------
+2024-11-18 19:25:57.7227 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:57.7227 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7227 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:57.7400 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7227 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:57.7400 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7400 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:57.7400 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7227 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:25:57.7400 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7400 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7400 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:57.7400 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:57.7540 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7540 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7840 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:57.7840 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:25:57.7840 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7840 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:25:57.7840 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7840 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:57.7840 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7840 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:25:57.7840 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8000 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:57.8000 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7690 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:57.8000 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:57.8000 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8000 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:57.8000 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7840 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:57.8440 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.7840 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:25:57.8470 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8230 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:57.8470 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8470 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:57.8470 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8230 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8470 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:57.8470 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8470 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:57.8470 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:57.8470 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8470 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:57.8440 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8470 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:57.8620 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:57.8785 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:57.8939 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:57.8939 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:57.8785 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:25:57.8939 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info ----------invoice_credit_note::Query for CSV Done----------
+2024-11-18 19:25:57.8939 Info ---------Collection data invoice_credit_note---------------
+2024-11-18 19:25:57.8939 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:57.8939 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:25:57.8939 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:57.9091 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:57.9091 Info ----------invoice_payment::Query for CSV Done----------
+2024-11-18 19:25:57.9091 Info ---------Collection data invoice_payment---------------
+2024-11-18 19:25:57.9091 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.8939 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:25:57.9091 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9091 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:57.9091 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9091 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:25:57.9091 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9091 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:57.9091 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9250 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:57.9250 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9250 Info ----------payment::Query for CSV Done----------
+2024-11-18 19:25:57.9250 Info ---------Collection data payment---------------
+2024-11-18 19:25:57.9091 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:25:57.9250 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9250 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:25:57.9250 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:25:57.9250 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-11-18 19:25:57.9250 Info ---------Collection data purchase_order_movement_product---------------
+2024-11-18 19:25:57.9470 Info ----------Generate temp table data----------
+2024-11-18 19:25:57.9610 Info ----------Generate temp table data done----------
+2024-11-18 19:26:43.8472 Info Collect data found 620
+2024-11-18 19:26:43.8472 Info Collect data done
+2024-11-18 19:26:43.8472 Info Converting so_9302_20241118192506.csv to csv...
+2024-11-18 19:26:43.8642 Info Convert so_9302_20241118192506.csv to csv done
+2024-11-18 19:26:43.8912 Info End Job BV1-TRANSACTION - sales_order JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 57 seconds
+2024-11-18 19:26:43.8912 Info =====================================================
+2024-11-18 19:26:43.8942 Info -----sales_order Done-----
+2024-11-18 19:27:07.2503 Info Collect data found 612
+2024-11-18 19:27:07.2503 Info Collect data done
+2024-11-18 19:27:07.2533 Info Converting so_invoice_9302_20241118192506.csv to csv...
+2024-11-18 19:27:07.2533 Info Convert so_invoice_9302_20241118192506.csv to csv done
+2024-11-18 19:27:07.2786 Info End Job BV1-TRANSACTION - sales_order_invoice JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 80 seconds
+2024-11-18 19:27:07.2786 Info =====================================================
+2024-11-18 19:28:04.9558 Info Collect data found 594
+2024-11-18 19:28:04.9558 Info Collect data done
+2024-11-18 19:28:04.9558 Info Converting payment_9302_20241118192506.csv to csv...
+2024-11-18 19:28:04.9865 Info Convert payment_9302_20241118192506.csv to csv done
+2024-11-18 19:28:05.0175 Info End Job BV1-TRANSACTION - payment JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 138 seconds
+2024-11-18 19:28:05.0195 Info =====================================================
+2024-11-18 19:28:15.0191 Info Collect data found 690
+2024-11-18 19:28:15.0191 Info Collect data done
+2024-11-18 19:28:15.0191 Info Converting so_product_9302_20241118192506.csv to csv...
+2024-11-18 19:28:15.0191 Info Convert so_product_9302_20241118192506.csv to csv done
+2024-11-18 19:28:15.0435 Info End Job BV1-TRANSACTION - sales_order_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 148 seconds
+2024-11-18 19:28:15.0435 Info =====================================================
+2024-11-18 19:28:15.0435 Info -----sales_order_product Done-----
+2024-11-18 19:28:15.0435 Info -----sales_order_invoice Done-----
+2024-11-18 19:28:16.4248 Info Collect data found 218
+2024-11-18 19:28:16.4248 Info Collect data done
+2024-11-18 19:28:16.4248 Info Converting po_product_9302_20241118192506.csv to csv...
+2024-11-18 19:28:16.4248 Info Convert po_product_9302_20241118192506.csv to csv done
+2024-11-18 19:28:16.4248 Info End Job BV1-TRANSACTION - purchase_order_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 149 seconds
+2024-11-18 19:28:16.4248 Info =====================================================
+2024-11-18 19:28:18.9388 Info Collect data not found
+2024-11-18 19:28:18.9406 Info Collect data done
+2024-11-18 19:28:18.9406 Info Converting so_movement_product_9302_20241118192506.csv to csv...
+2024-11-18 19:28:18.9406 Info Convert so_movement_product_9302_20241118192506.csv to csv done
+2024-11-18 19:28:18.9618 Info End Job BV1-TRANSACTION - sales_order_movement_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 152 seconds
+2024-11-18 19:28:18.9618 Info =====================================================
+2024-11-18 19:28:19.4836 Info Collect data found 4
+2024-11-18 19:28:19.4836 Info Collect data done
+2024-11-18 19:28:19.4875 Info Converting po_movement_product_9302_20241118192506.csv to csv...
+2024-11-18 19:28:19.4875 Info Convert po_movement_product_9302_20241118192506.csv to csv done
+2024-11-18 19:28:19.4875 Info End Job BV1-TRANSACTION - purchase_order_movement_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 152 seconds
+2024-11-18 19:28:19.4875 Info =====================================================
+2024-11-18 19:28:20.0185 Error BV1-TRANSACTION Error: <target>.credit_note_net_amount and <source>.credit_note_net_amount have conflicting properties: DataType property mismatch.
+2024-11-18 19:28:20.0185 Info End Job BV1-TRANSACTION - purchase_order_credit_note JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 153 seconds
+2024-11-18 19:28:20.0185 Info =====================================================
+2024-11-18 19:28:20.5235 Info Collect data found 218
+2024-11-18 19:28:20.5235 Info Collect data done
+2024-11-18 19:28:20.5235 Info Converting po_credit_note_product_9302_20241118192506.csv to csv...
+2024-11-18 19:28:20.5235 Info Convert po_credit_note_product_9302_20241118192506.csv to csv done
+2024-11-18 19:28:20.5375 Info End Job BV1-TRANSACTION - purchase_order_credit_note_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 153 seconds
+2024-11-18 19:28:20.5375 Info =====================================================
+2024-11-18 19:28:29.5813 Info Collect data found 682
+2024-11-18 19:28:29.5813 Info Collect data done
+2024-11-18 19:28:29.5813 Info Converting so_invoice_product_9302_20241118192506.csv to csv...
+2024-11-18 19:28:29.5813 Info Convert so_invoice_product_9302_20241118192506.csv to csv done
+2024-11-18 19:28:29.6055 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 162 seconds
+2024-11-18 19:28:29.6055 Info =====================================================
+2024-11-18 19:28:29.6055 Info -----sales_order_invoice_product Done-----
+2024-11-18 19:28:37.8165 Info Collect data found 425
+2024-11-18 19:28:37.8165 Info Collect data done
+2024-11-18 19:28:37.8165 Info Converting invoice_credit_note_9302_20241118192506.csv to csv...
+2024-11-18 19:28:37.8165 Info Convert invoice_credit_note_9302_20241118192506.csv to csv done
+2024-11-18 19:28:37.8524 Info End Job BV1-TRANSACTION - invoice_credit_note JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 170 seconds
+2024-11-18 19:28:37.8524 Info =====================================================
+2024-11-18 19:28:40.8298 Info Collect data found 561
+2024-11-18 19:28:40.8318 Info Collect data done
+2024-11-18 19:28:40.8318 Info Converting invoice_payment_9302_20241118192506.csv to csv...
+2024-11-18 19:28:40.8318 Info Convert invoice_payment_9302_20241118192506.csv to csv done
+2024-11-18 19:28:40.8468 Info End Job BV1-TRANSACTION - invoice_payment JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 173 seconds
+2024-11-18 19:28:40.8468 Info =====================================================
+2024-11-18 19:28:42.5819 Error BV1-TRANSACTION Error: <target>.purchase_order_net_amount and <source>.purchase_order_net_amount have conflicting properties: DataType property mismatch.
+2024-11-18 19:28:42.5819 Info End Job BV1-TRANSACTION - purchase_order JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 175 seconds
+2024-11-18 19:28:42.5819 Info =====================================================
+2024-11-18 19:28:46.8528 Info ----------purchase_order_movement::Query for CSV----------
+2024-11-18 19:28:46.8528 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:28:46.8528 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8528 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:28:46.8626 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8626 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:28:46.8626 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8626 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:28:46.8626 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8626 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:28:46.8818 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8818 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:28:46.8818 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8818 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:28:46.8818 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8818 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:28:46.8954 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8954 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:28:46.8954 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8954 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:28:46.8954 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8954 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:28:46.8954 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.8954 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:28:46.9123 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.9123 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:28:46.9123 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.9123 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:28:46.9123 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.9253 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:28:46.9253 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.9253 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:28:46.9253 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.9253 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:28:46.9253 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:46.9403 Info ----------purchase_order_movement::Query for CSV Done----------
+2024-11-18 19:28:46.9403 Info ---------Collection data purchase_order_movement---------------
+2024-11-18 19:28:47.2702 Info Collect data found 209
+2024-11-18 19:28:47.2702 Info Collect data done
+2024-11-18 19:28:47.2702 Info Converting po_movement_9302_20241118192506.csv to csv...
+2024-11-18 19:28:47.2702 Info Convert po_movement_9302_20241118192506.csv to csv done
+2024-11-18 19:28:47.2853 Info ----------INSERT INTO MOVEMENTLOG----------
+2024-11-18 19:28:47.2853 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:28:47.2853 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.2853 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:28:47.2853 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.2853 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:28:47.3023 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3023 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:28:47.3023 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3023 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:28:47.3023 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3186 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:28:47.3186 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3186 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:28:47.3186 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3186 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:28:47.3186 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3326 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:28:47.3326 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3326 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:28:47.3326 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3326 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:28:47.3326 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3326 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:28:47.3471 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3471 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:28:47.3471 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3471 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:28:47.3471 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3471 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:28:47.3471 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3625 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:28:47.3625 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3625 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:28:47.3625 Info Filter Date Start:2024-10-19 19:25:57, Filter Date End:2024-11-18 19:25:06
+2024-11-18 19:28:47.3625 Info ----------INSERT INTO MOVEMENTLOG DONE----------
+2024-11-18 19:28:54.9431 Info End Job BV1-TRANSACTION - purchase_order_movement JobId: 58dcbcbfb991486ea59fb87abc7d2e1b. Duration 187 seconds
+2024-11-18 19:28:54.9431 Info =====================================================
+2024-11-18 19:32:11.0873 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74 => invoice_credit_note
+2024-11-18 19:32:12.5602 Info ----------sales_order::Query for CSV----------
+2024-11-18 19:32:12.5692 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:12.5692 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.5692 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:12.5692 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.5692 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:12.5823 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.5823 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:12.5823 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.5823 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:12.5823 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6002 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:12.6002 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6002 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:12.6122 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6122 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:12.6122 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6122 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:12.6122 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6122 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:12.6122 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6292 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:12.6292 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6292 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:12.6292 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6292 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:12.6292 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6292 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:12.6292 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6443 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:12.6443 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6443 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:12.6443 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6443 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:12.6443 Info Filter Date Start:2024-10-19 19:32:12, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:12.6443 Info ----------sales_order::Query for CSV Done----------
+2024-11-18 19:32:12.6443 Info ---------Collection data sales_order---------------
+2024-11-18 19:32:14.2273 Info ----------sales_order_invoice::Query for CSV----------
+2024-11-18 19:32:14.2273 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:14.2273 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2448 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:14.2448 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2668 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:14.2688 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2688 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:14.2688 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.2848 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:14.2848 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:14.3011 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:14.3011 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:14.3011 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:14.3011 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:14.3011 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:14.3011 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3011 Info ----------sales_order_invoice::Query for CSV Done----------
+2024-11-18 19:32:14.3168 Info ---------Collection data sales_order_invoice---------------
+2024-11-18 19:32:14.3748 Info ----------sales_order_product::Query for CSV----------
+2024-11-18 19:32:14.3748 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:14.3748 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3778 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:14.3778 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:14.3948 Info Filter Date Start:2024-10-19 19:32:14, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:14.3948 Info ----------sales_order_product::Query for CSV Done----------
+2024-11-18 19:32:14.3948 Info ---------Collection data sales_order_product---------------
+2024-11-18 19:32:16.9141 Info ----------Generate temp table data----------
+2024-11-18 19:32:16.9278 Info ----------Generate temp table data done----------
+2024-11-18 19:32:17.2915 Info ----------sales_order_invoice_product::Query for CSV----------
+2024-11-18 19:32:17.2915 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:17.2995 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.2995 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:17.2995 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.2995 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:17.2995 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3177 Info ----------sales_order_movement_product::Query for CSV----------
+2024-11-18 19:32:17.3177 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:17.3177 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:17.3177 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3177 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:17.3326 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3326 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:17.3326 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3177 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3466 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:17.3466 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3466 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:17.3466 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3466 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:17.3466 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3326 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:17.3659 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3659 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:17.3659 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3659 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:17.3659 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3659 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:17.3659 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3659 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3659 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:17.3782 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3940 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3940 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3940 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3782 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3940 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3940 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.3940 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2024-11-18 19:32:17.3940 Info ---------Collection data sales_order_invoice_product---------------
+2024-11-18 19:32:17.3940 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:17.3940 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.4105 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:17.4105 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.4105 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:17.4105 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.4105 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:17.4105 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.4105 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:17.4105 Info Filter Date Start:2024-10-19 19:32:17, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:17.4105 Info ----------sales_order_movement_product::Query for CSV Done----------
+2024-11-18 19:32:17.4105 Info ---------Collection data sales_order_movement_product---------------
+2024-11-18 19:32:18.8102 Info ----------purchase_order::Query for CSV----------
+2024-11-18 19:32:18.8102 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:18.8155 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8102 Info ----------purchase_order_product::Query for CSV----------
+2024-11-18 19:32:18.8155 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:18.8155 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8155 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:18.8341 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8341 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:18.8341 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8341 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:18.8481 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8481 Info ----------purchase_order_credit_note_product::Query for CSV----------
+2024-11-18 19:32:18.8341 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:18.8102 Info ----------purchase_order_credit_note::Query for CSV----------
+2024-11-18 19:32:18.8481 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:18.8631 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8481 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8631 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:18.8631 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8481 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:18.8481 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:18.8781 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8631 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:18.8781 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8781 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:18.8947 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8781 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8781 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:18.8947 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8947 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:18.9124 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8947 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:18.9124 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9124 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:18.9264 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.8781 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:18.9264 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9264 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:18.9264 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9124 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:18.9264 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:18.9264 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9124 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:18.9404 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9264 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:18.9404 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9264 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:18.9404 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:18.9404 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:18.9404 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:18.9404 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9404 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:18.9563 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9563 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:18.9723 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9723 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:18.9874 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info ----------purchase_order_product::Query for CSV Done----------
+2024-11-18 19:32:18.9874 Info ---------Collection data purchase_order_product---------------
+2024-11-18 19:32:18.9874 Info ----------purchase_order::Query for CSV Done----------
+2024-11-18 19:32:18.9874 Info ---------Collection data purchase_order---------------
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:18.9874 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:19.0033 Info Filter Date Start:2024-10-19 19:32:18, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:19.0033 Info ----------purchase_order_credit_note_product::Query for CSV Done----------
+2024-11-18 19:32:19.0183 Info ---------Collection data purchase_order_credit_note_product---------------
+2024-11-18 19:32:19.0183 Info ----------purchase_order_credit_note::Query for CSV Done----------
+2024-11-18 19:32:19.0183 Info ---------Collection data purchase_order_credit_note---------------
+2024-11-18 19:32:20.4510 Info ----------purchase_order_movement_product::Query for CSV----------
+2024-11-18 19:32:20.4510 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:20.4590 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.4590 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:20.4590 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.4720 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:20.4720 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.4720 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:20.4720 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.4900 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:20.4900 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.4900 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:20.5030 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5030 Info ----------Generate temp table data----------
+2024-11-18 19:32:20.5030 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:20.5030 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5200 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:20.5200 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5200 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:20.5200 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5200 Info ----------Generate temp table data done----------
+2024-11-18 19:32:20.5200 Info ----------invoice_credit_note::Query for CSV----------
+2024-11-18 19:32:20.5350 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:20.5350 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5200 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:20.5350 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5350 Info ----------payment::Query for CSV----------
+2024-11-18 19:32:20.5532 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:20.5532 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5532 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:20.5532 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5532 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:20.5677 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5350 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:20.5532 Info ----------invoice_payment::Query for CSV----------
+2024-11-18 19:32:20.5677 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:20.5677 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5677 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5677 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:20.5677 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5677 Info Query from The database : SMSIndonesia_TEG_BV1 is processing
+2024-11-18 19:32:20.5824 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5824 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:20.5532 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:20.5824 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5824 Info Query from The database : SMSIndonesia_SRW_BV1 is processing
+2024-11-18 19:32:20.5677 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:20.5824 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5824 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5824 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5824 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:20.5984 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5984 Info Query from The database : SMSIndonesia_SRG_BV1 is processing
+2024-11-18 19:32:20.5984 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5984 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:20.5984 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5984 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:20.6159 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.5984 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:20.6159 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6159 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:20.6159 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6159 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:20.5984 Info Query from The database : SMSIndonesia_TEW_BV1 is processing
+2024-11-18 19:32:20.6303 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:20.6303 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6159 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:20.6303 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6303 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6303 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:20.6303 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6303 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6459 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:20.6303 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:20.6459 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6303 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:20.6459 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6459 Info Query from The database : SMSIndonesia_SBW_BV1 is processing
+2024-11-18 19:32:20.6459 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6459 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:20.6630 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6630 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:20.6630 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6459 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6459 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:20.6749 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6630 Info Query from The database : SMSIndonesia_BDW_BV1 is processing
+2024-11-18 19:32:20.6749 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6749 Info ----------purchase_order_movement_product::Query for CSV Done----------
+2024-11-18 19:32:20.6909 Info ---------Collection data purchase_order_movement_product---------------
+2024-11-18 19:32:20.6749 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:20.6749 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:20.6909 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6909 Info Query from The database : SMSIndonesia_PBW_BV1 is processing
+2024-11-18 19:32:20.7061 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6909 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7061 Info Query from The database : SMSIndonesia_MEW_BV1 is processing
+2024-11-18 19:32:20.7061 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.6909 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:20.7061 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7061 Info Query from The database : SMSIndonesia_DPW_BV1 is processing
+2024-11-18 19:32:20.7216 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7216 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:20.7216 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7216 Info Query from The database : SMSIndonesia_CBW_BV1 is processing
+2024-11-18 19:32:20.7061 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:20.7216 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:20.7216 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7216 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:20.7376 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7216 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7376 Info Query from The database : SMSIndonesia_TSW_BV1 is processing
+2024-11-18 19:32:20.7376 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7376 Info Query from The database : SMSIndonesia_JEW_BV1 is processing
+2024-11-18 19:32:20.7376 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7216 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7376 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:20.7533 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7376 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:20.7533 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7533 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:20.7533 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7533 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:20.7533 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7533 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:20.7690 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7533 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:20.7690 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7690 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:20.7690 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7376 Info Query from The database : SMSIndonesia_SUW_BV1 is processing
+2024-11-18 19:32:20.7690 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7690 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:20.7690 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7690 Info Query from The database : SMSIndonesia_DJW_BV1 is processing
+2024-11-18 19:32:20.7690 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7690 Info ----------invoice_credit_note::Query for CSV Done----------
+2024-11-18 19:32:20.7846 Info ---------Collection data invoice_credit_note---------------
+2024-11-18 19:32:20.7690 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:20.7846 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7690 Info Query from The database : SMSIndonesia_KBW_BV1 is processing
+2024-11-18 19:32:20.7846 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7846 Info Query from The database : SMSIndonesia_SUB_PRD is processing
+2024-11-18 19:32:20.7846 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7846 Info ----------payment::Query for CSV Done----------
+2024-11-18 19:32:20.7846 Info ---------Collection data payment---------------
+2024-11-18 19:32:20.7846 Info Query from The database : SMSIndonesia_KOE_PRD is processing
+2024-11-18 19:32:20.7846 Info Filter Date Start:2024-10-19 19:32:20, Filter Date End:2024-11-18 19:32:01
+2024-11-18 19:32:20.7846 Info ----------invoice_payment::Query for CSV Done----------
+2024-11-18 19:32:20.7846 Info ---------Collection data invoice_payment---------------
+2024-11-18 19:33:07.9034 Info Collect data found 620
+2024-11-18 19:33:07.9034 Info Collect data done
+2024-11-18 19:33:07.9105 Info Converting so_9302_20241118193201.csv to csv...
+2024-11-18 19:33:07.9497 Info Convert so_9302_20241118193201.csv to csv done
+2024-11-18 19:33:07.9841 Info End Job BV1-TRANSACTION - sales_order JobId: 88a9b6e50ba34d5fa7294d3a40ddfd74. Duration 57 seconds
+2024-11-18 19:33:07.9841 Info =====================================================
+2024-11-18 20:48:25.7929 Info Starting Job BV1-TRANSACTION - invoice_credit_note JobId: b2ce716a37f74ddf929684538c754e80 => invoice_credit_note

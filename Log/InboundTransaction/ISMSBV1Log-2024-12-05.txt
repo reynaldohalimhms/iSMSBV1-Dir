@@ -1,0 +1,32 @@
+2024-12-05 18:09:37.8926 Info ------Start Job------
+2024-12-05 18:09:39.8323 Info extract file:transaction_1450_20241205145548.zip
+2024-12-05 18:09:39.9299 Info ----------------------READ FILE ZIP transaction_1450_20241205145548.zip---------------------
+2024-12-05 18:09:47.8185 Info 1. insert csv sales order:MEW
+2024-12-05 18:09:47.8266 Info 1. insert csv sales order :MEW done. total data 0
+2024-12-05 18:09:47.8266 Info 2. insert csv sales order product:MEW
+2024-12-05 18:09:47.8266 Info 2. insert csv sales order product MEW done. total data 0
+2024-12-05 18:09:47.8266 Info 3. insert csv sales order movement :MEW
+2024-12-05 18:09:47.8266 Info 3. insert csv sales order movement :MEW done. total data 0
+2024-12-05 18:09:47.8266 Info 4. insert csv sales order movement product:MEW
+2024-12-05 18:09:47.8266 Info 4. insert csv sales order movement product :MEW done. total data 0
+2024-12-05 18:09:47.8348 Info 5. insert csv sales order invoice :MEW
+2024-12-05 18:09:47.8348 Info 5. insert csv sales order invoice :MEW done. total data 0
+2024-12-05 18:09:47.8348 Info 6. insert csv sales order invoice product :MEW
+2024-12-05 18:09:47.8348 Info 6. insert csv sales order invoice product :MEW done. total data 0
+2024-12-05 18:09:47.8348 Info 7. insert csv payment :MEW
+2024-12-05 18:09:48.7618 Info 7. insert csv payment :MEW done. total data 1
+2024-12-05 18:09:48.7618 Info 8. insert csv invoice payment :MEW
+2024-12-05 18:09:48.7618 Info 8. insert csv invoice payment :MEW done. total data 0
+2024-12-05 18:09:48.7618 Info 9. insert csv invoice credit note: MEW
+2024-12-05 18:09:48.7618 Info 9. insert csv invoice credit note MEW done. total data 0
+2024-12-05 18:09:48.7618 Info 10. insert csv purchase order:MEW
+2024-12-05 18:09:48.7618 Info 10. insert csv purchase order MEW done. total data 0
+2024-12-05 18:09:48.7618 Info 11. insert csv purchase order product:MEW
+2024-12-05 18:09:48.7618 Info 11. insert csv purchase order product MEW done. total data 0
+2024-12-05 18:09:48.7618 Info 12. insert csv purchase order movement:MEW
+2024-12-05 18:09:48.7618 Info 12. insert csv purchase order movement MEW done. total data 0
+2024-12-05 18:09:48.7618 Info 13. insert csv purchase order credit note:MEW
+2024-12-05 18:09:48.7618 Info 13. insert csv purchase order credit note MEW done. total data 0
+2024-12-05 18:09:48.7618 Info 14. insert csv purchase order credit note product:MEW
+2024-12-05 18:09:48.7723 Info 14. insert csv purchase order credit note product MEW done. total data 0
+2024-12-05 18:17:50.8848 Info mew:Execute job success!

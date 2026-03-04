@@ -1,0 +1,22 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+select
+	rtrim(pricecategorytypecode) as price_category_type_code,
+	rtrim(pricecategorytypedescription) as price_category_type_description,
+	CASE 
+		WHEN pricecategorytypevisibilityto IS NULL OR pricecategorytypevisibilityto >= GETDATE() THEN 'A'
+		ELSE 'I'
+	END	price_category_type_status,
+	CONVERT(VARCHAR,pricecategorytypemoddate,120) as updated_at
+from
+	pricecategorytype WITH (NOLOCK)
+where
+	(pricecategorytypemoddate > @startjob AND (@endjob IS NULL OR pricecategorytypemoddate <= @endjob)) AND
+	PriceCategoryTypeCode not like '%AFF%'
+order by
+	pricecategorytypemoddate desc

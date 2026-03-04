@@ -1,0 +1,208 @@
+2025-07-02 14:47:21.4766 Info -------------------------------------Running parallel job for data transaction b9ed511eb1fc4992a61f777dac9fc9bc-------------------------------------
+2025-07-02 14:49:39.4734 Info task sales_order
+2025-07-02 14:55:17.3278 Info -------------------------------------Running parallel job for data transaction 98278e1c1c94486b9c77567fea23b23d-------------------------------------
+2025-07-02 14:55:24.6573 Info task sales_order
+2025-07-02 14:55:54.7271 Info task sales_order Done
+2025-07-02 14:55:54.7271 Info task sales_order_product
+2025-07-02 14:56:41.1079 Info -------------------------------------Running parallel job for data transaction 4115c5717f72476c9124eb41a5cc7439-------------------------------------
+2025-07-02 14:56:50.1268 Info task sales_order
+2025-07-02 14:57:02.5432 Info task sales_order Done
+2025-07-02 14:57:02.5432 Info task sales_order_product
+2025-07-02 14:58:34.6303 Info task sales_order_product Done
+2025-07-02 14:58:34.6373 Info task sales_order_invoice
+2025-07-02 14:58:44.4823 Info task sales_order_invoice Done
+2025-07-02 14:58:44.4823 Info task sales_order_invoice_product
+2025-07-02 14:58:56.1425 Info task sales_order_invoice_product Done
+2025-07-02 14:58:56.1425 Info task sales_order_movement
+2025-07-02 14:58:59.2455 Info task sales_order_movement Done
+2025-07-02 14:58:59.2455 Info task sales_order_movement_product
+2025-07-02 14:59:00.3223 Info task sales_order_movement_product Done
+2025-07-02 14:59:00.3223 Info task purchase_order
+2025-07-02 14:59:07.5708 Info task purchase_order Done
+2025-07-02 14:59:07.5708 Info task purchase_order_product
+2025-07-02 14:59:09.1845 Info task purchase_order_product Done
+2025-07-02 14:59:09.1845 Info task purchase_order_credit_note
+2025-07-02 14:59:10.5144 Info task purchase_order_credit_note Done
+2025-07-02 14:59:10.5144 Info task purchase_order_credit_note_product
+2025-07-02 14:59:11.8670 Info task purchase_order_credit_note_product Done
+2025-07-02 14:59:11.8670 Info task purchase_order_movement
+2025-07-02 14:59:12.8480 Info task purchase_order_movement Done
+2025-07-02 14:59:12.8547 Info task purchase_order_movement_product
+2025-07-02 14:59:13.9309 Info task purchase_order_movement_product Done
+2025-07-02 14:59:13.9309 Info task payment
+2025-07-02 14:59:20.0017 Info task payment Done
+2025-07-02 14:59:20.0017 Info task invoice_payment
+2025-07-02 15:00:27.4157 Info task invoice_payment Done
+2025-07-02 15:00:27.4157 Info task invoice_credit_note
+2025-07-02 15:00:37.6338 Info task invoice_credit_note Done
+2025-07-02 15:01:45.9984 Info Is Upload S3: True
+2025-07-02 15:02:14.3725 Info Upload to S3 started
+2025-07-02 15:02:29.5238 Error Error Upload to S3 src-export-misi-qa transaction_10895_20250702145640.zip: User: arn:aws:iam::905418148926:user/dev-pmi-microservice-access is not authorized to perform: s3:PutObject on resource: "arn:aws:s3:::src-export-misi-qa/next_gen/bv1/inbound/hms/transaction/transaction_10895_20250702145640.zip" because no identity-based policy allows the s3:PutObject action.
+2025-07-02 15:02:30.3377 Info ✅ Process Upload transaction_10895_20250702145640.zip to S3 Success
+2025-07-02 15:02:33.7901 Error Error Upload to S3 src-export-misi-qa transaction_10895_20250702145640.zip: User: arn:aws:iam::905418148926:user/dev-pmi-microservice-access is not authorized to perform: s3:PutObject on resource: "arn:aws:s3:::src-export-misi-qa/next_gen/bv1/inbound/hms_backup/transaction/transaction_10895_20250702145640.zip" because no identity-based policy allows the s3:PutObject action.
+2025-07-02 15:02:34.5491 Info ✅ Process Upload transaction_10895_20250702145640.zip to S3 Success
+2025-07-02 15:02:38.9482 Info Upload to S3 Completed
+2025-07-02 15:06:19.5753 Info -------------------------------------Running parallel job for data transaction 70af9a786a2b48dcb2aad171a56d5af2-------------------------------------
+2025-07-02 15:06:36.5765 Info task sales_order
+2025-07-02 15:06:45.7897 Info task sales_order Done
+2025-07-02 15:06:45.7897 Info task sales_order_product
+2025-07-02 15:06:50.5675 Info task sales_order_product Done
+2025-07-02 15:06:50.5718 Info task sales_order_invoice
+2025-07-02 15:06:53.1651 Info task sales_order_invoice Done
+2025-07-02 15:06:53.1651 Info task sales_order_invoice_product
+2025-07-02 15:06:55.7468 Info task sales_order_invoice_product Done
+2025-07-02 15:06:55.7468 Info task sales_order_movement
+2025-07-02 15:06:58.7761 Info task sales_order_movement Done
+2025-07-02 15:06:58.7761 Info task sales_order_movement_product
+2025-07-02 15:06:59.9940 Info task sales_order_movement_product Done
+2025-07-02 15:06:59.9940 Info task purchase_order
+2025-07-02 15:07:07.0744 Info task purchase_order Done
+2025-07-02 15:07:07.0744 Info task purchase_order_product
+2025-07-02 15:07:08.5571 Info task purchase_order_product Done
+2025-07-02 15:07:08.5571 Info task purchase_order_credit_note
+2025-07-02 15:07:09.8034 Info task purchase_order_credit_note Done
+2025-07-02 15:07:09.8034 Info task purchase_order_credit_note_product
+2025-07-02 15:07:11.1372 Info task purchase_order_credit_note_product Done
+2025-07-02 15:07:11.1372 Info task purchase_order_movement
+2025-07-02 15:07:12.1023 Info task purchase_order_movement Done
+2025-07-02 15:07:12.1023 Info task purchase_order_movement_product
+2025-07-02 15:07:13.5102 Info task purchase_order_movement_product Done
+2025-07-02 15:07:13.5259 Info task payment
+2025-07-02 15:07:18.8973 Info task payment Done
+2025-07-02 15:07:18.8973 Info task invoice_payment
+2025-07-02 15:07:51.8905 Info task invoice_payment Done
+2025-07-02 15:07:51.8905 Info task invoice_credit_note
+2025-07-02 15:07:57.6205 Info task invoice_credit_note Done
+2025-07-02 15:08:03.5079 Info Is Upload S3: True
+2025-07-02 15:08:03.5123 Info Upload to S3 started
+2025-07-02 15:08:06.6641 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10895_20250702150617.zip Success.
+2025-07-02 15:08:06.6641 Info ✅ Process Upload transaction_10895_20250702150617.zip to S3 Success
+2025-07-02 15:08:06.8146 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10895_20250702150617.zip Success.
+2025-07-02 15:08:06.8146 Info ✅ Process Upload transaction_10895_20250702150617.zip to S3 Success
+2025-07-02 15:08:06.8146 Info Upload to S3 Completed
+2025-07-02 15:08:43.1309 Error Bulk insert error iSMSBV1_PickupProductDataLog: The given ColumnMapping does not match up with any column in the source or destination.
+2025-07-02 15:27:47.7432 Info -------------------------------------Running parallel job for data transaction e0ac76754a324d45a98216c32d59875a-------------------------------------
+2025-07-02 15:27:54.4586 Info task sales_order
+2025-07-02 15:28:01.5803 Info task sales_order Done
+2025-07-02 15:28:01.5803 Info task sales_order_product
+2025-07-02 15:28:05.8384 Info task sales_order_product Done
+2025-07-02 15:28:05.8384 Info task sales_order_invoice
+2025-07-02 15:28:08.5097 Info task sales_order_invoice Done
+2025-07-02 15:28:08.5298 Info task sales_order_invoice_product
+2025-07-02 15:28:11.1867 Info task sales_order_invoice_product Done
+2025-07-02 15:28:11.2012 Info task sales_order_movement
+2025-07-02 15:28:14.2499 Info task sales_order_movement Done
+2025-07-02 15:28:14.2665 Info task sales_order_movement_product
+2025-07-02 15:28:15.3156 Info task sales_order_movement_product Done
+2025-07-02 15:28:15.3156 Info task purchase_order
+2025-07-02 15:28:21.8527 Info task purchase_order Done
+2025-07-02 15:28:21.8527 Info task purchase_order_product
+2025-07-02 15:28:23.3705 Info task purchase_order_product Done
+2025-07-02 15:28:23.3705 Info task purchase_order_credit_note
+2025-07-02 15:28:24.6519 Info task purchase_order_credit_note Done
+2025-07-02 15:28:24.6519 Info task purchase_order_credit_note_product
+2025-07-02 15:28:25.9779 Info task purchase_order_credit_note_product Done
+2025-07-02 15:28:25.9779 Info task purchase_order_movement
+2025-07-02 15:28:26.9313 Info task purchase_order_movement Done
+2025-07-02 15:28:26.9313 Info task purchase_order_movement_product
+2025-07-02 15:28:27.9944 Info task purchase_order_movement_product Done
+2025-07-02 15:28:27.9944 Info task payment
+2025-07-02 15:28:33.9990 Info task payment Done
+2025-07-02 15:28:33.9990 Info task invoice_payment
+2025-07-02 15:29:09.6713 Info task invoice_payment Done
+2025-07-02 15:29:09.6809 Info task invoice_credit_note
+2025-07-02 15:29:15.5475 Info task invoice_credit_note Done
+2025-07-02 15:29:28.6139 Info Is Upload S3: True
+2025-07-02 15:29:28.6280 Info Upload to S3 started
+2025-07-02 15:29:32.0503 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10895_20250702152746.zip Success.
+2025-07-02 15:29:32.0503 Info ✅ Process Upload transaction_10895_20250702152746.zip to S3 Success
+2025-07-02 15:29:32.2230 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10895_20250702152746.zip Success.
+2025-07-02 15:29:32.2230 Info ✅ Process Upload transaction_10895_20250702152746.zip to S3 Success
+2025-07-02 15:29:32.2230 Info Upload to S3 Completed
+2025-07-02 15:32:46.9101 Info -------------------------------------Running parallel job for data transaction 15a6ba75f3574aea890c26cf8b3e5561-------------------------------------
+2025-07-02 15:32:59.5862 Info task sales_order
+2025-07-02 15:33:07.7016 Info task sales_order Done
+2025-07-02 15:33:07.7016 Info task sales_order_product
+2025-07-02 15:33:12.2975 Info task sales_order_product Done
+2025-07-02 15:33:12.3081 Info task sales_order_invoice
+2025-07-02 15:33:15.0261 Info task sales_order_invoice Done
+2025-07-02 15:33:15.0419 Info task sales_order_invoice_product
+2025-07-02 15:33:17.7432 Info task sales_order_invoice_product Done
+2025-07-02 15:33:17.7589 Info task sales_order_movement
+2025-07-02 15:33:20.9976 Info task sales_order_movement Done
+2025-07-02 15:33:20.9976 Info task sales_order_movement_product
+2025-07-02 15:33:22.1100 Info task sales_order_movement_product Done
+2025-07-02 15:33:22.1223 Info task purchase_order
+2025-07-02 15:33:30.0415 Info task purchase_order Done
+2025-07-02 15:33:30.0415 Info task purchase_order_product
+2025-07-02 15:33:31.5751 Info task purchase_order_product Done
+2025-07-02 15:33:31.5907 Info task purchase_order_credit_note
+2025-07-02 15:33:32.9741 Info task purchase_order_credit_note Done
+2025-07-02 15:33:32.9851 Info task purchase_order_credit_note_product
+2025-07-02 15:33:34.3687 Info task purchase_order_credit_note_product Done
+2025-07-02 15:33:34.3843 Info task purchase_order_movement
+2025-07-02 15:33:35.6038 Info task purchase_order_movement Done
+2025-07-02 15:33:35.6038 Info task purchase_order_movement_product
+2025-07-02 15:33:36.8557 Info task purchase_order_movement_product Done
+2025-07-02 15:33:36.8705 Info task payment
+2025-07-02 15:33:43.0295 Info task payment Done
+2025-07-02 15:33:43.0295 Info task invoice_payment
+2025-07-02 15:34:39.2454 Info task invoice_payment Done
+2025-07-02 15:34:39.2454 Info task invoice_credit_note
+2025-07-02 15:34:48.0592 Info task invoice_credit_note Done
+2025-07-02 15:37:29.5520 Info Is Upload S3: True
+2025-07-02 15:37:29.5558 Info Upload to S3 started
+2025-07-02 15:39:02.2386 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10895_20250702153245.zip Success.
+2025-07-02 15:39:02.2386 Info ✅ Process Upload transaction_10895_20250702153245.zip to S3 Success
+2025-07-02 15:39:02.4059 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10895_20250702153245.zip Success.
+2025-07-02 15:39:02.4059 Info ✅ Process Upload transaction_10895_20250702153245.zip to S3 Success
+2025-07-02 15:39:02.4059 Info Upload to S3 Completed
+2025-07-02 15:58:32.9219 Info delete temp file csv invoice_credit_note_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv invoice_payment_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv payment_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv po_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv po_credit_note_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv po_credit_note_product_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv po_movement_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv po_movement_product_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv po_product_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv so_10895_20250702153245.csv
+2025-07-02 15:58:32.9219 Info delete temp file csv so_invoice_10895_20250702153245.csv
+2025-07-02 15:58:32.9412 Info delete temp file csv so_invoice_product_10895_20250702153245.csv
+2025-07-02 15:58:32.9412 Info delete temp file csv so_movement_10895_20250702153245.csv
+2025-07-02 15:58:32.9412 Info delete temp file csv so_movement_product_10895_20250702153245.csv
+2025-07-02 15:58:32.9472 Info delete temp file csv so_product_10895_20250702153245.csv
+2025-07-02 15:58:32.9472 Info delete temp file csv transaction_10895_20250702153245.zip
+2025-07-02 15:58:32.9472 Info exec so_10895_20250702153245.csv in 8.0396905 seconds
+2025-07-02 15:58:32.9472 Info exec so_product_10895_20250702153245.csv in 4.5736197 seconds
+2025-07-02 15:58:32.9472 Info exec so_invoice_10895_20250702153245.csv in 2.7089738 seconds
+2025-07-02 15:58:32.9472 Info exec so_invoice_product_10895_20250702153245.csv in 2.6964527 seconds
+2025-07-02 15:58:32.9472 Info exec so_movement_10895_20250702153245.csv in 3.2181233 seconds
+2025-07-02 15:58:32.9472 Info exec so_movement_product_10895_20250702153245.csv in 1.0825322 seconds
+2025-07-02 15:58:32.9472 Info exec po_10895_20250702153245.csv in 7.8925011 seconds
+2025-07-02 15:58:32.9472 Info exec po_product_10895_20250702153245.csv in 1.488094 seconds
+2025-07-02 15:58:32.9472 Info exec po_credit_note_10895_20250702153245.csv in 1.3421899 seconds
+2025-07-02 15:58:32.9472 Info exec po_credit_note_product_10895_20250702153245.csv in 1.3449983 seconds
+2025-07-02 15:58:32.9472 Info exec po_movement_10895_20250702153245.csv in 1.1732098 seconds
+2025-07-02 15:58:32.9472 Info exec po_movement_product_10895_20250702153245.csv in 1.2143737 seconds
+2025-07-02 15:58:32.9472 Info exec payment_10895_20250702153245.csv in 6.1200315 seconds
+2025-07-02 15:58:32.9472 Info exec invoice_payment_10895_20250702153245.csv in 56.1563603 seconds
+2025-07-02 15:58:32.9472 Info exec invoice_credit_note_10895_20250702153245.csv in 8.7800311 seconds
+2025-07-02 15:58:32.9472 Info exec transaction_10895_20250702153245.zip in 1545.9922687 seconds
+2025-07-02 15:58:38.1452 Info job data transaction. data found
+2025-07-02 15:58:38.1452 Info sales_order total data : 175
+2025-07-02 15:58:38.1452 Info sales_order_product total data : 227
+2025-07-02 15:58:38.1452 Info sales_order_invoice total data : 151
+2025-07-02 15:58:38.1452 Info sales_order_invoice_product total data : 194
+2025-07-02 15:58:38.1452 Info sales_order_movement total data : 134
+2025-07-02 15:58:38.1452 Info sales_order_movement_product total data : 159
+2025-07-02 15:58:38.1583 Info purchase_order total data : 198
+2025-07-02 15:58:38.1583 Info purchase_order_product total data : 242
+2025-07-02 15:58:38.1583 Info purchase_order_credit_note total data : 147
+2025-07-02 15:58:38.1583 Info purchase_order_credit_note_product total data : 173
+2025-07-02 15:58:38.1583 Info purchase_order_movement total data : 129
+2025-07-02 15:58:38.1583 Info purchase_order_movement_product total data : 152
+2025-07-02 15:58:38.1583 Info payment total data : 147
+2025-07-02 15:58:38.1583 Info invoice_payment total data : 78
+2025-07-02 15:58:38.1583 Info invoice_credit_note total data : 60
+2025-07-02 15:58:38.1583 Info -------------------------------------Running parallel job for data transaction 15a6ba75f3574aea890c26cf8b3e5561 done. total duration 1551 seconds-------------------------------------

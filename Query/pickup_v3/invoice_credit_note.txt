@@ -1,0 +1,81 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all creditnote base on filter job
+------------------------------------------------------------
+SELECT DISTINCT CreditNoteId
+INTO #ChangedDataFilter
+FROM CreditNote c WITH (NOLOCK)
+WHERE c.CreditNoteModDate > @startjob AND c.CreditNoteModDate <= @endjob;
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('creditnoteinvoice','creditnote') and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+        i.InvoiceCode                                   AS invoice_code,
+        cn.CreditNoteCode                               AS credit_note_code,
+        CreditNoteInvoice.CreditNoteInvoiceAmountDocCur AS allocated_amount,
+        CreditNoteInvoice.CreditNoteInvoiceModDate      AS updated_at,
+        so.SalesOrderCode		                        AS sales_order_code,
+        po.PurchaseOrderCode							AS purchase_order_code
+    FROM #ChangedDataFilter d
+    JOIN dbo.CreditNote cn  WITH (NOLOCK) ON d.CreditNoteId = cn.CreditNoteId
+    JOIN CreditNoteInvoice 	WITH (NOLOCK) ON cn.CreditNoteId = CreditNoteInvoice.CreditNoteInvoice_CreditNoteId
+	JOIN Invoice i 			WITH (NOLOCK) ON i.InvoiceId = CreditNoteInvoice.CreditNoteInvoice_InvoiceId
+	JOIN PurchaseOrder po 	WITH (NOLOCK) ON po.PurchaseOrderId = cn.CreditNote_PurchaseOrderId
+	JOIN SalesOrder so 		WITH (NOLOCK) ON so.SalesOrderId = i.Invoice_SalesOrderId
+    WHERE
+        LEFT(cn.CreditNoteLegalNumber,1) in ('B','C','O') AND 
+        ((po.PurchaseOrderStatus = 'E' AND cn.CreditNoteStatus = 'I') OR (po.PurchaseOrderStatus = 'X' AND cn.CreditNoteStatus = 'X') OR (po.PurchaseOrderStatus = 'C'))
+)
+select 
+RTRIM(b.invoice_code) invoice_code,
+RTRIM(b.credit_note_code) credit_note_code,
+b.allocated_amount,
+CONVERT(VARCHAR, b.updated_at, 120) updated_at 
+from Base b
+left join #LogAgg ilog on ilog.transaction_code = b.credit_note_code
+where ilog.transaction_code IS NULL
+OR (NOT EXISTS ( 
+	SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK) 
+	WHERE last_updated_at between @startjob_log and @endjob_log 
+	and log.transaction_code = b.sales_order_code OR log.transaction_code = b.purchase_order_code OR log.transaction_code = b.invoice_code OR log.transaction_code = b.credit_note_code
+	and log.transaction_type IN ('creditnoteinvoice', 'creditnote')	
+)
+OR ilog.last_updated_at < b.updated_at
+)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK)
+	WHERE log.transaction_code = b.purchase_order_code AND log.transaction_type IN ('purchaseorder')	
+)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK)
+	WHERE log.transaction_code = b.sales_order_code AND log.transaction_type IN ('salesorder')	
+)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK)
+	WHERE log.transaction_code = b.invoice_code AND log.transaction_type IN ('invoice')	
+)

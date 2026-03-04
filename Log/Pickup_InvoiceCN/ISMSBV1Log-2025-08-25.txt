@@ -1,0 +1,70 @@
+2025-08-25 15:45:49.6245 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 6d72390a1a2a42bc999eabd90a1d6670 => pickup_invoice_credit_note
+2025-08-25 15:45:50.8132 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 15:45:50.8132 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:44:48
+2025-08-25 15:45:50.8132 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 15:45:50.8224 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 15:45:52.4350 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 15:45:52.4350 Info Converting invoice_credit_note_2_20250825154447.csv to csv...
+2025-08-25 15:45:52.4350 Info Convert invoice_credit_note_2_20250825154447.csv to csv done
+2025-08-25 15:45:52.4521 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 6d72390a1a2a42bc999eabd90a1d6670. Duration 2 seconds
+2025-08-25 15:45:52.4521 Info =====================================================
+2025-08-25 15:49:59.3496 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 242108dbd7c24c6c8d8bfcf7d7d23d8d => pickup_invoice_credit_note
+2025-08-25 15:50:00.2181 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 15:50:00.2181 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:49:05
+2025-08-25 15:50:00.2181 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 15:50:00.2181 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 15:50:02.0307 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 15:50:02.0307 Info Converting invoice_credit_note_2_20250825154905.csv to csv...
+2025-08-25 15:50:02.0307 Info Convert invoice_credit_note_2_20250825154905.csv to csv done
+2025-08-25 15:50:02.0462 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 242108dbd7c24c6c8d8bfcf7d7d23d8d. Duration 2 seconds
+2025-08-25 15:50:02.0462 Info =====================================================
+2025-08-25 15:53:18.4192 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 7dd8011c127646418a17b3169f1b366f => pickup_invoice_credit_note
+2025-08-25 15:53:19.0137 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 15:53:19.0137 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:52:24
+2025-08-25 15:53:19.0137 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 15:53:19.0291 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 15:53:20.5387 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 15:53:20.5387 Info Converting invoice_credit_note_2_20250825155224.csv to csv...
+2025-08-25 15:53:20.5483 Info Convert invoice_credit_note_2_20250825155224.csv to csv done
+2025-08-25 15:53:20.5483 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 7dd8011c127646418a17b3169f1b366f. Duration 2 seconds
+2025-08-25 15:53:20.5483 Info =====================================================
+2025-08-25 16:00:28.0969 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: a6b575ed5a1b4ba8946971cf61170767 => pickup_invoice_credit_note
+2025-08-25 16:00:28.7044 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 16:00:28.7156 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 15:59:30
+2025-08-25 16:00:28.7156 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 16:00:28.7156 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 16:00:30.1630 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 16:00:30.1709 Info Converting invoice_credit_note_2_20250825155929.csv to csv...
+2025-08-25 16:00:30.1709 Info Convert invoice_credit_note_2_20250825155929.csv to csv done
+2025-08-25 16:00:30.1855 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: a6b575ed5a1b4ba8946971cf61170767. Duration 2 seconds
+2025-08-25 16:00:30.1855 Info =====================================================
+2025-08-25 16:08:00.9791 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: c2e3eb77ae364c9487230ea3672dac64 => pickup_invoice_credit_note
+2025-08-25 16:08:01.5994 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 16:08:01.5994 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:07:21
+2025-08-25 16:08:01.6150 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 16:08:01.6150 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 16:08:02.1982 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 16:08:02.1982 Info Converting invoice_credit_note_2_20250825160721.csv to csv...
+2025-08-25 16:08:02.1982 Info Convert invoice_credit_note_2_20250825160721.csv to csv done
+2025-08-25 16:08:02.2142 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: c2e3eb77ae364c9487230ea3672dac64. Duration 1 seconds
+2025-08-25 16:08:02.2142 Info =====================================================
+2025-08-25 16:16:50.7453 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: c9545c6f5a794bd78c6a07179ff54482 => pickup_invoice_credit_note
+2025-08-25 16:16:51.4663 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 16:16:51.4663 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:16:03
+2025-08-25 16:16:51.4663 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 16:16:51.4663 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 16:16:52.0422 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 16:16:52.0422 Info Converting invoice_credit_note_2_20250825161603.csv to csv...
+2025-08-25 16:16:52.0422 Info Convert invoice_credit_note_2_20250825161603.csv to csv done
+2025-08-25 16:16:52.0666 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: c9545c6f5a794bd78c6a07179ff54482. Duration 1 seconds
+2025-08-25 16:16:52.0666 Info =====================================================
+2025-08-25 16:19:09.0323 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 26d8b2feda47489f929d89cb5b1d3ba5 => pickup_invoice_credit_note
+2025-08-25 16:19:09.7720 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-08-25 16:19:09.7720 Info Query from The database : SMSIndonesia_SUB_QAS is processing. Filter Date Start:2025-08-25 15:30:01, Filter Date End:2025-08-25 16:18:23
+2025-08-25 16:19:09.7791 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-08-25 16:19:09.7791 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-08-25 16:19:10.3812 Info Collect data found pickup_invoice_credit_note 2
+2025-08-25 16:19:10.3864 Info Converting invoice_credit_note_2_20250825161823.csv to csv...
+2025-08-25 16:19:10.3864 Info Convert invoice_credit_note_2_20250825161823.csv to csv done
+2025-08-25 16:19:10.3864 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 26d8b2feda47489f929d89cb5b1d3ba5. Duration 1 seconds
+2025-08-25 16:19:10.4045 Info =====================================================

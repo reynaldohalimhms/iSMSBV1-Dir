@@ -1,0 +1,38 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT 
+RTRIM(so.SalesOrderCode) AS sales_order_code, 
+rtrim(Movement.MovementCode) as movement_code, 
+RTRIM(Product.ProductCode) AS product_code, 
+RTRIM(MovementProduct.MovementProductQuantity) AS movement_quantity,
+CONVERT(VARCHAR,MovementProduct.MovementProductModDate ,120) as updated_at
+FROM  MovementProduct WITH (nolock) INNER JOIN
+  ProductConversionRule WITH (NOLOCK) ON MovementProduct.MovementProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId INNER JOIN
+  Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId INNER JOIN
+  MovementProductList WITH (NOLOCK) ON MovementProduct.MovementProduct_MovementProductListId = MovementProductList.MovementProductListId INNER JOIN
+  MovementEndPoint WITH (NOLOCK) ON MovementProductList.MovementProductListId = MovementEndPoint.MovementEndPoint_MovementProductListId INNER JOIN
+  Movement WITH (NOLOCK) ON MovementEndPoint.MovementEndPointId = Movement.MovementFrom_MovementEndPointId INNER JOIN
+  SalesOrder so WITH (NOLOCK) ON Movement.Movement_SalesOrderId = so.SalesOrderId 
+  INNER JOIN [HMSSQLISMS01PRD.ID.PMI].ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp ismlj WITH (NOLOCK) on ismlj.movement_code = Movement.MovementCode  
+  INNER JOIN ProductManufacturer pm WITH (NOLOCK) ON Product.Product_ProductManufacturerId = pm.ProductManufacturerId
+WHERE
+--  (
+--  (RTRIM(so.SalesOrderStatus) in ('E', 'S') AND RTRIM(Movement.MovementStatus) in ('E','X')) OR
+--  (RTRIM(so.SalesOrderStatus) = 'X' AND RTRIM(Movement.MovementStatus) in ('R','X')) 
+--  )
+  ISNULL(ismlj.plant_code,'') <> ''
+  AND(ISNULL(ismlj.sales_order_code,'') <> '' 
+  AND ISNULL(ismlj.purchase_order_code,'') = '')
+  AND LEFT(ismlj.movement_code,3) ='$$AREACODE$$'
+  AND RTRIM(pm.ProductManufacturerCode) NOT IN ('HMS', 'PMI')
+--AND (so.SalesOrderModDate > @startjob AND (@endjob IS NULL OR so.SalesOrderModDate <= @endjob)) 
+--AND left(so.salesorderreferencenumber,1) in ('B','C','O') 
+--AND LEFT(i.InvoiceLegalNumber,1) in ('B','C','O') 
+order by so.SalesOrderId desc;

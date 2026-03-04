@@ -1,0 +1,62 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+
+;
+WITH IncompleteLogs AS (
+	SELECT transaction_code,transaction_type, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('invoice', 'invoiceproduct') and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code,transaction_type
+	HAVING COUNT(DISTINCT transaction_type) < 2
+),
+LatestTransactions AS (
+	SELECT i.InvoiceCode, i.InvoiceLegalNumber, i.InvoiceIssueDate, i.InvoiceDueDate, i.InvoiceNetAmountDocCur, i.InvoiceStatus,
+       i.InvoiceModDate, i.Invoice_SalesOrderId, i.Invoice_PriceListId,i.Invoice_CancellationReasonId,
+       so.SalesOrderCode, so.SalesOrderId, so.SalesOrder_SalesTypeId, so.SalesOrder_CustomerId,so.SalesOrderModDate
+	FROM Invoice i 
+	INNER JOIN SalesOrder so ON i.Invoice_SalesOrderId = so.SalesOrderId
+	LEFT JOIN IncompleteLogs ilog ON ilog.transaction_code = i.InvoiceCode
+	WHERE
+	(
+    	ilog.transaction_code IS NULL
+		OR (NOT EXISTS ( SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+		and log.transaction_code = i.InvoiceCode AND log.transaction_type IN ('invoice', 'invoiceproduct')	
+		)
+		OR ilog.last_updated_at < i.InvoiceModDate)
+    )
+    AND
+	(i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)) 
+      AND LEFT(i.InvoiceLegalNumber, 1) IN ('B', 'C', 'O')
+      AND (
+          (so.SalesOrderStatus = 'E' AND i.InvoiceStatus = 'I') OR
+          (so.SalesOrderStatus = 'S' AND i.InvoiceStatus = 'O') OR
+          (so.SalesOrderStatus = 'I' AND i.InvoiceStatus = 'I') OR
+          (so.SalesOrderStatus = 'C' OR (so.SalesOrderStatus = 'X' AND i.InvoiceStatus = 'X'))
+      )
+)
+select rtrim(CteInvoice.InvoiceCode) as invoice_code, 
+RTRIM(CteInvoice.SalesOrderCode) as sales_order_code,
+rtrim(st.SalesTypeCode) as sales_type, 
+RTRIM(CteInvoice.InvoiceLegalNumber) as invoice_legal_number, 
+RTRIM(c.CustomerCode) as customer_code, 
+FORMAT(CteInvoice.InvoiceIssueDate,'yyyy-MM-dd') as invoice_issue_date,
+FORMAT(CteInvoice.InvoiceDueDate,'yyyy-MM-dd') as invoice_due_date, 
+RTRIM(pl.PriceListCode) as price_list_code, 
+RTRIM(CteInvoice.InvoiceNetAmountDocCur) as invoice_net_amount, 
+RTRIM(CteInvoice.InvoiceStatus) as status, 
+RTRIM(ISNULL(cr.CancellationReasonDescription,'')) as cancellation_reason,
+CONVERT(VARCHAR,CteInvoice.InvoiceModDate,120) as updated_at
+from LatestTransactions CteInvoice
+inner join SalesType st WITH (NOLOCK) on CteInvoice.SalesOrder_SalesTypeId =st.SalesTypeId 
+inner join Customer c WITH (NOLOCK) on CteInvoice.SalesOrder_CustomerId = c.CustomerId 
+inner join PriceList pl WITH (NOLOCK) on CteInvoice.Invoice_PriceListId  =pl.PriceListId 
+left join CancellationReason cr WITH (NOLOCK) on cr.CancellationReasonId = CteInvoice.Invoice_CancellationReasonId 

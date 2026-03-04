@@ -1,0 +1,4 @@
+invoice_code,sales_order_code,sales_type,invoice_legal_number,customer_code,invoice_issue_date,invoice_due_date,price_list_code,invoice_net_amount,status,cancellation_reason,ayo_so_code,ayo_invoice_code,updated_at
+"TEW0300776","TEW0301072","HHPSSAMEDAY","BTEW0064560716","TEG0000739","2024-11-11 00:00:00","2024-11-17 00:00:00","SLSWS578","13147200.0000","C","","","","2024-11-11 14:41:01"
+"TEW0300775","TEW0301071","HHPSSAMEDAY","BTEW0064560715","TEG0000739","2024-11-11 00:00:00","2024-11-17 00:00:00","SLSWS578","13147200.0000","X","Revisi sales order","","","2024-11-11 14:41:02"
+"TEW0300748","TEW0301044","HHPSSAMEDAY","BTEW0064560711","TEG0001735","2024-11-11 00:00:00","2024-11-17 00:00:00","SLSWS578","6573600.0000","C","Revisi sales order","","","2024-11-11 14:41:02"

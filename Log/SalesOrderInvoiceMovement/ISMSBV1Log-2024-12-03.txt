@@ -1,0 +1,96 @@
+2024-12-03 10:40:50.9850 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 830a21106bae4eb1a51dd72cc9531247 => sales_order_movement
+2024-12-03 10:48:18.2060 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 26e80ba668f44dbd94f3688b242f3e4b => sales_order_movement
+2024-12-03 10:49:05.6842 Info ----------Generate temp table data----------
+2024-12-03 10:51:17.6450 Info ----------Generate temp table data done----------
+2024-12-03 10:57:49.9313 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 4c944919f8a5499eb1792a4af4396d6b => sales_order_movement
+2024-12-03 10:58:13.2235 Info ----------Generate temp table data----------
+2024-12-03 10:59:47.5632 Info ----------Generate temp table data done----------
+2024-12-03 11:00:51.3382 Info ----------Generate temp table data----------
+2024-12-03 11:00:54.1580 Info ----------Generate temp table data done----------
+2024-12-03 11:21:31.0138 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: d9607f5dc1aa461dbef593ecef1ed64f => sales_order_movement
+2024-12-03 11:21:52.0844 Info ----------Generate temp table data----------
+2024-12-03 11:22:32.6594 Info ----------Generate temp table data done----------
+2024-12-03 11:23:20.6501 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 11:24:03.5929 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 11:16:28
+2024-12-03 11:24:04.7113 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 11:24:05.2859 Info ---------Collection data sales_order_movement---------------
+2024-12-03 11:29:39.8302 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 9d3b0909b3ae4b4bb075cfa97b064f60 => sales_order_movement
+2024-12-03 11:30:02.2360 Info ----------Generate temp table data----------
+2024-12-03 11:30:21.1372 Info ----------Generate temp table data done----------
+2024-12-03 11:31:39.5288 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 11:31:50.0377 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 11:28:59
+2024-12-03 11:37:28.6194 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 11:37:29.2963 Info ---------Collection data sales_order_movement---------------
+2024-12-03 11:37:38.4107 Info Collect data sales_order_movement not found
+2024-12-03 11:37:46.3042 Info Converting so_movement_9354_20241203112855.csv to csv...
+2024-12-03 11:37:46.8948 Info Convert so_movement_9354_20241203112855.csv to csv done
+2024-12-03 11:37:59.3999 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-03 11:38:09.1810 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 11:28:59
+2024-12-03 11:41:49.4412 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 7f7d591bc9324923ae687b7c8cc304a4 => sales_order_movement
+2024-12-03 11:42:09.5476 Info ----------Generate temp table data----------
+2024-12-03 11:42:11.9417 Info ----------Generate temp table data done----------
+2024-12-03 11:42:36.8770 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 11:42:44.0892 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 11:40:22
+2024-12-03 11:42:49.4069 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 11:42:50.1934 Info ---------Collection data sales_order_movement---------------
+2024-12-03 11:43:10.4625 Info Collect data sales_order_movement not found
+2024-12-03 11:47:48.1146 Info Converting so_movement_9354_20241203114018.csv to csv...
+2024-12-03 11:49:13.8940 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: b855cb3c0c6940f2ae0de5c4bc8da66a => sales_order_movement
+2024-12-03 11:49:34.2110 Info ----------Generate temp table data----------
+2024-12-03 11:49:37.3395 Info ----------Generate temp table data done----------
+2024-12-03 11:49:56.6508 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 11:50:02.7660 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 11:48:47
+2024-12-03 11:50:04.8407 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 11:50:05.1441 Info ---------Collection data sales_order_movement---------------
+2024-12-03 11:50:12.1676 Info Collect data sales_order_movement not found
+2024-12-03 12:00:39.0647 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 8021f669ed7e4f9096283ca3cd42b11f => sales_order_movement
+2024-12-03 12:00:58.2386 Info ----------Generate temp table data----------
+2024-12-03 12:01:03.1359 Info ----------Generate temp table data done----------
+2024-12-03 12:02:49.7347 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 12:03:13.1879 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 11:52:07
+2024-12-03 12:03:29.3552 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 12:03:36.3703 Info ---------Collection data sales_order_movement---------------
+2024-12-03 12:04:24.5846 Info Collect data sales_order_movement not found
+2024-12-03 12:04:54.0752 Info Converting so_movement_9354_20241203115129.csv to csv...
+2024-12-03 12:13:00.8951 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 5816197a77fc4176886c83bb7d9e9a97 => sales_order_movement
+2024-12-03 12:13:06.0239 Info ----------Generate temp table data----------
+2024-12-03 12:13:06.0239 Info ----------Generate temp table data done----------
+2024-12-03 12:13:18.7434 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 12:13:18.7526 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:07:06
+2024-12-03 12:13:18.7526 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 12:13:18.7526 Info ---------Collection data sales_order_movement---------------
+2024-12-03 12:13:19.0466 Info Collect data sales_order_movement not found
+2024-12-03 12:13:19.0496 Info Converting so_movement_9354_20241203120702.csv to csv...
+2024-12-03 12:14:26.1724 Info Convert so_movement_9354_20241203120702.csv to csv done
+2024-12-03 12:14:38.9840 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-03 12:14:46.3206 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:07:06
+2024-12-03 12:16:47.2994 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: f13de3c705a7457b9ddd54f435bb8c7a => sales_order_movement
+2024-12-03 12:16:58.9584 Info ----------Generate temp table data----------
+2024-12-03 12:16:58.9584 Info ----------Generate temp table data done----------
+2024-12-03 12:17:13.5295 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 12:17:13.5295 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:16:02
+2024-12-03 12:17:13.5330 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 12:17:13.5330 Info ---------Collection data sales_order_movement---------------
+2024-12-03 12:17:13.8218 Info Collect data sales_order_movement not found
+2024-12-03 12:17:13.8218 Info Converting so_movement_9354_20241203121551.csv to csv...
+2024-12-03 12:17:13.8318 Info Convert so_movement_9354_20241203121551.csv to csv done
+2024-12-03 12:17:31.5472 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-03 12:17:46.7947 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:16:02
+2024-12-03 12:19:17.6451 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-03 12:21:10.3804 Info End Job BV1-TRANSACTION - sales_order_movement JobId: f13de3c705a7457b9ddd54f435bb8c7a. Duration 251 seconds
+2024-12-03 12:21:10.5308 Info =====================================================
+2024-12-03 12:46:16.6823 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: c12c1a56ab4a4129b531d826e979a80c => sales_order_movement
+2024-12-03 12:46:21.8674 Info ----------Generate temp table data----------
+2024-12-03 12:46:21.8674 Info ----------Generate temp table data done----------
+2024-12-03 12:46:33.8552 Info ----------sales_order_movement::Query for CSV----------
+2024-12-03 12:46:33.8622 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:29:54
+2024-12-03 12:46:33.8622 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-03 12:46:33.8622 Info ---------Collection data sales_order_movement---------------
+2024-12-03 12:46:34.1610 Info Collect data sales_order_movement not found
+2024-12-03 12:46:34.1610 Info Converting so_movement_9354_20241203122951.csv to csv...
+2024-12-03 12:46:34.1610 Info Convert so_movement_9354_20241203122951.csv to csv done
+2024-12-03 12:46:34.1758 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-03 12:46:34.1758 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-11-19 11:29:58, Filter Date End:2024-12-03 12:29:54
+2024-12-03 12:46:34.1758 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-03 12:46:34.4795 Info End Job BV1-TRANSACTION - sales_order_movement JobId: c12c1a56ab4a4129b531d826e979a80c. Duration 13 seconds
+2024-12-03 12:46:34.4795 Info =====================================================

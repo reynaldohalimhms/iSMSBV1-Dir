@@ -1,0 +1,76 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all data base on filter job
+------------------------------------------------------------
+SELECT DISTINCT m.MovementId
+INTO #ChangedDataFilter
+FROM Movement m
+INNER JOIN PurchaseOrder po WITH (NOLOCK) ON m.Movement_PurchaseOrderId = po.PurchaseOrderId
+WHERE m.MovementModDate > @startjob AND m.MovementModDate <= @endjob
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('movement', 'movementproduct')  and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+        movement_code,
+        purchase_order_code,
+        customer_code,
+        plant_code,
+        movement_type_code,
+        courier,
+        CONVERT(VARCHAR,movement_date,120) movement_date,
+        movement_status,
+        cancellation_reason,
+        CONVERT(VARCHAR,updated_at,120) updated_at
+    FROM 
+	 	ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob ismlj WITH (NOLOCK)
+      	JOIN Movement m  WITH (NOLOCK) On m.MovementCode = ismlj.Movement_Code
+	  	JOIN PurchaseOrder po  WITH (NOLOCK) ON m.Movement_PurchaseOrderId = po.PurchaseOrderId
+	  	JOIN #ChangedDataFilter d On d.MovementId = m.MovementId
+    WHERE 
+    ISNULL(ismlj.plant_code,'') <> ''
+	and isnull(ismlj.movement_type_code,'') <> ''
+    AND(ISNULL(ismlj.sales_order_code,'') = '' 
+    AND ISNULL(ismlj.purchase_order_code,'') <> '')
+    AND (ismlj.updated_at BETWEEN @startjob AND @endjob)
+)
+select 
+movement_code,purchase_order_code,customer_code,plant_code,movement_type_code,courier,movement_date,movement_status,cancellation_reason,updated_at
+from Base b
+LEFT JOIN #LogAgg ilog on ilog.transaction_code = b.movement_code
+WHERE ilog.transaction_code IS NULL
+OR (NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK) WHERE last_updated_at between @startjob_log and @endjob_log 
+and log.transaction_code = b.movement_code AND log.transaction_type IN ('movement', 'movementproduct')	
+)
+OR ilog.last_updated_at < b.movement_date)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK) 
+	WHERE log.transaction_code = b.purchase_order_code AND log.transaction_type IN ('purchaseorder')
+)
+GROUP BY movement_code,purchase_order_code,customer_code,plant_code,movement_type_code,courier,movement_date,movement_status,cancellation_reason,updated_at

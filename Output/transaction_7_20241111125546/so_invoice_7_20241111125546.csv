@@ -1,0 +1,2 @@
+invoice_code,sales_order_code,sales_type,invoice_legal_number,customer_code,invoice_issue_date,invoice_due_date,price_list_code,invoice_net_amount,status,cancellation_reason,ayo_so_code,ayo_invoice_code,updated_at
+"SRW0347074","SRW0347755","HHPSSAMEDAY","BSRW002456076","SRW0000123","2024-11-11 00:00:00","2024-11-17 00:00:00","SLSWS578","410850.0000","C","","","","2024-11-11 12:51:06"

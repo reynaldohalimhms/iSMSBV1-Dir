@@ -1,0 +1,3 @@
+job_name;bucket_name;prefix;update_only;job_type;
+bv1-transaction;src-export-misi-qa;next_gen/bv1/inbound/hms_test/transaction;1;outbound;
+bv1-transaction;src-export-misi-qa;next_gen/bv1/inbound/hms_test_backup/transaction;1;outbound;

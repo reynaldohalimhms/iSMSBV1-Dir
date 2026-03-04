@@ -1,0 +1,175 @@
+2024-12-13 09:01:00.3092 Info Starting Job BV1-OUTBOUND - sales_order_movement JobId: f9cec04959ce4868918bd074a4169b37 => sales_order_movement
+2024-12-13 09:01:49.4009 Info ----------Generate temp table data----------
+2024-12-13 09:01:53.3603 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_TEX_BV1;Integrated Security=True;Connection Timeout=300;::tex::bv1-outbound::Cannot open database "SMSIndonesia_TEX_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2024-12-13 09:02:27.7135 Info ----------Generate temp table data done----------
+2024-12-13 09:02:27.7814 Info ----------bulk insert temp table ----------
+2024-12-13 09:02:31.1783 Info ----------bulk insert temp table done ----------
+2024-12-13 09:03:45.7599 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 09:03:51.6994 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 09:03:51.8265 Info ---------Collection data sales_order_movement---------------
+2024-12-13 09:04:07.9524 Info Collect data sales_order_movement not found
+2024-12-13 09:04:24.9864 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 09:04:44.8292 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 09:05:02.8234 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 09:05:13.2372 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=ISMSINTDB_ID;Integrated Security=True;Connection Timeout=120;::::bv1-outbound::Incorrect syntax near 't'.
+2024-12-13 09:09:12.7724 Info Starting Job BV1-OUTBOUND - sales_order_movement JobId: 76a961e345db4fff9041db45714fedf3 => sales_order_movement
+2024-12-13 09:09:38.3175 Info Starting Job BV1-OUTBOUND - sales_order_movement JobId: 1c182f845a094b998ef635fecc4734d2 => sales_order_movement
+2024-12-13 09:17:46.3023 Info Starting Job BV1-OUTBOUND - sales_order_movement JobId: 8b25fba95f10493b8bf7bdc3966dbe61 => sales_order_movement
+2024-12-13 09:18:34.0024 Info ----------Generate temp table data----------
+2024-12-13 09:18:40.9123 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_TEX_BV1;Integrated Security=True;Connection Timeout=300;::tex::bv1-outbound::Cannot open database "SMSIndonesia_TEX_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2024-12-13 09:18:55.7245 Info ----------Generate temp table data done----------
+2024-12-13 09:24:36.0812 Info Starting Job BV1-OUTBOUND - sales_order_movement JobId: 419a50d89d7e413492f5d8a1bbe9b2c3 => sales_order_movement
+2024-12-13 09:26:15.5857 Info ----------Generate temp table data----------
+2024-12-13 09:26:32.5351 Info ----------Generate temp table data done----------
+2024-12-13 09:26:33.9590 Info ----------bulk insert temp table ----------
+2024-12-13 09:26:39.2796 Info ----------bulk insert temp table done ----------
+2024-12-13 09:26:46.8253 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 09:26:51.0533 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 09:26:51.2224 Info ---------Collection data sales_order_movement---------------
+2024-12-13 09:27:11.1069 Info Collect data sales_order_movement not found
+2024-12-13 09:27:22.2474 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 09:27:37.6444 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 09:27:46.9535 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 09:27:52.2584 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 09:32:49.4663 Info Starting Job BV1-OUTBOUND - sales_order_movement JobId: 6bc73e76afe24d3fa51d944853804f0f => sales_order_movement
+2024-12-13 09:35:44.4976 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: bcfd0daa6c3c43dd813e6f0d866e3894 => sales_order_movement
+2024-12-13 09:44:38.9745 Info ----------Generate temp table data----------
+2024-12-13 09:45:00.3665 Info ----------Generate temp table data done----------
+2024-12-13 09:45:01.5651 Info ----------bulk insert temp table ----------
+2024-12-13 09:45:13.8111 Info ----------bulk insert temp table done ----------
+2024-12-13 09:45:50.9020 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 09:45:52.5942 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 09:45:52.7118 Info ---------Collection data sales_order_movement---------------
+2024-12-13 09:46:02.3103 Info Collect data sales_order_movement not found
+2024-12-13 09:46:30.2912 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 09:46:34.5233 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 09:46:37.3059 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 09:46:42.7914 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 09:50:09.6550 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: e2742f905aaf45228a27007cb840abf3 => sales_order_movement
+2024-12-13 09:50:27.8945 Info ----------Generate temp table data----------
+2024-12-13 09:50:41.0997 Info ----------Generate temp table data done----------
+2024-12-13 09:50:41.7892 Info ----------bulk insert temp table ----------
+2024-12-13 09:50:45.3862 Info ----------bulk insert temp table done ----------
+2024-12-13 09:50:47.4892 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 09:51:01.6126 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 09:51:01.7815 Info ---------Collection data sales_order_movement---------------
+2024-12-13 09:51:08.7044 Info Collect data sales_order_movement not found
+2024-12-13 09:51:17.4968 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 09:51:24.0892 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 09:51:26.3010 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 09:51:31.5662 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 09:52:31.6909 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: eb498821eb334d9abad07e02c4773f66 => sales_order_movement
+2024-12-13 09:52:40.9617 Info ----------Generate temp table data----------
+2024-12-13 09:53:21.3208 Info ----------Generate temp table data done----------
+2024-12-13 09:53:21.9660 Info ----------bulk insert temp table ----------
+2024-12-13 09:53:26.4875 Info ----------bulk insert temp table done ----------
+2024-12-13 09:53:39.3217 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 09:53:40.4938 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 09:53:46.4761 Info ---------Collection data sales_order_movement---------------
+2024-12-13 09:53:59.2419 Info Collect data sales_order_movement not found
+2024-12-13 09:56:30.3514 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 09:56:33.5407 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 09:56:35.7327 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 09:56:38.6448 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 09:58:13.0084 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: 01d5c1bea08d426e98343135badca5c0 => sales_order_movement
+2024-12-13 09:59:02.9303 Info ----------Generate temp table data----------
+2024-12-13 09:59:24.3992 Info ----------Generate temp table data done----------
+2024-12-13 09:59:25.1581 Info ----------bulk insert temp table ----------
+2024-12-13 09:59:30.1099 Info ----------bulk insert temp table done ----------
+2024-12-13 09:59:35.7239 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 09:59:37.1470 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 09:59:37.3253 Info ---------Collection data sales_order_movement---------------
+2024-12-13 09:59:45.5340 Info Collect data sales_order_movement not found
+2024-12-13 09:59:57.5447 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 09:59:59.0391 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 10:00:00.8378 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 10:00:03.4648 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 10:01:40.6509 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: a6166ee934054594b9a0c0c7ab3a9449 => sales_order_movement
+2024-12-13 10:04:22.4674 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: 79637ced10e94d5989d4967f9c645379 => sales_order_movement
+2024-12-13 10:11:16.6139 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: ca9ffb0c515b43fd832c71606e7a7c81 => sales_order_movement
+2024-12-13 10:23:29.5315 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: fea652dc1ae1479483cc15442ab90c42 => sales_order_movement
+2024-12-13 10:23:59.5511 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: 9335a7fd486849a3a4518448aafcf11d => sales_order_movement
+2024-12-13 10:24:29.8105 Info ----------Generate temp table data----------
+2024-12-13 10:42:48.9018 Info ----------Generate temp table data done----------
+2024-12-13 10:42:49.6007 Info ----------bulk insert temp table ----------
+2024-12-13 10:42:53.8944 Info ----------bulk insert temp table done ----------
+2024-12-13 10:42:56.1484 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 10:42:58.3211 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 10:42:58.7053 Info ---------Collection data sales_order_movement---------------
+2024-12-13 10:43:09.4634 Info Collect data sales_order_movement not found
+2024-12-13 10:43:17.5925 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 10:43:21.7598 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 10:43:24.8349 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 10:43:29.2694 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 10:44:34.6018 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: 15029a3b57cc446985b2aa9f9b1d6843 => sales_order_movement
+2024-12-13 10:45:13.2692 Info ----------Generate temp table data----------
+2024-12-13 10:45:23.2971 Info ----------Generate temp table data done----------
+2024-12-13 10:45:23.2971 Info ----------bulk insert temp table ----------
+2024-12-13 10:45:26.0485 Info ----------bulk insert temp table done ----------
+2024-12-13 10:45:26.0565 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 10:45:26.0565 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 10:45:26.0565 Info ---------Collection data sales_order_movement---------------
+2024-12-13 10:45:26.3901 Info Collect data sales_order_movement not found
+2024-12-13 10:45:26.3901 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 10:45:26.7065 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 10:45:26.7100 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 10:45:27.0179 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 10:46:01.2880 Info End Job BV1-MOVEMENT - sales_order_movement JobId: 15029a3b57cc446985b2aa9f9b1d6843. Duration 85 seconds
+2024-12-13 10:46:01.4079 Info =====================================================
+2024-12-13 10:49:22.3197 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: 67091de10fa74f018fcd8cad5a812917 => sales_order_movement
+2024-12-13 10:50:37.0077 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: 314a9560025f4bad87d59c01d0c0ff3c => sales_order_movement
+2024-12-13 10:52:18.5714 Info ----------Generate temp table data----------
+2024-12-13 10:52:28.4472 Info ----------Generate temp table data done----------
+2024-12-13 10:52:28.4472 Info ----------bulk insert temp table ----------
+2024-12-13 10:52:31.2203 Info ----------bulk insert temp table done ----------
+2024-12-13 10:52:31.2203 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 10:52:31.2275 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 10:52:31.2275 Info ---------Collection data sales_order_movement---------------
+2024-12-13 10:52:31.5338 Info Collect data sales_order_movement not found
+2024-12-13 10:52:31.5338 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 10:52:31.8650 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 10:52:31.8680 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 10:52:32.2930 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 10:54:17.0157 Info Starting Job BV1-MOVEMENT - sales_order_movement JobId: c16224f10b1d4012a422573935837339 => sales_order_movement
+2024-12-13 10:54:24.7254 Info ----------Generate temp table data----------
+2024-12-13 10:54:34.9885 Info ----------Generate temp table data done----------
+2024-12-13 10:54:34.9905 Info ----------bulk insert temp table ----------
+2024-12-13 10:54:37.7350 Info ----------bulk insert temp table done ----------
+2024-12-13 10:54:37.7350 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 10:54:37.7350 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 10:54:37.7410 Info ---------Collection data sales_order_movement---------------
+2024-12-13 10:54:38.0433 Info Collect data sales_order_movement not found
+2024-12-13 10:54:38.0433 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement----------
+2024-12-13 10:54:38.3534 Info ----------INSERT INTO MOVEMENTLOG sales_order_movement DONE----------
+2024-12-13 10:54:38.3534 Info ----------INSERT INTO MOVEMENTLOG JOBsales_order_movement----------
+2024-12-13 10:54:38.6685 Info ----------INSERT INTO MOVEMENTLOG JOB sales_order_movement DONE----------
+2024-12-13 10:55:02.0490 Info End Job BV1-MOVEMENT - sales_order_movement JobId: c16224f10b1d4012a422573935837339. Duration 43 seconds
+2024-12-13 10:55:02.2231 Info =====================================================
+2024-12-13 10:55:14.5187 Info delete from ISMSINTDB_ID.dbo.iSMSBV1_MovementTemp success.
+2024-12-13 11:05:50.9252 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 1d544eb8f9584932b6aeeb98b706ef44 => sales_order_movement
+2024-12-13 11:08:56.9711 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 11:10:24.0683 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 0a2d1c9f81e641b686f5f56ffd3dd21e => sales_order_movement
+2024-12-13 11:10:28.3242 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 11:10:28.3242 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 11:10:28.3242 Info ---------Collection data sales_order_movement---------------
+2024-12-13 11:10:30.4787 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=ISMSINTDB_ID;Integrated Security=True;Connection Timeout=120;::PMIIDIDNL15132::bv1-transaction::Conversion failed when converting date and/or time from character string.
+2024-12-13 11:10:30.4787 Info Collect data sales_order_movement not found
+2024-12-13 11:10:30.4787 Info Converting so_movement_9411_20241213111020.csv to csv...
+2024-12-13 11:10:30.4787 Info Convert so_movement_9411_20241213111020.csv to csv done
+2024-12-13 11:10:46.8835 Info End Job BV1-TRANSACTION - sales_order_movement JobId: 0a2d1c9f81e641b686f5f56ffd3dd21e. Duration 22 seconds
+2024-12-13 11:10:46.8835 Info =====================================================
+2024-12-13 11:11:06.3587 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 5da1bd8b25454d37b4f76f07eb25fa81 => sales_order_movement
+2024-12-13 11:11:14.3618 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 11:11:28.5944 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 11:11:28.9880 Info ---------Collection data sales_order_movement---------------
+2024-12-13 11:11:33.6631 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=ISMSINTDB_ID;Integrated Security=True;Connection Timeout=120;::PMIIDIDNL15132::bv1-transaction::Conversion failed when converting date and/or time from character string.
+2024-12-13 11:12:10.9302 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 5c1f9958628b4f3397b168abb9fc2690 => sales_order_movement
+2024-12-13 11:13:45.3388 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 7d94f3f2079f4784ae6dd4eb57fa85dc => sales_order_movement
+2024-12-13 16:52:10.0583 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: b81d9eb2cfd1418ea7a44c3f22c1a8e5 => sales_order_movement
+2024-12-13 16:53:10.3340 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 16:56:30.7891 Info Starting Job BV1-TRANSACTION - sales_order_movement JobId: 08747a4b4c8842489dbb91c8cb67fd71 => sales_order_movement
+2024-12-13 16:56:31.3947 Info ----------sales_order_movement::Query for CSV----------
+2024-12-13 16:57:01.6084 Info ----------sales_order_movement::Query for CSV Done----------
+2024-12-13 16:57:02.4176 Info ---------Collection data sales_order_movement---------------

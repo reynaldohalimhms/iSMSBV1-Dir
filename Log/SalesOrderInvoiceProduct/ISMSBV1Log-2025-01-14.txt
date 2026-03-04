@@ -1,0 +1,20 @@
+2025-01-14 11:41:52.4151 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: 7f23cb34376742f29817e23dcf57065a => sales_order_invoice_product
+2025-01-14 11:41:53.0301 Info ----------sales_order_invoice_product::Query for CSV----------
+2025-01-14 11:41:53.0332 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:38:12
+2025-01-14 11:41:53.0332 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2025-01-14 11:41:53.0332 Info ---------Collection data sales_order_invoice_product---------------
+2025-01-14 11:41:53.4924 Info Collect data found sales_order_invoice_product 2
+2025-01-14 11:41:53.4924 Info Converting so_invoice_product_9438_20250114113812.csv to csv...
+2025-01-14 11:41:53.4924 Info Convert so_invoice_product_9438_20250114113812.csv to csv done
+2025-01-14 11:41:53.4924 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: 7f23cb34376742f29817e23dcf57065a. Duration 1 seconds
+2025-01-14 11:41:53.4924 Info =====================================================
+2025-01-14 11:47:25.5818 Info Starting Job BV1-TRANSACTION - sales_order_invoice_product JobId: e0daa8f987624dbd8f2f7d7add92c8c0 => sales_order_invoice_product
+2025-01-14 11:47:26.1921 Info ----------sales_order_invoice_product::Query for CSV----------
+2025-01-14 11:47:26.1921 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-14 11:47:16
+2025-01-14 11:47:26.1921 Info ----------sales_order_invoice_product::Query for CSV Done----------
+2025-01-14 11:47:26.1921 Info ---------Collection data sales_order_invoice_product---------------
+2025-01-14 11:47:26.6497 Info Collect data found sales_order_invoice_product 2
+2025-01-14 11:47:26.6497 Info Converting so_invoice_product_9438_20250114114716.csv to csv...
+2025-01-14 11:47:26.6497 Info Convert so_invoice_product_9438_20250114114716.csv to csv done
+2025-01-14 11:47:26.6497 Info End Job BV1-TRANSACTION - sales_order_invoice_product JobId: e0daa8f987624dbd8f2f7d7add92c8c0. Duration 1 seconds
+2025-01-14 11:47:26.6497 Info =====================================================

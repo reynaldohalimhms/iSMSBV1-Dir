@@ -1,0 +1,1 @@
+upload --dbconnection_mail=C:\args\BV1\Config\bv1_db_mail.txt --filekey=C:\args\BV1\Config\key.txt --jobname=bv1-upload_dn --s3bucket=C:\args\BV1\Config\s3_bucket_upload.csv --logger=C:\args\BV1\Config\NLog_upload.config

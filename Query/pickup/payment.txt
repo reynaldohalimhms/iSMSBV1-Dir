@@ -1,0 +1,78 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 = GETDATE()
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, 1, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob_log)
+SET @endjob_log = DATEADD(MINUTE, 1, GETDATE())
+;
+WITH IncompleteLogs AS (
+	SELECT transaction_code, max(last_updated_at) last_updated_at
+	FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog
+	WHERE transaction_type IN ('receipt','receiptinvoice') 
+	and last_updated_at between @startjob_log and @endjob_log
+	GROUP BY transaction_code
+	HAVING COUNT(transaction_type) >= 2
+),
+LatestTransaction AS (
+	Select Receipt.ReceiptCode,Receipt.ReceiptDate,Receipt.ReceiptLegalNumber,Receipt.ReceiptConfirmationNumber,Receipt.ReceiptDueDate,
+	Receipt.ReceiptReferenceNumber,Receipt.ReceiptAmountDocCur,Receipt.ReceiptState,Receipt.ReceiptModDate,Receipt.ReceiptCollection,
+	Receipt.Receipt_ReceiptTypeId,Receipt.Receipt_PaymentFormId,Receipt.Receipt_CustomerId,Receipt.Receipt_CancellationReasonId,Receipt.Receipt_VisitId
+	FROM Receipt 
+	LEFT JOIN IncompleteLogs ilog on ilog.transaction_code = Receipt.ReceiptCode
+	WHERE
+	(
+    	ilog.transaction_code IS NULL
+		OR (NOT EXISTS ( 
+			SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WHERE last_updated_at between @startjob_log and @endjob_log 
+			and log.transaction_code = Receipt.ReceiptCode AND log.transaction_type IN ('receipt')	
+		)
+		OR ilog.last_updated_at < Receipt.ReceiptModDate)
+    )
+    AND
+    (Receipt.ReceiptModDate > @startjob AND (@endjob IS NULL OR Receipt.ReceiptModDate <= @endjob))
+    AND LEFT(Receipt.ReceiptLegalNumber ,1) in ('B', 'C', 'O')
+    AND RTRIM(Receipt.ReceiptState) IN ('I','O','X')
+)
+SELECT
+distinct
+        rtrim(CteReceipt.ReceiptCode) as receipt_code,
+        FORMAT(CteReceipt.ReceiptDate,'yyyy-MM-dd') as receipt_date,
+        rtrim(ReceiptType.ReceiptTypeCode) as receipt_type,
+        rtrim(CteReceipt.ReceiptCollection) as is_payment_collection,
+        rtrim(PaymentForm.PaymentFormCode) as payment_form_code,
+        rtrim(CteReceipt.ReceiptLegalNumber) as receipt_legal_number,
+        RTRIM(ISNULL(CONVERT(VARCHAR(32), HASHBYTES('MD5', ua.UserAccountcode), 2), '')) AS salesman_code,
+        RTRIM(e.EmployeeFirstName + ' ' + e.EmployeeLastName) AS salesman_name,
+        rtrim(CteReceipt.ReceiptConfirmationNumber) as confirmation_no,
+        rtrim(Customer.CustomerCode) as customer_code,
+        rtrim(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,  
+        rtrim(GeoTreeArea_3.GeoTreeAreaCode) AS area_code, 
+        rtrim(ISNULL(FORMAT(CteReceipt.ReceiptDueDate, 'yyyy-MM-dd'), '')) as receipt_due_date,
+        rtrim(CteReceipt.ReceiptReferenceNumber) as receipt_reference_number,
+        rtrim(CteReceipt.ReceiptAmountDocCur) as receipt_amount,
+        CteReceipt.ReceiptState as receipt_status,
+        rtrim(ISNULL(CancellationReason.CancellationReasonDescription, '')) as cancellation_reason,
+        rtrim('') as ayo_receipt_code,
+        CONVERT(VARCHAR,CteReceipt.ReceiptModDate,	120) as updated_at
+    FROM
+        LatestTransaction CteReceipt
+    INNER JOIN ReceiptType WITH (NOLOCK) ON CteReceipt.Receipt_ReceiptTypeId = ReceiptType.ReceiptTypeId
+    INNER JOIN PaymentForm WITH (NOLOCK) ON CteReceipt.Receipt_PaymentFormId = PaymentForm.PaymentFormId
+    INNER JOIN Customer WITH (NOLOCK) ON CteReceipt.Receipt_CustomerId = Customer.CustomerId
+    INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON Customer.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+    INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+    INNER JOIN GeoTreeArea WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId 
+    INNER JOIN GeoTreeArea AS GeoTreeArea_1 WITH (NOLOCK) ON GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId 
+    INNER JOIN GeoTreeArea AS GeoTreeArea_2 WITH (NOLOCK) ON GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId 
+    INNER JOIN GeoTreeArea AS GeoTreeArea_3 WITH (NOLOCK) ON GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId
+    LEFT JOIN  CancellationReason WITH (NOLOCK) ON CteReceipt.Receipt_CancellationReasonId = CancellationReason.CancellationReasonId
+    LEFT JOIN  Visit v WITH (NOLOCK) on CteReceipt.Receipt_VisitId = v.VisitId
+    LEFT JOIN  Journey j WITH (NOLOCK) on j.JourneyId = v.Visit_JourneyId
+    LEFT JOIN  Employee e WITH (NOLOCK) on e.EmployeeId = j.Journey_EmployeeId
+    LEFT JOIN  UserAccount ua WITH (NOLOCK) on ua.UserAccountId = e.Employee_UserAccountId
+    WHERE GeoTree.GeoTreeCode ='SALESTREE'

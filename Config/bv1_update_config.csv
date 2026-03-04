@@ -1,0 +1,19 @@
+area,db_connection
+BDW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_BDW_BV1;Integrated Security=True;Connection Timeout=300;
+CBW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_CBW_BV1;Integrated Security=True;Connection Timeout=300;
+DJW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_DJW_BV1;Integrated Security=True;Connection Timeout=300;
+DPW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_DPW_BV1;Integrated Security=True;Connection Timeout=300;
+JEW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_JEW_BV1;Integrated Security=True;Connection Timeout=300;
+JO4,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_JO4_BV1;Integrated Security=True;Connection Timeout=300;
+KBW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_KBW_BV1;Integrated Security=True;Connection Timeout=300;
+MEW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_MEW_BV1;Integrated Security=True;Connection Timeout=300;
+PBW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PBW_BV1;Integrated Security=True;Connection Timeout=300;
+SBW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SBW_BV1;Integrated Security=True;Connection Timeout=300;
+SRG,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SRG_BV1;Integrated Security=True;Connection Timeout=300;
+SRW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SRW_BV1;Integrated Security=True;Connection Timeout=300;
+SUW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SUW_BV1;Integrated Security=True;Connection Timeout=300;
+TEG,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_TEG_BV1;Integrated Security=True;Connection Timeout=300;
+TEW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_TEW_BV1;Integrated Security=True;Connection Timeout=300;
+TRG,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_TRG_BV1;Integrated Security=True;Connection Timeout=300;
+TSW,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_TSW_BV1;Integrated Security=True;Connection Timeout=300;
+SUB,Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_SUB_PRD;Integrated Security=True;Connection Timeout=300;

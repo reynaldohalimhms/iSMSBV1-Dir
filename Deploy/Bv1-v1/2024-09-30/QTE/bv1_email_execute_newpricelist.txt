@@ -1,0 +1,19 @@
+declare @db nvarchar(100), @server nvarchar(100), @html nvarchar(50), @mailsbj nvarchar(100), @QueryParameter nvarchar(50),@VariableTextForAttachment nvarchar(200)
+
+
+SET @db  = 'ISMSINTDB_ID'
+SET @server = 'PMICHLAUDEV42\QAS'
+
+SET @html  = 'iSMSBV1EmailNotification.html'
+SET @mailsbj = 'BV1 Pricelist Submission'
+SET @QueryParameter = ''
+SET @VariableTextForAttachment = '$$ATTACHMENT$$'
+
+IF ISNULL(@VariableTextForAttachment,'') <> '' 
+BEGIN
+	EXEC Users.dbo.ISMS_QTE @ServerName = @server, @DBName = @db, @HTMLFileName = @html, @MailSubject = @mailsbj,@VariableTextForAttachment = @VariableTextForAttachment
+END
+ELSE 
+BEGIN
+	EXEC Users.dbo.ISMS_QTE @ServerName = @server, @DBName = @db, @HTMLFileName = @html, @MailSubject = @mailsbj
+END	

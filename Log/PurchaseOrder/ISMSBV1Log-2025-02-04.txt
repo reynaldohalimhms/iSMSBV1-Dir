@@ -1,0 +1,1296 @@
+2025-02-04 12:18:39.6449 Info Starting Job BV1-PICKUP - pickup_po JobId: 84c01e2a9c744005aa5793c9f7caa71d => pickup_po
+2025-02-04 12:18:40.2977 Info ----------pickup_po::Query for CSV----------
+2025-02-04 12:18:40.2977 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:40.3125 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:40.3125 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 12:18:40.3125 Info ---------Collection data pickup_po---------------
+2025-02-04 12:18:40.3125 Info Collect data pickup_po not found
+2025-02-04 12:18:40.3125 Info Converting po_2_20250204121830.csv to csv...
+2025-02-04 12:18:40.3125 Info Convert po_2_20250204121830.csv to csv done
+2025-02-04 12:18:40.3125 Info End Job BV1-PICKUP - pickup_po JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:40.3125 Info =====================================================
+2025-02-04 12:18:40.3125 Info task pickup_po Done
+2025-02-04 12:18:40.3125 Info task pickup_po_product
+2025-02-04 12:18:40.3258 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 12:18:40.3258 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 84c01e2a9c744005aa5793c9f7caa71d => pickup_po_product
+2025-02-04 12:18:40.9547 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 12:18:40.9547 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:40.9733 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:40.9733 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 12:18:40.9733 Info ---------Collection data pickup_po_product---------------
+2025-02-04 12:18:40.9733 Info Collect data pickup_po_product not found
+2025-02-04 12:18:40.9733 Info Converting po_product_2_20250204121830.csv to csv...
+2025-02-04 12:18:40.9733 Info Convert po_product_2_20250204121830.csv to csv done
+2025-02-04 12:18:40.9849 Info End Job BV1-PICKUP - pickup_po_product JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:40.9849 Info =====================================================
+2025-02-04 12:18:40.9849 Info task pickup_po_product Done
+2025-02-04 12:18:40.9849 Info task pickup_po_credit_note
+2025-02-04 12:18:40.9849 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 12:18:40.9849 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 84c01e2a9c744005aa5793c9f7caa71d => pickup_po_credit_note
+2025-02-04 12:18:41.5955 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 12:18:41.5955 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:41.5955 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 12:18:41.5955 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 12:18:43.4158 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:43.4158 Info Collect data pickup_po_credit_note not found
+2025-02-04 12:18:43.4158 Info Converting po_credit_note_2_20250204121830.csv to csv...
+2025-02-04 12:18:43.4207 Info Convert po_credit_note_2_20250204121830.csv to csv done
+2025-02-04 12:18:43.4207 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 2 seconds
+2025-02-04 12:18:43.4207 Info =====================================================
+2025-02-04 12:18:43.4207 Info task pickup_po_credit_note Done
+2025-02-04 12:18:43.4207 Info task pickup_po_credit_note_product
+2025-02-04 12:18:43.4207 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 12:18:43.4207 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 84c01e2a9c744005aa5793c9f7caa71d => pickup_po_credit_note_product
+2025-02-04 12:18:44.0678 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 12:18:44.0678 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:44.0898 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:44.0898 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 12:18:44.0918 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 12:18:44.0918 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 12:18:44.0918 Info Converting po_credit_note_product_2_20250204121830.csv to csv...
+2025-02-04 12:18:44.0918 Info Convert po_credit_note_product_2_20250204121830.csv to csv done
+2025-02-04 12:18:44.0918 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:44.0918 Info =====================================================
+2025-02-04 12:18:44.0918 Info task pickup_po_credit_note_product Done
+2025-02-04 12:18:44.0918 Info task pickup_po_movement
+2025-02-04 12:18:44.0918 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 12:18:44.1066 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 84c01e2a9c744005aa5793c9f7caa71d => pickup_po_movement
+2025-02-04 12:18:44.7183 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 12:18:44.7183 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:44.7371 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:44.7371 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 12:18:44.7371 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 12:18:44.7371 Info Collect data pickup_po_movement not found
+2025-02-04 12:18:44.7371 Info Converting po_movement_2_20250204121830.csv to csv...
+2025-02-04 12:18:44.7371 Info Convert po_movement_2_20250204121830.csv to csv done
+2025-02-04 12:18:44.7371 Info End Job BV1-PICKUP - pickup_po_movement JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:44.7475 Info =====================================================
+2025-02-04 12:18:44.7475 Info task pickup_po_movement Done
+2025-02-04 12:18:44.7475 Info task pickup_po_movement_product
+2025-02-04 12:18:44.7475 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 12:18:44.7475 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 84c01e2a9c744005aa5793c9f7caa71d => pickup_po_movement_product
+2025-02-04 12:18:45.4605 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 12:18:45.4605 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:45.4771 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:45.4771 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 12:18:45.4771 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 12:18:45.4771 Info Collect data pickup_po_movement_product not found
+2025-02-04 12:18:45.4820 Info Converting po_movement_product_2_20250204121830.csv to csv...
+2025-02-04 12:18:45.4820 Info Convert po_movement_product_2_20250204121830.csv to csv done
+2025-02-04 12:18:45.4820 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:45.4820 Info =====================================================
+2025-02-04 12:18:45.4820 Info task pickup_po_movement_product Done
+2025-02-04 12:18:45.4820 Info task payment
+2025-02-04 12:18:45.4820 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 12:18:45.4820 Info Starting Job BV1-PICKUP - payment JobId: 84c01e2a9c744005aa5793c9f7caa71d => payment
+2025-02-04 12:18:46.0992 Info ----------payment::Query for CSV----------
+2025-02-04 12:18:46.0992 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:46.1138 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:46.1138 Info ----------payment::Query for CSV Done----------
+2025-02-04 12:18:46.1138 Info ---------Collection data payment---------------
+2025-02-04 12:18:46.1138 Info Collect data payment not found
+2025-02-04 12:18:46.1138 Info Converting payment_2_20250204121830.csv to csv...
+2025-02-04 12:18:46.1138 Info Convert payment_2_20250204121830.csv to csv done
+2025-02-04 12:18:46.1234 Info End Job BV1-PICKUP - payment JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:46.1234 Info =====================================================
+2025-02-04 12:18:46.1234 Info task payment Done
+2025-02-04 12:18:46.1234 Info task invoice_payment
+2025-02-04 12:18:46.1234 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 12:18:46.1234 Info Starting Job BV1-PICKUP - invoice_payment JobId: 84c01e2a9c744005aa5793c9f7caa71d => invoice_payment
+2025-02-04 12:18:46.7340 Info ----------invoice_payment::Query for CSV----------
+2025-02-04 12:18:46.7340 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:46.7538 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:46.7538 Info ----------invoice_payment::Query for CSV Done----------
+2025-02-04 12:18:46.7538 Info ---------Collection data invoice_payment---------------
+2025-02-04 12:18:46.7538 Info Collect data invoice_payment not found
+2025-02-04 12:18:46.7538 Info Converting invoice_payment_2_20250204121830.csv to csv...
+2025-02-04 12:18:46.7538 Info Convert invoice_payment_2_20250204121830.csv to csv done
+2025-02-04 12:18:46.7629 Info End Job BV1-PICKUP - invoice_payment JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:46.7629 Info =====================================================
+2025-02-04 12:18:46.7629 Info task invoice_payment Done
+2025-02-04 12:18:46.7629 Info task invoice_credit_note
+2025-02-04 12:18:46.7629 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 12:18:46.7629 Info Starting Job BV1-PICKUP - invoice_credit_note JobId: 84c01e2a9c744005aa5793c9f7caa71d => invoice_credit_note
+2025-02-04 12:18:47.4329 Info ----------invoice_credit_note::Query for CSV----------
+2025-02-04 12:18:47.4329 Info Query from The database : SMSIndonesia_PPW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:18:30
+2025-02-04 12:18:47.4522 Error Exec from Data Source=PMICHLAUDEV42\QAS;Initial Catalog=SMSIndonesia_PPW_BV1;Integrated Security=True;Connection Timeout=300;::PMIIDIDNL18272::bv1-pickup::Cannot open database "SMSIndonesia_PPW_BV1" requested by the login. The login failed.
+Login failed for user 'PMI\mmuhamma6'.
+2025-02-04 12:18:47.4522 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-02-04 12:18:47.4522 Info ---------Collection data invoice_credit_note---------------
+2025-02-04 12:18:47.4522 Info Collect data invoice_credit_note not found
+2025-02-04 12:18:47.4522 Info Converting invoice_credit_note_2_20250204121830.csv to csv...
+2025-02-04 12:18:47.4522 Info Convert invoice_credit_note_2_20250204121830.csv to csv done
+2025-02-04 12:18:47.4522 Info End Job BV1-PICKUP - invoice_credit_note JobId: 84c01e2a9c744005aa5793c9f7caa71d. Duration 0 seconds
+2025-02-04 12:18:47.4522 Info =====================================================
+2025-02-04 12:18:47.4522 Info task invoice_credit_note Done
+2025-02-04 12:18:47.4522 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 12:18:47.4672 Info delete temp file csv invoice_credit_note_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv invoice_payment_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv payment_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv po_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv po_credit_note_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv po_credit_note_product_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv po_movement_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv po_movement_product_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv po_product_2_20250204121830.csv
+2025-02-04 12:18:47.4672 Info delete temp file csv so_2_20250204121830.csv
+2025-02-04 12:18:47.4816 Info delete temp file csv so_invoice_2_20250204121830.csv
+2025-02-04 12:18:47.4816 Info delete temp file csv so_invoice_product_2_20250204121830.csv
+2025-02-04 12:18:47.4816 Info delete temp file csv so_movement_2_20250204121830.csv
+2025-02-04 12:18:47.4816 Info delete temp file csv so_movement_product_2_20250204121830.csv
+2025-02-04 12:18:47.4816 Info delete temp file csv so_product_2_20250204121830.csv
+2025-02-04 12:18:47.4816 Info exec so_2_20250204121830.csv in 2.5573648 seconds
+2025-02-04 12:18:47.4816 Info exec so_product_2_20250204121830.csv in 0.6588484 seconds
+2025-02-04 12:18:47.4816 Info exec so_invoice_2_20250204121830.csv in 0.6303294 seconds
+2025-02-04 12:18:47.4816 Info exec so_invoice_product_2_20250204121830.csv in 0.6900358 seconds
+2025-02-04 12:18:47.4816 Info exec so_movement_2_20250204121830.csv in 0.6205253 seconds
+2025-02-04 12:18:47.4980 Info exec so_movement_product_2_20250204121830.csv in 0.6373869 seconds
+2025-02-04 12:18:47.4980 Info exec po_2_20250204121830.csv in 0.6745986 seconds
+2025-02-04 12:18:47.4980 Info exec po_product_2_20250204121830.csv in 0.6566073 seconds
+2025-02-04 12:18:47.4980 Info exec po_credit_note_2_20250204121830.csv in 2.4300095 seconds
+2025-02-04 12:18:47.4980 Info exec po_credit_note_product_2_20250204121830.csv in 0.666636 seconds
+2025-02-04 12:18:47.4980 Info exec po_movement_2_20250204121830.csv in 0.6367503 seconds
+2025-02-04 12:18:47.4980 Info exec po_movement_product_2_20250204121830.csv in 0.7334851 seconds
+2025-02-04 12:18:47.4980 Info exec payment_2_20250204121830.csv in 0.6278967 seconds
+2025-02-04 12:18:47.4980 Info exec invoice_payment_2_20250204121830.csv in 0.6305082 seconds
+2025-02-04 12:18:47.4980 Info exec invoice_credit_note_2_20250204121830.csv in 0.6912756 seconds
+2025-02-04 12:18:47.4980 Info exec pickup_2_20250204121830.zip in 17.3284864 seconds
+2025-02-04 12:38:09.1343 Info Starting Job BV1-PICKUP - pickup_po JobId: 5f08749d1cba4e8990cfa0030e8cf299 => pickup_po
+2025-02-04 12:38:09.7400 Info ----------pickup_po::Query for CSV----------
+2025-02-04 12:38:09.7400 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:09.7400 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 12:38:09.7400 Info ---------Collection data pickup_po---------------
+2025-02-04 12:38:10.3126 Info Collect data pickup_po not found
+2025-02-04 12:38:10.3126 Info Converting po_2_20250204123756.csv to csv...
+2025-02-04 12:38:10.3126 Info Convert po_2_20250204123756.csv to csv done
+2025-02-04 12:38:10.3126 Info End Job BV1-PICKUP - pickup_po JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 1 seconds
+2025-02-04 12:38:10.3126 Info =====================================================
+2025-02-04 12:38:10.3126 Info task pickup_po Done
+2025-02-04 12:38:10.3268 Info task pickup_po_product
+2025-02-04 12:38:10.3268 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 12:38:10.3268 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 5f08749d1cba4e8990cfa0030e8cf299 => pickup_po_product
+2025-02-04 12:38:10.9285 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 12:38:10.9285 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:10.9285 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 12:38:10.9348 Info ---------Collection data pickup_po_product---------------
+2025-02-04 12:38:11.5363 Info Collect data pickup_po_product not found
+2025-02-04 12:38:11.5363 Info Converting po_product_2_20250204123756.csv to csv...
+2025-02-04 12:38:11.5363 Info Convert po_product_2_20250204123756.csv to csv done
+2025-02-04 12:38:11.5475 Info End Job BV1-PICKUP - pickup_po_product JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 1 seconds
+2025-02-04 12:38:11.5475 Info =====================================================
+2025-02-04 12:38:11.5475 Info task pickup_po_product Done
+2025-02-04 12:38:11.5475 Info task pickup_po_credit_note
+2025-02-04 12:38:11.5475 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 12:38:11.5475 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 5f08749d1cba4e8990cfa0030e8cf299 => pickup_po_credit_note
+2025-02-04 12:38:12.1689 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 12:38:12.1709 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:12.1709 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 12:38:12.1709 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 12:38:12.5058 Info Collect data pickup_po_credit_note not found
+2025-02-04 12:38:12.5058 Info Converting po_credit_note_2_20250204123756.csv to csv...
+2025-02-04 12:38:12.5058 Info Convert po_credit_note_2_20250204123756.csv to csv done
+2025-02-04 12:38:12.5154 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 0 seconds
+2025-02-04 12:38:12.5154 Info =====================================================
+2025-02-04 12:38:12.5154 Info task pickup_po_credit_note Done
+2025-02-04 12:38:12.5154 Info task pickup_po_credit_note_product
+2025-02-04 12:38:12.5154 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 12:38:12.5154 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 5f08749d1cba4e8990cfa0030e8cf299 => pickup_po_credit_note_product
+2025-02-04 12:38:13.2769 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 12:38:13.2769 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:13.2810 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 12:38:13.2810 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 12:38:13.6197 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 12:38:13.6197 Info Converting po_credit_note_product_2_20250204123756.csv to csv...
+2025-02-04 12:38:13.6235 Info Convert po_credit_note_product_2_20250204123756.csv to csv done
+2025-02-04 12:38:13.6235 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 1 seconds
+2025-02-04 12:38:13.6235 Info =====================================================
+2025-02-04 12:38:13.6235 Info task pickup_po_credit_note_product Done
+2025-02-04 12:38:13.6235 Info task pickup_po_movement
+2025-02-04 12:38:13.6235 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 12:38:13.6235 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 5f08749d1cba4e8990cfa0030e8cf299 => pickup_po_movement
+2025-02-04 12:38:14.3038 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 12:38:14.3038 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:14.3038 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 12:38:14.3104 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 12:38:14.6048 Info Collect data pickup_po_movement not found
+2025-02-04 12:38:14.6068 Info Converting po_movement_2_20250204123756.csv to csv...
+2025-02-04 12:38:14.6068 Info Convert po_movement_2_20250204123756.csv to csv done
+2025-02-04 12:38:14.6068 Info End Job BV1-PICKUP - pickup_po_movement JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 0 seconds
+2025-02-04 12:38:14.6068 Info =====================================================
+2025-02-04 12:38:14.6068 Info task pickup_po_movement Done
+2025-02-04 12:38:14.6068 Info task pickup_po_movement_product
+2025-02-04 12:38:14.6068 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 12:38:14.6068 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 5f08749d1cba4e8990cfa0030e8cf299 => pickup_po_movement_product
+2025-02-04 12:38:15.2236 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 12:38:15.2236 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:15.2236 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 12:38:15.2236 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 12:38:15.5478 Info Collect data pickup_po_movement_product not found
+2025-02-04 12:38:15.5478 Info Converting po_movement_product_2_20250204123756.csv to csv...
+2025-02-04 12:38:15.5478 Info Convert po_movement_product_2_20250204123756.csv to csv done
+2025-02-04 12:38:15.5478 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 0 seconds
+2025-02-04 12:38:15.5478 Info =====================================================
+2025-02-04 12:38:15.5598 Info task pickup_po_movement_product Done
+2025-02-04 12:38:15.5598 Info task payment
+2025-02-04 12:38:15.5598 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 12:38:15.5598 Info Starting Job BV1-PICKUP - payment JobId: 5f08749d1cba4e8990cfa0030e8cf299 => payment
+2025-02-04 12:38:16.2882 Info ----------payment::Query for CSV----------
+2025-02-04 12:38:16.2882 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:16.2882 Info ----------payment::Query for CSV Done----------
+2025-02-04 12:38:16.2948 Info ---------Collection data payment---------------
+2025-02-04 12:38:16.8801 Info Collect data payment not found
+2025-02-04 12:38:16.8801 Info Converting payment_2_20250204123756.csv to csv...
+2025-02-04 12:38:16.8801 Info Convert payment_2_20250204123756.csv to csv done
+2025-02-04 12:38:16.8801 Info End Job BV1-PICKUP - payment JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 1 seconds
+2025-02-04 12:38:16.8886 Info =====================================================
+2025-02-04 12:38:16.8886 Info task payment Done
+2025-02-04 12:38:16.8886 Info task invoice_payment
+2025-02-04 12:38:16.8886 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 12:38:16.8886 Info Starting Job BV1-PICKUP - invoice_payment JobId: 5f08749d1cba4e8990cfa0030e8cf299 => invoice_payment
+2025-02-04 12:38:17.5243 Info ----------invoice_payment::Query for CSV----------
+2025-02-04 12:38:17.5243 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:17.5291 Info ----------invoice_payment::Query for CSV Done----------
+2025-02-04 12:38:17.5291 Info ---------Collection data invoice_payment---------------
+2025-02-04 12:38:21.9817 Info Collect data invoice_payment not found
+2025-02-04 12:38:21.9817 Info Converting invoice_payment_2_20250204123756.csv to csv...
+2025-02-04 12:38:21.9817 Info Convert invoice_payment_2_20250204123756.csv to csv done
+2025-02-04 12:38:21.9817 Info End Job BV1-PICKUP - invoice_payment JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 5 seconds
+2025-02-04 12:38:21.9817 Info =====================================================
+2025-02-04 12:38:21.9817 Info task invoice_payment Done
+2025-02-04 12:38:21.9817 Info task invoice_credit_note
+2025-02-04 12:38:21.9817 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 12:38:21.9817 Info Starting Job BV1-PICKUP - invoice_credit_note JobId: 5f08749d1cba4e8990cfa0030e8cf299 => invoice_credit_note
+2025-02-04 12:38:22.6000 Info ----------invoice_credit_note::Query for CSV----------
+2025-02-04 12:38:22.6000 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:37:56
+2025-02-04 12:38:22.6000 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-02-04 12:38:22.6000 Info ---------Collection data invoice_credit_note---------------
+2025-02-04 12:38:23.4209 Info Collect data invoice_credit_note not found
+2025-02-04 12:38:23.4209 Info Converting invoice_credit_note_2_20250204123756.csv to csv...
+2025-02-04 12:38:23.4209 Info Convert invoice_credit_note_2_20250204123756.csv to csv done
+2025-02-04 12:38:23.4209 Info End Job BV1-PICKUP - invoice_credit_note JobId: 5f08749d1cba4e8990cfa0030e8cf299. Duration 1 seconds
+2025-02-04 12:38:23.4209 Info =====================================================
+2025-02-04 12:38:23.4209 Info task invoice_credit_note Done
+2025-02-04 12:38:23.4209 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 12:38:23.4360 Info delete temp file csv invoice_credit_note_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv invoice_payment_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv payment_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv po_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv po_credit_note_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv po_credit_note_product_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv po_movement_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv po_movement_product_2_20250204123756.csv
+2025-02-04 12:38:23.4360 Info delete temp file csv po_product_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info delete temp file csv so_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info delete temp file csv so_invoice_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info delete temp file csv so_invoice_product_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info delete temp file csv so_movement_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info delete temp file csv so_movement_product_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info delete temp file csv so_product_2_20250204123756.csv
+2025-02-04 12:38:23.4512 Info exec so_2_20250204123756.csv in 3.1502039 seconds
+2025-02-04 12:38:23.4512 Info exec so_product_2_20250204123756.csv in 1.1224293 seconds
+2025-02-04 12:38:23.4512 Info exec so_invoice_2_20250204123756.csv in 1.1924144 seconds
+2025-02-04 12:38:23.4512 Info exec so_invoice_product_2_20250204123756.csv in 1.1007382 seconds
+2025-02-04 12:38:23.4512 Info exec so_movement_2_20250204123756.csv in 0.9806572 seconds
+2025-02-04 12:38:23.4673 Info exec so_movement_product_2_20250204123756.csv in 0.926834 seconds
+2025-02-04 12:38:23.4673 Info exec po_2_20250204123756.csv in 1.1826316 seconds
+2025-02-04 12:38:23.4673 Info exec po_product_2_20250204123756.csv in 1.2147138 seconds
+2025-02-04 12:38:23.4673 Info exec po_credit_note_2_20250204123756.csv in 0.9564078 seconds
+2025-02-04 12:38:23.4673 Info exec po_credit_note_product_2_20250204123756.csv in 1.099423 seconds
+2025-02-04 12:38:23.4673 Info exec po_movement_2_20250204123756.csv in 0.9759551 seconds
+2025-02-04 12:38:23.4673 Info exec po_movement_product_2_20250204123756.csv in 0.9359609 seconds
+2025-02-04 12:38:23.4673 Info exec payment_2_20250204123756.csv in 1.3202397 seconds
+2025-02-04 12:38:23.4673 Info exec invoice_payment_2_20250204123756.csv in 5.0945972 seconds
+2025-02-04 12:38:23.4673 Info exec invoice_credit_note_2_20250204123756.csv in 1.4306779 seconds
+2025-02-04 12:38:23.4673 Info exec pickup_2_20250204123756.zip in 27.1888348 seconds
+2025-02-04 12:52:12.0755 Info Starting Job BV1-PICKUP - pickup_po JobId: 0719d814993148448cde62edd14852c8 => pickup_po
+2025-02-04 12:52:12.7055 Info ----------pickup_po::Query for CSV----------
+2025-02-04 12:52:12.7055 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:12.7055 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 12:52:12.7055 Info ---------Collection data pickup_po---------------
+2025-02-04 12:52:13.2363 Info Collect data pickup_po not found
+2025-02-04 12:52:13.2363 Info Converting po_2_20250204125144.csv to csv...
+2025-02-04 12:52:13.2363 Info Convert po_2_20250204125144.csv to csv done
+2025-02-04 12:52:13.2363 Info End Job BV1-PICKUP - pickup_po JobId: 0719d814993148448cde62edd14852c8. Duration 1 seconds
+2025-02-04 12:52:13.2363 Info =====================================================
+2025-02-04 12:52:13.2363 Info task pickup_po Done
+2025-02-04 12:52:13.2363 Info task pickup_po_product
+2025-02-04 12:52:13.2363 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 12:52:13.2363 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 0719d814993148448cde62edd14852c8 => pickup_po_product
+2025-02-04 12:52:13.8533 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 12:52:13.8533 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:13.8574 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 12:52:13.8574 Info ---------Collection data pickup_po_product---------------
+2025-02-04 12:52:14.4253 Info Collect data pickup_po_product not found
+2025-02-04 12:52:14.4253 Info Converting po_product_2_20250204125144.csv to csv...
+2025-02-04 12:52:14.4253 Info Convert po_product_2_20250204125144.csv to csv done
+2025-02-04 12:52:14.4253 Info End Job BV1-PICKUP - pickup_po_product JobId: 0719d814993148448cde62edd14852c8. Duration 1 seconds
+2025-02-04 12:52:14.4253 Info =====================================================
+2025-02-04 12:52:14.4253 Info task pickup_po_product Done
+2025-02-04 12:52:14.4354 Info task pickup_po_credit_note
+2025-02-04 12:52:14.4354 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 12:52:14.4354 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 0719d814993148448cde62edd14852c8 => pickup_po_credit_note
+2025-02-04 12:52:15.0702 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 12:52:15.0702 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:15.0702 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 12:52:15.0702 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 12:52:15.4057 Info Collect data pickup_po_credit_note not found
+2025-02-04 12:52:15.4057 Info Converting po_credit_note_2_20250204125144.csv to csv...
+2025-02-04 12:52:15.4057 Info Convert po_credit_note_2_20250204125144.csv to csv done
+2025-02-04 12:52:15.4057 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 0719d814993148448cde62edd14852c8. Duration 0 seconds
+2025-02-04 12:52:15.4057 Info =====================================================
+2025-02-04 12:52:15.4057 Info task pickup_po_credit_note Done
+2025-02-04 12:52:15.4057 Info task pickup_po_credit_note_product
+2025-02-04 12:52:15.4057 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 12:52:15.4200 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 0719d814993148448cde62edd14852c8 => pickup_po_credit_note_product
+2025-02-04 12:52:16.0109 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 12:52:16.0131 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:16.0131 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 12:52:16.0131 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 12:52:16.3554 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 12:52:16.3554 Info Converting po_credit_note_product_2_20250204125144.csv to csv...
+2025-02-04 12:52:16.3573 Info Convert po_credit_note_product_2_20250204125144.csv to csv done
+2025-02-04 12:52:16.3573 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 0719d814993148448cde62edd14852c8. Duration 0 seconds
+2025-02-04 12:52:16.3573 Info =====================================================
+2025-02-04 12:52:16.3573 Info task pickup_po_credit_note_product Done
+2025-02-04 12:52:16.3573 Info task pickup_po_movement
+2025-02-04 12:52:16.3573 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 12:52:16.3573 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 0719d814993148448cde62edd14852c8 => pickup_po_movement
+2025-02-04 12:52:16.9591 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 12:52:16.9591 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:16.9591 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 12:52:16.9591 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 12:52:17.2635 Info Collect data pickup_po_movement not found
+2025-02-04 12:52:17.2635 Info Converting po_movement_2_20250204125144.csv to csv...
+2025-02-04 12:52:17.2635 Info Convert po_movement_2_20250204125144.csv to csv done
+2025-02-04 12:52:17.2635 Info End Job BV1-PICKUP - pickup_po_movement JobId: 0719d814993148448cde62edd14852c8. Duration 0 seconds
+2025-02-04 12:52:17.2635 Info =====================================================
+2025-02-04 12:52:17.2635 Info task pickup_po_movement Done
+2025-02-04 12:52:17.2635 Info task pickup_po_movement_product
+2025-02-04 12:52:17.2635 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 12:52:17.2635 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 0719d814993148448cde62edd14852c8 => pickup_po_movement_product
+2025-02-04 12:52:17.8639 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 12:52:17.8639 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:17.8639 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 12:52:17.8639 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 12:52:18.2016 Info Collect data pickup_po_movement_product not found
+2025-02-04 12:52:18.2016 Info Converting po_movement_product_2_20250204125144.csv to csv...
+2025-02-04 12:52:18.2016 Info Convert po_movement_product_2_20250204125144.csv to csv done
+2025-02-04 12:52:18.2016 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 0719d814993148448cde62edd14852c8. Duration 0 seconds
+2025-02-04 12:52:18.2016 Info =====================================================
+2025-02-04 12:52:18.2016 Info task pickup_po_movement_product Done
+2025-02-04 12:52:18.2016 Info task payment
+2025-02-04 12:52:18.2016 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 12:52:18.2016 Info Starting Job BV1-PICKUP - payment JobId: 0719d814993148448cde62edd14852c8 => payment
+2025-02-04 12:52:18.8219 Info ----------payment::Query for CSV----------
+2025-02-04 12:52:18.8219 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:18.8258 Info ----------payment::Query for CSV Done----------
+2025-02-04 12:52:18.8258 Info ---------Collection data payment---------------
+2025-02-04 12:52:19.4336 Info Collect data payment not found
+2025-02-04 12:52:19.4356 Info Converting payment_2_20250204125144.csv to csv...
+2025-02-04 12:52:19.4356 Info Convert payment_2_20250204125144.csv to csv done
+2025-02-04 12:52:19.4356 Info End Job BV1-PICKUP - payment JobId: 0719d814993148448cde62edd14852c8. Duration 1 seconds
+2025-02-04 12:52:19.4356 Info =====================================================
+2025-02-04 12:52:19.4356 Info task payment Done
+2025-02-04 12:52:19.4356 Info task invoice_payment
+2025-02-04 12:52:19.4356 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 12:52:19.4356 Info Starting Job BV1-PICKUP - invoice_payment JobId: 0719d814993148448cde62edd14852c8 => invoice_payment
+2025-02-04 12:52:20.0378 Info ----------invoice_payment::Query for CSV----------
+2025-02-04 12:52:20.0378 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:20.0378 Info ----------invoice_payment::Query for CSV Done----------
+2025-02-04 12:52:20.0378 Info ---------Collection data invoice_payment---------------
+2025-02-04 12:52:24.2954 Info Collect data invoice_payment not found
+2025-02-04 12:52:24.2954 Info Converting invoice_payment_2_20250204125144.csv to csv...
+2025-02-04 12:52:24.2954 Info Convert invoice_payment_2_20250204125144.csv to csv done
+2025-02-04 12:52:24.2954 Info End Job BV1-PICKUP - invoice_payment JobId: 0719d814993148448cde62edd14852c8. Duration 4 seconds
+2025-02-04 12:52:24.2954 Info =====================================================
+2025-02-04 12:52:24.2954 Info task invoice_payment Done
+2025-02-04 12:52:24.2954 Info task invoice_credit_note
+2025-02-04 12:52:24.2954 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 12:52:24.2954 Info Starting Job BV1-PICKUP - invoice_credit_note JobId: 0719d814993148448cde62edd14852c8 => invoice_credit_note
+2025-02-04 12:52:24.9087 Info ----------invoice_credit_note::Query for CSV----------
+2025-02-04 12:52:24.9087 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-02-04 12:04:44, Filter Date End:2025-02-04 12:51:45
+2025-02-04 12:52:24.9087 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-02-04 12:52:24.9087 Info ---------Collection data invoice_credit_note---------------
+2025-02-04 12:52:25.7212 Info Collect data invoice_credit_note not found
+2025-02-04 12:52:25.7212 Info Converting invoice_credit_note_2_20250204125144.csv to csv...
+2025-02-04 12:52:25.7212 Info Convert invoice_credit_note_2_20250204125144.csv to csv done
+2025-02-04 12:52:25.7212 Info End Job BV1-PICKUP - invoice_credit_note JobId: 0719d814993148448cde62edd14852c8. Duration 1 seconds
+2025-02-04 12:52:25.7212 Info =====================================================
+2025-02-04 12:52:25.7212 Info task invoice_credit_note Done
+2025-02-04 12:52:25.7328 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 12:53:41.2636 Info Starting Job BV1-PICKUP - pickup_po JobId: df2a290287f64ae0a06647f11c4ead00 => pickup_po
+2025-02-04 12:53:41.8978 Info ----------pickup_po::Query for CSV----------
+2025-02-04 12:53:41.8978 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:41.8978 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 12:53:41.9049 Info ---------Collection data pickup_po---------------
+2025-02-04 12:53:42.4718 Info Collect data pickup_po not found
+2025-02-04 12:53:42.4718 Info Converting po_2_20250204125328.csv to csv...
+2025-02-04 12:53:42.4718 Info Convert po_2_20250204125328.csv to csv done
+2025-02-04 12:53:42.4718 Info End Job BV1-PICKUP - pickup_po JobId: df2a290287f64ae0a06647f11c4ead00. Duration 1 seconds
+2025-02-04 12:53:42.4718 Info =====================================================
+2025-02-04 12:53:42.4824 Info task pickup_po Done
+2025-02-04 12:53:42.4824 Info task pickup_po_product
+2025-02-04 12:53:42.4824 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 12:53:42.4824 Info Starting Job BV1-PICKUP - pickup_po_product JobId: df2a290287f64ae0a06647f11c4ead00 => pickup_po_product
+2025-02-04 12:53:43.0757 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 12:53:43.0757 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:43.0757 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 12:53:43.0757 Info ---------Collection data pickup_po_product---------------
+2025-02-04 12:53:43.7136 Info Collect data pickup_po_product not found
+2025-02-04 12:53:43.7136 Info Converting po_product_2_20250204125328.csv to csv...
+2025-02-04 12:53:43.7161 Info Convert po_product_2_20250204125328.csv to csv done
+2025-02-04 12:53:43.7161 Info End Job BV1-PICKUP - pickup_po_product JobId: df2a290287f64ae0a06647f11c4ead00. Duration 1 seconds
+2025-02-04 12:53:43.7161 Info =====================================================
+2025-02-04 12:53:43.7161 Info task pickup_po_product Done
+2025-02-04 12:53:43.7161 Info task pickup_po_credit_note
+2025-02-04 12:53:43.7161 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 12:53:43.7161 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: df2a290287f64ae0a06647f11c4ead00 => pickup_po_credit_note
+2025-02-04 12:53:44.3170 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 12:53:44.3170 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:44.3170 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 12:53:44.3170 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 12:53:44.6629 Info Collect data pickup_po_credit_note not found
+2025-02-04 12:53:44.6629 Info Converting po_credit_note_2_20250204125328.csv to csv...
+2025-02-04 12:53:44.6629 Info Convert po_credit_note_2_20250204125328.csv to csv done
+2025-02-04 12:53:44.6715 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: df2a290287f64ae0a06647f11c4ead00. Duration 0 seconds
+2025-02-04 12:53:44.6715 Info =====================================================
+2025-02-04 12:53:44.6715 Info task pickup_po_credit_note Done
+2025-02-04 12:53:44.6715 Info task pickup_po_credit_note_product
+2025-02-04 12:53:44.6715 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 12:53:44.6715 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: df2a290287f64ae0a06647f11c4ead00 => pickup_po_credit_note_product
+2025-02-04 12:53:45.3520 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 12:53:45.3520 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:45.3520 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 12:53:45.3520 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 12:53:45.6923 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 12:53:45.6923 Info Converting po_credit_note_product_2_20250204125328.csv to csv...
+2025-02-04 12:53:45.6923 Info Convert po_credit_note_product_2_20250204125328.csv to csv done
+2025-02-04 12:53:45.7004 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: df2a290287f64ae0a06647f11c4ead00. Duration 1 seconds
+2025-02-04 12:53:45.7004 Info =====================================================
+2025-02-04 12:53:45.7004 Info task pickup_po_credit_note_product Done
+2025-02-04 12:53:45.7004 Info task pickup_po_movement
+2025-02-04 12:53:45.7004 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 12:53:45.7004 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: df2a290287f64ae0a06647f11c4ead00 => pickup_po_movement
+2025-02-04 12:53:46.2981 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 12:53:46.2981 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:46.2981 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 12:53:46.2981 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 12:53:46.6056 Info Collect data pickup_po_movement not found
+2025-02-04 12:53:46.6067 Info Converting po_movement_2_20250204125328.csv to csv...
+2025-02-04 12:53:46.6067 Info Convert po_movement_2_20250204125328.csv to csv done
+2025-02-04 12:53:46.6067 Info End Job BV1-PICKUP - pickup_po_movement JobId: df2a290287f64ae0a06647f11c4ead00. Duration 0 seconds
+2025-02-04 12:53:46.6067 Info =====================================================
+2025-02-04 12:53:46.6067 Info task pickup_po_movement Done
+2025-02-04 12:53:46.6067 Info task pickup_po_movement_product
+2025-02-04 12:53:46.6067 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 12:53:46.6067 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: df2a290287f64ae0a06647f11c4ead00 => pickup_po_movement_product
+2025-02-04 12:53:47.2107 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 12:53:47.2107 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:47.2107 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 12:53:47.2107 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 12:53:47.5318 Info Collect data pickup_po_movement_product not found
+2025-02-04 12:53:47.5318 Info Converting po_movement_product_2_20250204125328.csv to csv...
+2025-02-04 12:53:47.5318 Info Convert po_movement_product_2_20250204125328.csv to csv done
+2025-02-04 12:53:47.5318 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: df2a290287f64ae0a06647f11c4ead00. Duration 0 seconds
+2025-02-04 12:53:47.5318 Info =====================================================
+2025-02-04 12:53:47.5318 Info task pickup_po_movement_product Done
+2025-02-04 12:53:47.5450 Info task payment
+2025-02-04 12:53:47.5450 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 12:53:47.5450 Info Starting Job BV1-PICKUP - payment JobId: df2a290287f64ae0a06647f11c4ead00 => payment
+2025-02-04 12:53:48.2349 Info ----------payment::Query for CSV----------
+2025-02-04 12:53:48.2349 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:48.2349 Info ----------payment::Query for CSV Done----------
+2025-02-04 12:53:48.2349 Info ---------Collection data payment---------------
+2025-02-04 12:53:48.9660 Info Collect data payment not found
+2025-02-04 12:53:48.9660 Info Converting payment_2_20250204125328.csv to csv...
+2025-02-04 12:53:48.9660 Info Convert payment_2_20250204125328.csv to csv done
+2025-02-04 12:53:48.9660 Info End Job BV1-PICKUP - payment JobId: df2a290287f64ae0a06647f11c4ead00. Duration 1 seconds
+2025-02-04 12:53:48.9660 Info =====================================================
+2025-02-04 12:53:48.9660 Info task payment Done
+2025-02-04 12:53:48.9660 Info task invoice_payment
+2025-02-04 12:53:48.9660 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 12:53:48.9660 Info Starting Job BV1-PICKUP - invoice_payment JobId: df2a290287f64ae0a06647f11c4ead00 => invoice_payment
+2025-02-04 12:53:49.6250 Info ----------invoice_payment::Query for CSV----------
+2025-02-04 12:53:49.6250 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:49.6250 Info ----------invoice_payment::Query for CSV Done----------
+2025-02-04 12:53:49.6250 Info ---------Collection data invoice_payment---------------
+2025-02-04 12:53:51.8022 Info Collect data invoice_payment not found
+2025-02-04 12:53:51.8022 Info Converting invoice_payment_2_20250204125328.csv to csv...
+2025-02-04 12:53:51.8022 Info Convert invoice_payment_2_20250204125328.csv to csv done
+2025-02-04 12:53:51.8108 Info End Job BV1-PICKUP - invoice_payment JobId: df2a290287f64ae0a06647f11c4ead00. Duration 2 seconds
+2025-02-04 12:53:51.8108 Info =====================================================
+2025-02-04 12:53:51.8108 Info task invoice_payment Done
+2025-02-04 12:53:51.8108 Info task invoice_credit_note
+2025-02-04 12:53:51.8108 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 12:53:51.8108 Info Starting Job BV1-PICKUP - invoice_credit_note JobId: df2a290287f64ae0a06647f11c4ead00 => invoice_credit_note
+2025-02-04 12:53:52.4187 Info ----------invoice_credit_note::Query for CSV----------
+2025-02-04 12:53:52.4218 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 12:53:29
+2025-02-04 12:53:52.4218 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-02-04 12:53:52.4218 Info ---------Collection data invoice_credit_note---------------
+2025-02-04 12:53:53.2373 Info Collect data invoice_credit_note not found
+2025-02-04 12:53:53.2373 Info Converting invoice_credit_note_2_20250204125328.csv to csv...
+2025-02-04 12:53:53.2373 Info Convert invoice_credit_note_2_20250204125328.csv to csv done
+2025-02-04 12:53:53.2373 Info End Job BV1-PICKUP - invoice_credit_note JobId: df2a290287f64ae0a06647f11c4ead00. Duration 1 seconds
+2025-02-04 12:53:53.2478 Info =====================================================
+2025-02-04 12:53:53.2478 Info task invoice_credit_note Done
+2025-02-04 12:53:53.2478 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 12:54:53.6714 Info Is Upload S3: True
+2025-02-04 12:54:57.2858 Info Call method: UploadCsvToS3Async
+2025-02-04 12:54:57.3020 Info Processing Upload next_gen/bv1/inbound/hms/transaction transaction_9448_20250204125328.zip to S3
+2025-02-04 12:55:16.2934 Info Upload to S3 src-export-misi-qa transaction_9448_20250204125328.zip Success.
+2025-02-04 12:55:16.2954 Info Process Upload transaction_9448_20250204125328.zip to S3 Done
+2025-02-04 12:55:16.2954 Info Processing Upload next_gen/bv1/inbound/hms_backup/transaction transaction_9448_20250204125328.zip to S3
+2025-02-04 12:55:16.4210 Info Upload to S3 src-export-misi-qa transaction_9448_20250204125328.zip Success.
+2025-02-04 12:55:16.4210 Info Process Upload transaction_9448_20250204125328.zip to S3 Done
+2025-02-04 12:55:16.4210 Info delete temp file csv invoice_credit_note_9448_20250204125328.csv
+2025-02-04 12:55:16.4210 Info delete temp file csv invoice_payment_9448_20250204125328.csv
+2025-02-04 12:55:16.4210 Info delete temp file csv payment_9448_20250204125328.csv
+2025-02-04 12:55:16.4210 Info delete temp file csv po_9448_20250204125328.csv
+2025-02-04 12:55:16.4210 Info delete temp file csv po_credit_note_9448_20250204125328.csv
+2025-02-04 12:55:16.4374 Info delete temp file csv po_credit_note_product_9448_20250204125328.csv
+2025-02-04 12:55:16.4374 Info delete temp file csv po_movement_9448_20250204125328.csv
+2025-02-04 12:55:16.4374 Info delete temp file csv po_movement_product_9448_20250204125328.csv
+2025-02-04 12:55:16.4374 Info delete temp file csv po_product_9448_20250204125328.csv
+2025-02-04 12:55:16.4374 Info delete temp file csv so_9448_20250204125328.csv
+2025-02-04 12:55:16.4374 Info delete temp file csv so_invoice_9448_20250204125328.csv
+2025-02-04 12:55:16.4530 Info delete temp file csv so_invoice_product_9448_20250204125328.csv
+2025-02-04 12:55:16.4530 Info delete temp file csv so_movement_9448_20250204125328.csv
+2025-02-04 12:55:16.4530 Info delete temp file csv so_movement_product_9448_20250204125328.csv
+2025-02-04 12:55:16.4530 Info delete temp file csv so_product_9448_20250204125328.csv
+2025-02-04 12:55:16.4530 Info move file transaction_9448_20250204125328.zip to backup
+2025-02-04 12:55:16.4530 Info exec so_9448_20250204125328.csv in 3.1504029 seconds
+2025-02-04 12:55:16.4530 Info exec so_product_9448_20250204125328.csv in 1.0745713 seconds
+2025-02-04 12:55:16.4670 Info exec so_invoice_9448_20250204125328.csv in 1.1865805 seconds
+2025-02-04 12:55:16.4670 Info exec so_invoice_product_9448_20250204125328.csv in 1.1254282 seconds
+2025-02-04 12:55:16.4670 Info exec so_movement_9448_20250204125328.csv in 0.9112757 seconds
+2025-02-04 12:55:16.4670 Info exec so_movement_product_9448_20250204125328.csv in 0.9215806 seconds
+2025-02-04 12:55:16.4670 Info exec po_9448_20250204125328.csv in 1.2014084 seconds
+2025-02-04 12:55:16.4670 Info exec po_product_9448_20250204125328.csv in 1.2312501 seconds
+2025-02-04 12:55:16.4670 Info exec po_credit_note_9448_20250204125328.csv in 0.9428244 seconds
+2025-02-04 12:55:16.4670 Info exec po_credit_note_product_9448_20250204125328.csv in 1.0187776 seconds
+2025-02-04 12:55:16.4670 Info exec po_movement_9448_20250204125328.csv in 0.9021203 seconds
+2025-02-04 12:55:16.4670 Info exec po_movement_product_9448_20250204125328.csv in 0.9166445 seconds
+2025-02-04 12:55:16.4670 Info exec payment_9448_20250204125328.csv in 1.4249605 seconds
+2025-02-04 12:55:16.4670 Info exec invoice_payment_9448_20250204125328.csv in 2.8277266 seconds
+2025-02-04 12:55:16.4816 Info exec invoice_credit_note_9448_20250204125328.csv in 1.4244392 seconds
+2025-02-04 12:55:16.4816 Info exec pickup_9448_20250204125328.zip in 107.3898832 seconds
+2025-02-04 13:01:38.2485 Info Starting Job BV1-PICKUP - pickup_po JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => pickup_po
+2025-02-04 13:01:38.8409 Info ----------pickup_po::Query for CSV----------
+2025-02-04 13:01:38.8433 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:38.8433 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 13:01:38.8433 Info ---------Collection data pickup_po---------------
+2025-02-04 13:01:39.3852 Info Collect data pickup_po not found
+2025-02-04 13:01:39.3882 Info Converting po_2_20250204130126.csv to csv...
+2025-02-04 13:01:39.3882 Info Convert po_2_20250204130126.csv to csv done
+2025-02-04 13:01:39.3882 Info End Job BV1-PICKUP - pickup_po JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 1 seconds
+2025-02-04 13:01:39.3882 Info =====================================================
+2025-02-04 13:01:39.3882 Info task pickup_po Done
+2025-02-04 13:01:39.3882 Info task pickup_po_product
+2025-02-04 13:01:39.3882 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 13:01:39.3882 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => pickup_po_product
+2025-02-04 13:01:39.9883 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 13:01:39.9883 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:39.9883 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 13:01:39.9883 Info ---------Collection data pickup_po_product---------------
+2025-02-04 13:01:40.5488 Info Collect data pickup_po_product not found
+2025-02-04 13:01:40.5488 Info Converting po_product_2_20250204130126.csv to csv...
+2025-02-04 13:01:40.5488 Info Convert po_product_2_20250204130126.csv to csv done
+2025-02-04 13:01:40.5488 Info End Job BV1-PICKUP - pickup_po_product JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 1 seconds
+2025-02-04 13:01:40.5488 Info =====================================================
+2025-02-04 13:01:40.5488 Info task pickup_po_product Done
+2025-02-04 13:01:40.5488 Info task pickup_po_credit_note
+2025-02-04 13:01:40.5488 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 13:01:40.5488 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => pickup_po_credit_note
+2025-02-04 13:01:41.1853 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 13:01:41.1853 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:41.1853 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 13:01:41.1853 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 13:01:41.5298 Info Collect data pickup_po_credit_note not found
+2025-02-04 13:01:41.5298 Info Converting po_credit_note_2_20250204130126.csv to csv...
+2025-02-04 13:01:41.5298 Info Convert po_credit_note_2_20250204130126.csv to csv done
+2025-02-04 13:01:41.5298 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 0 seconds
+2025-02-04 13:01:41.5298 Info =====================================================
+2025-02-04 13:01:41.5298 Info task pickup_po_credit_note Done
+2025-02-04 13:01:41.5298 Info task pickup_po_credit_note_product
+2025-02-04 13:01:41.5298 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 13:01:41.5298 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => pickup_po_credit_note_product
+2025-02-04 13:01:42.1962 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 13:01:42.1962 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:42.1962 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 13:01:42.1962 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 13:01:42.5400 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 13:01:42.5400 Info Converting po_credit_note_product_2_20250204130126.csv to csv...
+2025-02-04 13:01:42.5400 Info Convert po_credit_note_product_2_20250204130126.csv to csv done
+2025-02-04 13:01:42.5456 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 1 seconds
+2025-02-04 13:01:42.5456 Info =====================================================
+2025-02-04 13:01:42.5456 Info task pickup_po_credit_note_product Done
+2025-02-04 13:01:42.5456 Info task pickup_po_movement
+2025-02-04 13:01:42.5456 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 13:01:42.5456 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => pickup_po_movement
+2025-02-04 13:01:43.1551 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 13:01:43.1551 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:43.1551 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 13:01:43.1551 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 13:01:43.5116 Info Collect data pickup_po_movement not found
+2025-02-04 13:01:43.5130 Info Converting po_movement_2_20250204130126.csv to csv...
+2025-02-04 13:01:43.5130 Info Convert po_movement_2_20250204130126.csv to csv done
+2025-02-04 13:01:43.5130 Info End Job BV1-PICKUP - pickup_po_movement JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 0 seconds
+2025-02-04 13:01:43.5130 Info =====================================================
+2025-02-04 13:01:43.5130 Info task pickup_po_movement Done
+2025-02-04 13:01:43.5130 Info task pickup_po_movement_product
+2025-02-04 13:01:43.5130 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 13:01:43.5130 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => pickup_po_movement_product
+2025-02-04 13:01:44.1138 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 13:01:44.1138 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:44.1138 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 13:01:44.1138 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 13:01:44.4393 Info Collect data pickup_po_movement_product not found
+2025-02-04 13:01:44.4393 Info Converting po_movement_product_2_20250204130126.csv to csv...
+2025-02-04 13:01:44.4393 Info Convert po_movement_product_2_20250204130126.csv to csv done
+2025-02-04 13:01:44.4393 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 0 seconds
+2025-02-04 13:01:44.4393 Info =====================================================
+2025-02-04 13:01:44.4393 Info task pickup_po_movement_product Done
+2025-02-04 13:01:44.4393 Info task payment
+2025-02-04 13:01:44.4393 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 13:01:44.4393 Info Starting Job BV1-PICKUP - payment JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => payment
+2025-02-04 13:01:45.0384 Info ----------payment::Query for CSV----------
+2025-02-04 13:01:45.0384 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:45.0384 Info ----------payment::Query for CSV Done----------
+2025-02-04 13:01:45.0384 Info ---------Collection data payment---------------
+2025-02-04 13:01:45.7764 Info Collect data payment not found
+2025-02-04 13:01:45.7764 Info Converting payment_2_20250204130126.csv to csv...
+2025-02-04 13:01:45.7764 Info Convert payment_2_20250204130126.csv to csv done
+2025-02-04 13:01:45.7824 Info End Job BV1-PICKUP - payment JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 1 seconds
+2025-02-04 13:01:45.7824 Info =====================================================
+2025-02-04 13:01:45.7824 Info task payment Done
+2025-02-04 13:01:45.7824 Info task invoice_payment
+2025-02-04 13:01:45.7824 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 13:01:45.7824 Info Starting Job BV1-PICKUP - invoice_payment JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => invoice_payment
+2025-02-04 13:01:46.3791 Info ----------invoice_payment::Query for CSV----------
+2025-02-04 13:01:46.3791 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:46.3791 Info ----------invoice_payment::Query for CSV Done----------
+2025-02-04 13:01:46.3791 Info ---------Collection data invoice_payment---------------
+2025-02-04 13:01:48.6106 Info Collect data invoice_payment not found
+2025-02-04 13:01:48.6106 Info Converting invoice_payment_2_20250204130126.csv to csv...
+2025-02-04 13:01:48.6106 Info Convert invoice_payment_2_20250204130126.csv to csv done
+2025-02-04 13:01:48.6106 Info End Job BV1-PICKUP - invoice_payment JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 2 seconds
+2025-02-04 13:01:48.6106 Info =====================================================
+2025-02-04 13:01:48.6106 Info task invoice_payment Done
+2025-02-04 13:01:48.6106 Info task invoice_credit_note
+2025-02-04 13:01:48.6106 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 13:01:48.6106 Info Starting Job BV1-PICKUP - invoice_credit_note JobId: 43bc8d5bfdc64d0ca89a08d87d37121e => invoice_credit_note
+2025-02-04 13:01:49.2082 Info ----------invoice_credit_note::Query for CSV----------
+2025-02-04 13:01:49.2082 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:01:26
+2025-02-04 13:01:49.2082 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-02-04 13:01:49.2082 Info ---------Collection data invoice_credit_note---------------
+2025-02-04 13:01:50.0752 Info Collect data invoice_credit_note not found
+2025-02-04 13:01:50.0767 Info Converting invoice_credit_note_2_20250204130126.csv to csv...
+2025-02-04 13:01:50.0767 Info Convert invoice_credit_note_2_20250204130126.csv to csv done
+2025-02-04 13:01:50.0767 Info End Job BV1-PICKUP - invoice_credit_note JobId: 43bc8d5bfdc64d0ca89a08d87d37121e. Duration 1 seconds
+2025-02-04 13:01:50.0767 Info =====================================================
+2025-02-04 13:01:50.0767 Info task invoice_credit_note Done
+2025-02-04 13:01:50.0767 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 13:03:24.3801 Info Is Upload S3: True
+2025-02-04 13:03:28.6357 Info Call method: UploadCsvToS3Async
+2025-02-04 13:03:28.6398 Info Processing Upload next_gen/bv1/inbound/hms/transaction transaction_9449_20250204130126.zip to S3
+2025-02-04 13:03:29.7786 Info Upload to S3 src-export-misi-qa transaction_9449_20250204130126.zip Success.
+2025-02-04 13:03:29.7786 Info Process Upload transaction_9449_20250204130126.zip to S3 Done
+2025-02-04 13:03:29.7786 Info Processing Upload next_gen/bv1/inbound/hms_backup/transaction transaction_9449_20250204130126.zip to S3
+2025-02-04 13:03:29.9073 Info Upload to S3 src-export-misi-qa transaction_9449_20250204130126.zip Success.
+2025-02-04 13:03:29.9073 Info Process Upload transaction_9449_20250204130126.zip to S3 Done
+2025-02-04 13:04:53.2361 Info Starting Job BV1-PICKUP - pickup_po JobId: 652ade695ee4413591ef28dab04bdaa8 => pickup_po
+2025-02-04 13:04:53.8381 Info ----------pickup_po::Query for CSV----------
+2025-02-04 13:04:53.8421 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:04:53.8421 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 13:04:53.8421 Info ---------Collection data pickup_po---------------
+2025-02-04 13:04:54.4409 Info Collect data pickup_po not found
+2025-02-04 13:04:54.4409 Info Converting po_2_20250204130441.csv to csv...
+2025-02-04 13:04:54.4409 Info Convert po_2_20250204130441.csv to csv done
+2025-02-04 13:04:54.4542 Info End Job BV1-PICKUP - pickup_po JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 1 seconds
+2025-02-04 13:04:54.4542 Info =====================================================
+2025-02-04 13:04:54.4542 Info task pickup_po Done
+2025-02-04 13:04:54.4542 Info task pickup_po_product
+2025-02-04 13:04:54.4542 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 13:04:54.4542 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 652ade695ee4413591ef28dab04bdaa8 => pickup_po_product
+2025-02-04 13:04:55.0590 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 13:04:55.0611 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:04:55.0611 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 13:04:55.0611 Info ---------Collection data pickup_po_product---------------
+2025-02-04 13:04:55.6047 Info Collect data pickup_po_product not found
+2025-02-04 13:04:55.6075 Info Converting po_product_2_20250204130441.csv to csv...
+2025-02-04 13:04:55.6075 Info Convert po_product_2_20250204130441.csv to csv done
+2025-02-04 13:04:55.6075 Info End Job BV1-PICKUP - pickup_po_product JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 1 seconds
+2025-02-04 13:04:55.6075 Info =====================================================
+2025-02-04 13:04:55.6075 Info task pickup_po_product Done
+2025-02-04 13:04:55.6236 Info task pickup_po_credit_note
+2025-02-04 13:04:55.6236 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 13:04:55.6236 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 652ade695ee4413591ef28dab04bdaa8 => pickup_po_credit_note
+2025-02-04 13:04:56.2242 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 13:04:56.2242 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:04:56.2242 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 13:04:56.2242 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 13:04:56.5621 Info Collect data pickup_po_credit_note not found
+2025-02-04 13:04:56.5621 Info Converting po_credit_note_2_20250204130441.csv to csv...
+2025-02-04 13:04:56.5621 Info Convert po_credit_note_2_20250204130441.csv to csv done
+2025-02-04 13:04:56.5621 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 0 seconds
+2025-02-04 13:04:56.5754 Info =====================================================
+2025-02-04 13:04:56.5754 Info task pickup_po_credit_note Done
+2025-02-04 13:04:56.5754 Info task pickup_po_credit_note_product
+2025-02-04 13:04:56.5754 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 13:04:56.5754 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 652ade695ee4413591ef28dab04bdaa8 => pickup_po_credit_note_product
+2025-02-04 13:04:57.1783 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 13:04:57.1783 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:04:57.1783 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 13:04:57.1851 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 13:04:57.5383 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 13:04:57.5383 Info Converting po_credit_note_product_2_20250204130441.csv to csv...
+2025-02-04 13:04:57.5383 Info Convert po_credit_note_product_2_20250204130441.csv to csv done
+2025-02-04 13:04:57.5489 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 0 seconds
+2025-02-04 13:04:57.5489 Info =====================================================
+2025-02-04 13:04:57.5489 Info task pickup_po_credit_note_product Done
+2025-02-04 13:04:57.5489 Info task pickup_po_movement
+2025-02-04 13:04:57.5489 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 13:04:57.5489 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 652ade695ee4413591ef28dab04bdaa8 => pickup_po_movement
+2025-02-04 13:04:58.1542 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 13:04:58.1542 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:04:58.1542 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 13:04:58.1542 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 13:04:58.4552 Info Collect data pickup_po_movement not found
+2025-02-04 13:04:58.4552 Info Converting po_movement_2_20250204130441.csv to csv...
+2025-02-04 13:04:58.4552 Info Convert po_movement_2_20250204130441.csv to csv done
+2025-02-04 13:04:58.4684 Info End Job BV1-PICKUP - pickup_po_movement JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 0 seconds
+2025-02-04 13:04:58.4684 Info =====================================================
+2025-02-04 13:04:58.4684 Info task pickup_po_movement Done
+2025-02-04 13:04:58.4684 Info task pickup_po_movement_product
+2025-02-04 13:04:58.4684 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 13:04:58.4684 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 652ade695ee4413591ef28dab04bdaa8 => pickup_po_movement_product
+2025-02-04 13:04:59.0927 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 13:04:59.0927 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:04:59.0927 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 13:04:59.0927 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 13:04:59.4089 Info Collect data pickup_po_movement_product not found
+2025-02-04 13:04:59.4089 Info Converting po_movement_product_2_20250204130441.csv to csv...
+2025-02-04 13:04:59.4089 Info Convert po_movement_product_2_20250204130441.csv to csv done
+2025-02-04 13:04:59.4089 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 0 seconds
+2025-02-04 13:04:59.4197 Info =====================================================
+2025-02-04 13:04:59.4197 Info task pickup_po_movement_product Done
+2025-02-04 13:04:59.4197 Info task payment
+2025-02-04 13:04:59.4197 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 13:04:59.4197 Info Starting Job BV1-PICKUP - payment JobId: 652ade695ee4413591ef28dab04bdaa8 => payment
+2025-02-04 13:05:00.0276 Info ----------payment::Query for CSV----------
+2025-02-04 13:05:00.0308 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:05:00.0308 Info ----------payment::Query for CSV Done----------
+2025-02-04 13:05:00.0308 Info ---------Collection data payment---------------
+2025-02-04 13:05:00.7536 Info Collect data payment not found
+2025-02-04 13:05:00.7536 Info Converting payment_2_20250204130441.csv to csv...
+2025-02-04 13:05:00.7536 Info Convert payment_2_20250204130441.csv to csv done
+2025-02-04 13:05:00.7642 Info End Job BV1-PICKUP - payment JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 1 seconds
+2025-02-04 13:05:00.7642 Info =====================================================
+2025-02-04 13:05:00.7642 Info task payment Done
+2025-02-04 13:05:00.7642 Info task invoice_payment
+2025-02-04 13:05:00.7642 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 13:05:00.7642 Info Starting Job BV1-PICKUP - invoice_payment JobId: 652ade695ee4413591ef28dab04bdaa8 => invoice_payment
+2025-02-04 13:05:01.3971 Info ----------invoice_payment::Query for CSV----------
+2025-02-04 13:05:01.3971 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:05:01.3971 Info ----------invoice_payment::Query for CSV Done----------
+2025-02-04 13:05:01.3971 Info ---------Collection data invoice_payment---------------
+2025-02-04 13:05:03.6783 Info Collect data invoice_payment not found
+2025-02-04 13:05:03.6783 Info Converting invoice_payment_2_20250204130441.csv to csv...
+2025-02-04 13:05:03.6783 Info Convert invoice_payment_2_20250204130441.csv to csv done
+2025-02-04 13:05:03.6909 Info End Job BV1-PICKUP - invoice_payment JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 2 seconds
+2025-02-04 13:05:03.6909 Info =====================================================
+2025-02-04 13:05:03.6909 Info task invoice_payment Done
+2025-02-04 13:05:03.6909 Info task invoice_credit_note
+2025-02-04 13:05:03.7020 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 13:05:03.7020 Info Starting Job BV1-PICKUP - invoice_credit_note JobId: 652ade695ee4413591ef28dab04bdaa8 => invoice_credit_note
+2025-02-04 13:05:04.3025 Info ----------invoice_credit_note::Query for CSV----------
+2025-02-04 13:05:04.3025 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:04:41
+2025-02-04 13:05:04.3025 Info ----------invoice_credit_note::Query for CSV Done----------
+2025-02-04 13:05:04.3025 Info ---------Collection data invoice_credit_note---------------
+2025-02-04 13:05:05.1646 Info Collect data invoice_credit_note not found
+2025-02-04 13:05:05.1646 Info Converting invoice_credit_note_2_20250204130441.csv to csv...
+2025-02-04 13:05:05.1703 Info Convert invoice_credit_note_2_20250204130441.csv to csv done
+2025-02-04 13:05:05.1703 Info End Job BV1-PICKUP - invoice_credit_note JobId: 652ade695ee4413591ef28dab04bdaa8. Duration 1 seconds
+2025-02-04 13:05:05.1703 Info =====================================================
+2025-02-04 13:05:05.1703 Info task invoice_credit_note Done
+2025-02-04 13:05:05.1703 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 13:36:55.1839 Info Starting Job BV1-PICKUP - pickup_po JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_po
+2025-02-04 13:36:55.8196 Info ----------pickup_po::Query for CSV----------
+2025-02-04 13:36:55.8196 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:36:55.8261 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 13:36:55.8261 Info ---------Collection data pickup_po---------------
+2025-02-04 13:36:56.3429 Info Collect data pickup_po not found
+2025-02-04 13:36:56.3429 Info Converting po_2_20250204133601.csv to csv...
+2025-02-04 13:36:56.3429 Info Convert po_2_20250204133601.csv to csv done
+2025-02-04 13:36:56.3585 Info End Job BV1-PICKUP - pickup_po JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 1 seconds
+2025-02-04 13:36:56.3585 Info =====================================================
+2025-02-04 13:36:56.3585 Info task pickup_po Done
+2025-02-04 13:36:56.3585 Info task pickup_po_product
+2025-02-04 13:36:56.3585 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 13:36:56.3585 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_po_product
+2025-02-04 13:36:56.9802 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 13:36:56.9802 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:36:56.9858 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 13:36:56.9858 Info ---------Collection data pickup_po_product---------------
+2025-02-04 13:36:57.5280 Info Collect data pickup_po_product not found
+2025-02-04 13:36:57.5300 Info Converting po_product_2_20250204133601.csv to csv...
+2025-02-04 13:36:57.5300 Info Convert po_product_2_20250204133601.csv to csv done
+2025-02-04 13:36:57.5300 Info End Job BV1-PICKUP - pickup_po_product JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 1 seconds
+2025-02-04 13:36:57.5300 Info =====================================================
+2025-02-04 13:36:57.5456 Info task pickup_po_product Done
+2025-02-04 13:36:57.5456 Info task pickup_po_credit_note
+2025-02-04 13:36:57.5456 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 13:36:57.5456 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_po_credit_note
+2025-02-04 13:36:58.1937 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 13:36:58.1937 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:36:58.1937 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 13:36:58.1937 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 13:36:58.5303 Info Collect data pickup_po_credit_note not found
+2025-02-04 13:36:58.5303 Info Converting po_credit_note_2_20250204133601.csv to csv...
+2025-02-04 13:36:58.5303 Info Convert po_credit_note_2_20250204133601.csv to csv done
+2025-02-04 13:36:58.5441 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 0 seconds
+2025-02-04 13:36:58.5441 Info =====================================================
+2025-02-04 13:36:58.5441 Info task pickup_po_credit_note Done
+2025-02-04 13:36:58.5441 Info task pickup_po_credit_note_product
+2025-02-04 13:36:58.5441 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 13:36:58.5441 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_po_credit_note_product
+2025-02-04 13:36:59.1738 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 13:36:59.1738 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:36:59.1738 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 13:36:59.1738 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 13:36:59.5143 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 13:36:59.5143 Info Converting po_credit_note_product_2_20250204133601.csv to csv...
+2025-02-04 13:36:59.5143 Info Convert po_credit_note_product_2_20250204133601.csv to csv done
+2025-02-04 13:36:59.5143 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 0 seconds
+2025-02-04 13:36:59.5143 Info =====================================================
+2025-02-04 13:36:59.5290 Info task pickup_po_credit_note_product Done
+2025-02-04 13:36:59.5290 Info task pickup_po_movement
+2025-02-04 13:36:59.5290 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 13:36:59.5290 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_po_movement
+2025-02-04 13:37:00.1573 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 13:37:00.1573 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:37:00.1573 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 13:37:00.1573 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 13:37:00.4636 Info Collect data pickup_po_movement not found
+2025-02-04 13:37:00.4636 Info Converting po_movement_2_20250204133601.csv to csv...
+2025-02-04 13:37:00.4666 Info Convert po_movement_2_20250204133601.csv to csv done
+2025-02-04 13:37:00.4666 Info End Job BV1-PICKUP - pickup_po_movement JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 0 seconds
+2025-02-04 13:37:00.4666 Info =====================================================
+2025-02-04 13:37:00.4666 Info task pickup_po_movement Done
+2025-02-04 13:37:00.4666 Info task pickup_po_movement_product
+2025-02-04 13:37:00.4666 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 13:37:00.4666 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_po_movement_product
+2025-02-04 13:37:01.1158 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 13:37:01.1158 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:37:01.1158 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 13:37:01.1236 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 13:37:01.4562 Info Collect data pickup_po_movement_product not found
+2025-02-04 13:37:01.4562 Info Converting po_movement_product_2_20250204133601.csv to csv...
+2025-02-04 13:37:01.4562 Info Convert po_movement_product_2_20250204133601.csv to csv done
+2025-02-04 13:37:01.4671 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 0 seconds
+2025-02-04 13:37:01.4671 Info =====================================================
+2025-02-04 13:37:01.4671 Info task pickup_po_movement_product Done
+2025-02-04 13:37:01.4671 Info task pickup_payment
+2025-02-04 13:37:01.4671 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 13:37:01.4671 Info Starting Job BV1-PICKUP - pickup_payment JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_payment
+2025-02-04 13:37:02.1093 Info ----------pickup_payment::Query for CSV----------
+2025-02-04 13:37:02.1093 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:37:02.1093 Info ----------pickup_payment::Query for CSV Done----------
+2025-02-04 13:37:02.1093 Info ---------Collection data pickup_payment---------------
+2025-02-04 13:37:03.0829 Info Collect data pickup_payment not found
+2025-02-04 13:37:03.0829 Info Converting payment_2_20250204133601.csv to csv...
+2025-02-04 13:37:03.0829 Info Convert payment_2_20250204133601.csv to csv done
+2025-02-04 13:37:03.0955 Info End Job BV1-PICKUP - pickup_payment JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 1 seconds
+2025-02-04 13:37:03.0955 Info =====================================================
+2025-02-04 13:37:03.0955 Info task pickup_payment Done
+2025-02-04 13:37:03.0955 Info task pickup_invoice_payment
+2025-02-04 13:37:03.0955 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 13:37:03.0955 Info Starting Job BV1-PICKUP - pickup_invoice_payment JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_invoice_payment
+2025-02-04 13:37:03.7290 Info ----------pickup_invoice_payment::Query for CSV----------
+2025-02-04 13:37:03.7320 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:37:03.7320 Info ----------pickup_invoice_payment::Query for CSV Done----------
+2025-02-04 13:37:03.7320 Info ---------Collection data pickup_invoice_payment---------------
+2025-02-04 13:37:05.9363 Info Collect data pickup_invoice_payment not found
+2025-02-04 13:37:05.9363 Info Converting invoice_payment_2_20250204133601.csv to csv...
+2025-02-04 13:37:05.9363 Info Convert invoice_payment_2_20250204133601.csv to csv done
+2025-02-04 13:37:05.9363 Info End Job BV1-PICKUP - pickup_invoice_payment JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 2 seconds
+2025-02-04 13:37:05.9519 Info =====================================================
+2025-02-04 13:37:05.9519 Info task pickup_invoice_payment Done
+2025-02-04 13:37:05.9519 Info task pickup_invoice_credit_note
+2025-02-04 13:37:05.9519 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 13:37:05.9519 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 0c6697f0d6094d13ac5fb16737955be1 => pickup_invoice_credit_note
+2025-02-04 13:37:06.5827 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-02-04 13:37:06.5827 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:36:01
+2025-02-04 13:37:06.5827 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-02-04 13:37:06.5827 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-02-04 13:37:07.3635 Info Collect data pickup_invoice_credit_note not found
+2025-02-04 13:37:07.3635 Info Converting invoice_credit_note_2_20250204133601.csv to csv...
+2025-02-04 13:37:07.3635 Info Convert invoice_credit_note_2_20250204133601.csv to csv done
+2025-02-04 13:37:07.3766 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 0c6697f0d6094d13ac5fb16737955be1. Duration 1 seconds
+2025-02-04 13:37:07.3766 Info =====================================================
+2025-02-04 13:37:07.3766 Info task pickup_invoice_credit_note Done
+2025-02-04 13:37:07.3766 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 13:37:42.4097 Info Is Upload S3: True
+2025-02-04 13:37:44.3517 Info Call method: UploadCsvToS3Async
+2025-02-04 13:37:44.3872 Info Processing Upload next_gen/bv1/inbound/hms/transaction transaction_9449_20250204133601.zip to S3
+2025-02-04 13:37:46.2367 Info Upload to S3 src-export-misi-qa transaction_9449_20250204133601.zip Success.
+2025-02-04 13:37:46.2367 Info Process Upload transaction_9449_20250204133601.zip to S3 Done
+2025-02-04 13:37:46.2367 Info Processing Upload next_gen/bv1/inbound/hms_backup/transaction transaction_9449_20250204133601.zip to S3
+2025-02-04 13:37:46.3891 Info Upload to S3 src-export-misi-qa transaction_9449_20250204133601.zip Success.
+2025-02-04 13:37:46.3891 Info Process Upload transaction_9449_20250204133601.zip to S3 Done
+2025-02-04 13:38:14.2500 Info delete temp file csv invoice_credit_note_9449_20250204133601.csv
+2025-02-04 13:38:14.5298 Info delete temp file csv invoice_payment_9449_20250204133601.csv
+2025-02-04 13:38:14.8237 Info delete temp file csv payment_9449_20250204133601.csv
+2025-02-04 13:38:15.1485 Info delete temp file csv po_9449_20250204133601.csv
+2025-02-04 13:38:15.4629 Info delete temp file csv po_credit_note_9449_20250204133601.csv
+2025-02-04 13:38:15.8043 Info delete temp file csv po_credit_note_product_9449_20250204133601.csv
+2025-02-04 13:38:16.1585 Info delete temp file csv po_movement_9449_20250204133601.csv
+2025-02-04 13:38:16.4920 Info delete temp file csv po_movement_product_9449_20250204133601.csv
+2025-02-04 13:38:16.8119 Info delete temp file csv po_product_9449_20250204133601.csv
+2025-02-04 13:38:17.1245 Info delete temp file csv so_9449_20250204133601.csv
+2025-02-04 13:38:17.4787 Info delete temp file csv so_invoice_9449_20250204133601.csv
+2025-02-04 13:38:17.7861 Info delete temp file csv so_invoice_product_9449_20250204133601.csv
+2025-02-04 13:38:19.5286 Info delete temp file csv so_movement_9449_20250204133601.csv
+2025-02-04 13:38:19.8021 Info delete temp file csv so_movement_product_9449_20250204133601.csv
+2025-02-04 13:38:20.1225 Info delete temp file csv so_product_9449_20250204133601.csv
+2025-02-04 13:38:34.9220 Info move file transaction_9449_20250204133601.zip to backup
+2025-02-04 13:38:47.8977 Info exec so_9449_20250204133601.csv in 39.8931215 seconds
+2025-02-04 13:38:47.8977 Info exec so_product_9449_20250204133601.csv in 5.3012113 seconds
+2025-02-04 13:38:47.8977 Info exec so_invoice_9449_20250204133601.csv in 1.2305883 seconds
+2025-02-04 13:38:47.8977 Info exec so_invoice_product_9449_20250204133601.csv in 1.1567754 seconds
+2025-02-04 13:38:47.8977 Info exec so_movement_9449_20250204133601.csv in 0.95279 seconds
+2025-02-04 13:38:47.9054 Info exec so_movement_product_9449_20250204133601.csv in 0.9417402 seconds
+2025-02-04 13:38:47.9054 Info exec po_9449_20250204133601.csv in 1.1620821 seconds
+2025-02-04 13:38:47.9054 Info exec po_product_9449_20250204133601.csv in 1.1670365 seconds
+2025-02-04 13:38:47.9054 Info exec po_credit_note_9449_20250204133601.csv in 0.988297 seconds
+2025-02-04 13:38:47.9054 Info exec po_credit_note_product_9449_20250204133601.csv in 0.9686375 seconds
+2025-02-04 13:38:47.9054 Info exec po_movement_9449_20250204133601.csv in 0.9320505 seconds
+2025-02-04 13:38:47.9054 Info exec po_movement_product_9449_20250204133601.csv in 0.9848497 seconds
+2025-02-04 13:38:47.9054 Info exec payment_9449_20250204133601.csv in 1.6124909 seconds
+2025-02-04 13:38:47.9054 Info exec invoice_payment_9449_20250204133601.csv in 2.8388002 seconds
+2025-02-04 13:38:47.9054 Info exec invoice_credit_note_9449_20250204133601.csv in 1.4075173 seconds
+2025-02-04 13:38:47.9054 Info exec pickup_9449_20250204133601.zip in 158.0563252 seconds
+2025-02-04 13:40:03.7788 Info job data transaction. data found
+2025-02-04 13:40:05.6851 Info pickup_so total data : 2
+2025-02-04 13:40:06.7814 Info pickup_so_product total data : 28
+2025-02-04 13:40:27.9001 Info -------------------------------------Running parallel job for data transaction 0c6697f0d6094d13ac5fb16737955be1 done. total duration 240 seconds-------------------------------------
+2025-02-04 13:46:00.7267 Info Starting Job BV1-PICKUP - pickup_po JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_po
+2025-02-04 13:46:01.3593 Info ----------pickup_po::Query for CSV----------
+2025-02-04 13:46:01.3593 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:01.3843 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 13:46:01.3843 Info ---------Collection data pickup_po---------------
+2025-02-04 13:46:02.0280 Info Collect data pickup_po not found
+2025-02-04 13:46:02.0310 Info Converting po_2_20250204134547.csv to csv...
+2025-02-04 13:46:02.0310 Info Convert po_2_20250204134547.csv to csv done
+2025-02-04 13:46:02.0310 Info End Job BV1-PICKUP - pickup_po JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 1 seconds
+2025-02-04 13:46:02.0310 Info =====================================================
+2025-02-04 13:46:02.0448 Info task pickup_po Done
+2025-02-04 13:46:02.0448 Info task pickup_po_product
+2025-02-04 13:46:02.0448 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 13:46:02.0448 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_po_product
+2025-02-04 13:46:02.7650 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 13:46:02.7650 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:02.7650 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 13:46:02.7650 Info ---------Collection data pickup_po_product---------------
+2025-02-04 13:46:03.3190 Info Collect data pickup_po_product not found
+2025-02-04 13:46:03.3190 Info Converting po_product_2_20250204134547.csv to csv...
+2025-02-04 13:46:03.3190 Info Convert po_product_2_20250204134547.csv to csv done
+2025-02-04 13:46:03.3305 Info End Job BV1-PICKUP - pickup_po_product JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 1 seconds
+2025-02-04 13:46:03.3305 Info =====================================================
+2025-02-04 13:46:03.3305 Info task pickup_po_product Done
+2025-02-04 13:46:03.3305 Info task pickup_po_credit_note
+2025-02-04 13:46:03.3305 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 13:46:03.3305 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_po_credit_note
+2025-02-04 13:46:03.9896 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 13:46:03.9896 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:03.9896 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 13:46:03.9896 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 13:46:04.3807 Info Collect data pickup_po_credit_note not found
+2025-02-04 13:46:04.3807 Info Converting po_credit_note_2_20250204134547.csv to csv...
+2025-02-04 13:46:04.3807 Info Convert po_credit_note_2_20250204134547.csv to csv done
+2025-02-04 13:46:04.3923 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 1 seconds
+2025-02-04 13:46:04.3923 Info =====================================================
+2025-02-04 13:46:04.3923 Info task pickup_po_credit_note Done
+2025-02-04 13:46:04.3923 Info task pickup_po_credit_note_product
+2025-02-04 13:46:04.3923 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 13:46:04.3923 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_po_credit_note_product
+2025-02-04 13:46:05.0212 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 13:46:05.0212 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:05.0212 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 13:46:05.0212 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 13:46:05.3657 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 13:46:05.3657 Info Converting po_credit_note_product_2_20250204134547.csv to csv...
+2025-02-04 13:46:05.3657 Info Convert po_credit_note_product_2_20250204134547.csv to csv done
+2025-02-04 13:46:05.3773 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 0 seconds
+2025-02-04 13:46:05.3773 Info =====================================================
+2025-02-04 13:46:05.3773 Info task pickup_po_credit_note_product Done
+2025-02-04 13:46:05.3773 Info task pickup_po_movement
+2025-02-04 13:46:05.3773 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 13:46:05.3773 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_po_movement
+2025-02-04 13:46:06.0056 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 13:46:06.0056 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:06.0056 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 13:46:06.0056 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 13:46:06.3142 Info Collect data pickup_po_movement not found
+2025-02-04 13:46:06.3142 Info Converting po_movement_2_20250204134547.csv to csv...
+2025-02-04 13:46:06.3142 Info Convert po_movement_2_20250204134547.csv to csv done
+2025-02-04 13:46:06.3266 Info End Job BV1-PICKUP - pickup_po_movement JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 0 seconds
+2025-02-04 13:46:06.3266 Info =====================================================
+2025-02-04 13:46:06.3266 Info task pickup_po_movement Done
+2025-02-04 13:46:06.3266 Info task pickup_po_movement_product
+2025-02-04 13:46:06.3266 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 13:46:06.3266 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_po_movement_product
+2025-02-04 13:46:06.9443 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 13:46:06.9443 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:06.9443 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 13:46:06.9519 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 13:46:07.2681 Info Collect data pickup_po_movement_product not found
+2025-02-04 13:46:07.2681 Info Converting po_movement_product_2_20250204134547.csv to csv...
+2025-02-04 13:46:07.2944 Info Convert po_movement_product_2_20250204134547.csv to csv done
+2025-02-04 13:46:07.2944 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 0 seconds
+2025-02-04 13:46:07.2944 Info =====================================================
+2025-02-04 13:46:07.2944 Info task pickup_po_movement_product Done
+2025-02-04 13:46:07.2944 Info task pickup_payment
+2025-02-04 13:46:07.2944 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 13:46:07.3105 Info Starting Job BV1-PICKUP - pickup_payment JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_payment
+2025-02-04 13:46:08.3842 Info ----------pickup_payment::Query for CSV----------
+2025-02-04 13:46:08.3882 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:08.3882 Info ----------pickup_payment::Query for CSV Done----------
+2025-02-04 13:46:08.3882 Info ---------Collection data pickup_payment---------------
+2025-02-04 13:46:09.1026 Info Collect data pickup_payment not found
+2025-02-04 13:46:09.1026 Info Converting payment_2_20250204134547.csv to csv...
+2025-02-04 13:46:09.1082 Info Convert payment_2_20250204134547.csv to csv done
+2025-02-04 13:46:09.1082 Info End Job BV1-PICKUP - pickup_payment JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 1 seconds
+2025-02-04 13:46:09.1082 Info =====================================================
+2025-02-04 13:46:09.1082 Info task pickup_payment Done
+2025-02-04 13:46:09.1082 Info task pickup_invoice_payment
+2025-02-04 13:46:09.1082 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 13:46:09.1237 Info Starting Job BV1-PICKUP - pickup_invoice_payment JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_invoice_payment
+2025-02-04 13:46:09.7782 Info ----------pickup_invoice_payment::Query for CSV----------
+2025-02-04 13:46:09.7812 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:09.7812 Info ----------pickup_invoice_payment::Query for CSV Done----------
+2025-02-04 13:46:09.7812 Info ---------Collection data pickup_invoice_payment---------------
+2025-02-04 13:46:12.0278 Info Collect data pickup_invoice_payment not found
+2025-02-04 13:46:12.0297 Info Converting invoice_payment_2_20250204134547.csv to csv...
+2025-02-04 13:46:12.0297 Info Convert invoice_payment_2_20250204134547.csv to csv done
+2025-02-04 13:46:12.0297 Info End Job BV1-PICKUP - pickup_invoice_payment JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 2 seconds
+2025-02-04 13:46:12.0297 Info =====================================================
+2025-02-04 13:46:12.0297 Info task pickup_invoice_payment Done
+2025-02-04 13:46:12.0297 Info task pickup_invoice_credit_note
+2025-02-04 13:46:12.0457 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 13:46:12.0457 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 08ccd26d6c96467fa5fa54b1984c277a => pickup_invoice_credit_note
+2025-02-04 13:46:12.6523 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-02-04 13:46:12.6543 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 13:45:48
+2025-02-04 13:46:12.6543 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-02-04 13:46:12.6543 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-02-04 13:46:13.4770 Info Collect data pickup_invoice_credit_note not found
+2025-02-04 13:46:13.4770 Info Converting invoice_credit_note_2_20250204134547.csv to csv...
+2025-02-04 13:46:13.4830 Info Convert invoice_credit_note_2_20250204134547.csv to csv done
+2025-02-04 13:46:13.4830 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 08ccd26d6c96467fa5fa54b1984c277a. Duration 1 seconds
+2025-02-04 13:46:13.4830 Info =====================================================
+2025-02-04 13:46:13.4830 Info task pickup_invoice_credit_note Done
+2025-02-04 13:46:13.4830 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 13:46:30.9684 Info Is Upload S3: True
+2025-02-04 13:46:31.2789 Info Call method: UploadCsvToS3Async
+2025-02-04 13:46:31.2945 Info Processing Upload next_gen/bv1/inbound/hms/transaction transaction_9450_20250204134547.zip to S3
+2025-02-04 13:46:33.0813 Info Upload to S3 src-export-misi-qa transaction_9450_20250204134547.zip Success.
+2025-02-04 13:46:33.0813 Info Process Upload transaction_9450_20250204134547.zip to S3 Done
+2025-02-04 13:46:33.0813 Info Processing Upload next_gen/bv1/inbound/hms_backup/transaction transaction_9450_20250204134547.zip to S3
+2025-02-04 13:46:33.2196 Info Upload to S3 src-export-misi-qa transaction_9450_20250204134547.zip Success.
+2025-02-04 13:46:33.2196 Info Process Upload transaction_9450_20250204134547.zip to S3 Done
+2025-02-04 13:46:51.2919 Info delete temp file csv invoice_credit_note_9450_20250204134547.csv
+2025-02-04 13:46:51.2919 Info delete temp file csv invoice_payment_9450_20250204134547.csv
+2025-02-04 13:46:51.2969 Info delete temp file csv payment_9450_20250204134547.csv
+2025-02-04 13:46:51.2969 Info delete temp file csv po_9450_20250204134547.csv
+2025-02-04 13:46:51.2969 Info delete temp file csv po_credit_note_9450_20250204134547.csv
+2025-02-04 13:46:51.2969 Info delete temp file csv po_credit_note_product_9450_20250204134547.csv
+2025-02-04 13:46:51.2969 Info delete temp file csv po_movement_9450_20250204134547.csv
+2025-02-04 13:46:51.3112 Info delete temp file csv po_movement_product_9450_20250204134547.csv
+2025-02-04 13:46:51.3112 Info delete temp file csv po_product_9450_20250204134547.csv
+2025-02-04 13:46:51.3112 Info delete temp file csv so_9450_20250204134547.csv
+2025-02-04 13:46:51.3112 Info delete temp file csv so_invoice_9450_20250204134547.csv
+2025-02-04 13:46:51.3112 Info delete temp file csv so_invoice_product_9450_20250204134547.csv
+2025-02-04 13:46:51.3112 Info delete temp file csv so_movement_9450_20250204134547.csv
+2025-02-04 13:46:51.3274 Info delete temp file csv so_movement_product_9450_20250204134547.csv
+2025-02-04 13:46:51.3274 Info delete temp file csv so_product_9450_20250204134547.csv
+2025-02-04 13:47:37.3930 Info move file transaction_9450_20250204134547.zip to backup
+2025-02-04 13:47:55.1543 Info exec so_9450_20250204134547.csv in 3.0975623 seconds
+2025-02-04 13:47:55.1543 Info exec so_product_9450_20250204134547.csv in 1.111084 seconds
+2025-02-04 13:47:55.1543 Info exec so_invoice_9450_20250204134547.csv in 1.1725921 seconds
+2025-02-04 13:47:55.1543 Info exec so_invoice_product_9450_20250204134547.csv in 1.1529769 seconds
+2025-02-04 13:47:55.1543 Info exec so_movement_9450_20250204134547.csv in 0.933998 seconds
+2025-02-04 13:47:55.1543 Info exec so_movement_product_9450_20250204134547.csv in 0.9791959 seconds
+2025-02-04 13:47:55.1543 Info exec po_9450_20250204134547.csv in 1.3073027 seconds
+2025-02-04 13:47:55.1543 Info exec po_product_9450_20250204134547.csv in 1.2728724 seconds
+2025-02-04 13:47:55.1543 Info exec po_credit_note_9450_20250204134547.csv in 1.0499333 seconds
+2025-02-04 13:47:55.1543 Info exec po_credit_note_product_9450_20250204134547.csv in 0.9698763 seconds
+2025-02-04 13:47:55.1725 Info exec po_movement_9450_20250204134547.csv in 0.935184 seconds
+2025-02-04 13:47:55.1725 Info exec po_movement_product_9450_20250204134547.csv in 0.958376 seconds
+2025-02-04 13:47:55.1725 Info exec payment_9450_20250204134547.csv in 1.7956734 seconds
+2025-02-04 13:47:55.1725 Info exec invoice_payment_9450_20250204134547.csv in 2.9079734 seconds
+2025-02-04 13:47:55.1725 Info exec invoice_credit_note_9450_20250204134547.csv in 1.4352553 seconds
+2025-02-04 13:47:55.1725 Info exec pickup_9450_20250204134547.zip in 112.3024401 seconds
+2025-02-04 14:07:11.6702 Info Starting Job BV1-PICKUP - pickup_po JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_po
+2025-02-04 14:07:12.2841 Info ----------pickup_po::Query for CSV----------
+2025-02-04 14:07:12.2841 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:12.2841 Info ----------pickup_po::Query for CSV Done----------
+2025-02-04 14:07:12.2841 Info ---------Collection data pickup_po---------------
+2025-02-04 14:07:12.8351 Info Collect data pickup_po not found
+2025-02-04 14:07:12.8351 Info Converting po_2_20250204140658.csv to csv...
+2025-02-04 14:07:12.8351 Info Convert po_2_20250204140658.csv to csv done
+2025-02-04 14:07:12.8433 Info End Job BV1-PICKUP - pickup_po JobId: 149a81865bc549b48f94488a43bab0c3. Duration 1 seconds
+2025-02-04 14:07:12.8433 Info =====================================================
+2025-02-04 14:07:12.8433 Info task pickup_po Done
+2025-02-04 14:07:12.8433 Info task pickup_po_product
+2025-02-04 14:07:12.8433 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_product.config does not exist.
+2025-02-04 14:07:12.8433 Info Starting Job BV1-PICKUP - pickup_po_product JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_po_product
+2025-02-04 14:07:13.5370 Info ----------pickup_po_product::Query for CSV----------
+2025-02-04 14:07:13.5370 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:13.5445 Info ----------pickup_po_product::Query for CSV Done----------
+2025-02-04 14:07:13.5445 Info ---------Collection data pickup_po_product---------------
+2025-02-04 14:07:14.1419 Info Collect data pickup_po_product not found
+2025-02-04 14:07:14.1419 Info Converting po_product_2_20250204140658.csv to csv...
+2025-02-04 14:07:14.1419 Info Convert po_product_2_20250204140658.csv to csv done
+2025-02-04 14:07:14.1419 Info End Job BV1-PICKUP - pickup_po_product JobId: 149a81865bc549b48f94488a43bab0c3. Duration 1 seconds
+2025-02-04 14:07:14.1419 Info =====================================================
+2025-02-04 14:07:14.1419 Info task pickup_po_product Done
+2025-02-04 14:07:14.1555 Info task pickup_po_credit_note
+2025-02-04 14:07:14.1555 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note.config does not exist.
+2025-02-04 14:07:14.1555 Info Starting Job BV1-PICKUP - pickup_po_credit_note JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_po_credit_note
+2025-02-04 14:07:14.7728 Info ----------pickup_po_credit_note::Query for CSV----------
+2025-02-04 14:07:14.7728 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:14.7793 Info ----------pickup_po_credit_note::Query for CSV Done----------
+2025-02-04 14:07:14.7793 Info ---------Collection data pickup_po_credit_note---------------
+2025-02-04 14:07:15.1090 Info Collect data pickup_po_credit_note not found
+2025-02-04 14:07:15.1090 Info Converting po_credit_note_2_20250204140658.csv to csv...
+2025-02-04 14:07:15.1090 Info Convert po_credit_note_2_20250204140658.csv to csv done
+2025-02-04 14:07:15.1090 Info End Job BV1-PICKUP - pickup_po_credit_note JobId: 149a81865bc549b48f94488a43bab0c3. Duration 0 seconds
+2025-02-04 14:07:15.1090 Info =====================================================
+2025-02-04 14:07:15.1090 Info task pickup_po_credit_note Done
+2025-02-04 14:07:15.1090 Info task pickup_po_credit_note_product
+2025-02-04 14:07:15.1090 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_credit_note_product.config does not exist.
+2025-02-04 14:07:15.1231 Info Starting Job BV1-PICKUP - pickup_po_credit_note_product JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_po_credit_note_product
+2025-02-04 14:07:15.7852 Info ----------pickup_po_credit_note_product::Query for CSV----------
+2025-02-04 14:07:15.7852 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:15.7852 Info ----------pickup_po_credit_note_product::Query for CSV Done----------
+2025-02-04 14:07:15.7852 Info ---------Collection data pickup_po_credit_note_product---------------
+2025-02-04 14:07:16.1267 Info Collect data pickup_po_credit_note_product not found
+2025-02-04 14:07:16.1267 Info Converting po_credit_note_product_2_20250204140658.csv to csv...
+2025-02-04 14:07:16.1267 Info Convert po_credit_note_product_2_20250204140658.csv to csv done
+2025-02-04 14:07:16.1267 Info End Job BV1-PICKUP - pickup_po_credit_note_product JobId: 149a81865bc549b48f94488a43bab0c3. Duration 1 seconds
+2025-02-04 14:07:16.1267 Info =====================================================
+2025-02-04 14:07:16.1267 Info task pickup_po_credit_note_product Done
+2025-02-04 14:07:16.1267 Info task pickup_po_movement
+2025-02-04 14:07:16.1267 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement.config does not exist.
+2025-02-04 14:07:16.1267 Info Starting Job BV1-PICKUP - pickup_po_movement JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_po_movement
+2025-02-04 14:07:16.7436 Info ----------pickup_po_movement::Query for CSV----------
+2025-02-04 14:07:16.7436 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:16.7436 Info ----------pickup_po_movement::Query for CSV Done----------
+2025-02-04 14:07:16.7436 Info ---------Collection data pickup_po_movement---------------
+2025-02-04 14:07:17.0927 Info Collect data pickup_po_movement not found
+2025-02-04 14:07:17.0927 Info Converting po_movement_2_20250204140658.csv to csv...
+2025-02-04 14:07:17.0927 Info Convert po_movement_2_20250204140658.csv to csv done
+2025-02-04 14:07:17.0927 Info End Job BV1-PICKUP - pickup_po_movement JobId: 149a81865bc549b48f94488a43bab0c3. Duration 0 seconds
+2025-02-04 14:07:17.0927 Info =====================================================
+2025-02-04 14:07:17.0927 Info task pickup_po_movement Done
+2025-02-04 14:07:17.0927 Info task pickup_po_movement_product
+2025-02-04 14:07:17.0927 Error Logger file C:\args\BV1\Config\NLog_pickup_purchase_order_movement_product.config does not exist.
+2025-02-04 14:07:17.0927 Info Starting Job BV1-PICKUP - pickup_po_movement_product JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_po_movement_product
+2025-02-04 14:07:17.7086 Info ----------pickup_po_movement_product::Query for CSV----------
+2025-02-04 14:07:17.7086 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:17.7086 Info ----------pickup_po_movement_product::Query for CSV Done----------
+2025-02-04 14:07:17.7161 Info ---------Collection data pickup_po_movement_product---------------
+2025-02-04 14:07:18.0307 Info Collect data pickup_po_movement_product not found
+2025-02-04 14:07:18.0307 Info Converting po_movement_product_2_20250204140658.csv to csv...
+2025-02-04 14:07:18.0307 Info Convert po_movement_product_2_20250204140658.csv to csv done
+2025-02-04 14:07:18.0307 Info End Job BV1-PICKUP - pickup_po_movement_product JobId: 149a81865bc549b48f94488a43bab0c3. Duration 0 seconds
+2025-02-04 14:07:18.0307 Info =====================================================
+2025-02-04 14:07:18.0307 Info task pickup_po_movement_product Done
+2025-02-04 14:07:18.0307 Info task pickup_payment
+2025-02-04 14:07:18.0307 Error Logger file C:\args\BV1\Config\NLog_pickup_payment.config does not exist.
+2025-02-04 14:07:18.0307 Info Starting Job BV1-PICKUP - pickup_payment JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_payment
+2025-02-04 14:07:18.6423 Info ----------pickup_payment::Query for CSV----------
+2025-02-04 14:07:18.6423 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:18.6423 Info ----------pickup_payment::Query for CSV Done----------
+2025-02-04 14:07:18.6423 Info ---------Collection data pickup_payment---------------
+2025-02-04 14:07:19.3858 Info Collect data pickup_payment not found
+2025-02-04 14:07:19.3858 Info Converting payment_2_20250204140658.csv to csv...
+2025-02-04 14:07:19.3893 Info Convert payment_2_20250204140658.csv to csv done
+2025-02-04 14:07:19.3893 Info End Job BV1-PICKUP - pickup_payment JobId: 149a81865bc549b48f94488a43bab0c3. Duration 1 seconds
+2025-02-04 14:07:19.3893 Info =====================================================
+2025-02-04 14:07:19.3893 Info task pickup_payment Done
+2025-02-04 14:07:19.3893 Info task pickup_invoice_payment
+2025-02-04 14:07:19.3893 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_payment.config does not exist.
+2025-02-04 14:07:19.3893 Info Starting Job BV1-PICKUP - pickup_invoice_payment JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_invoice_payment
+2025-02-04 14:07:19.9909 Info ----------pickup_invoice_payment::Query for CSV----------
+2025-02-04 14:07:19.9909 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:19.9909 Info ----------pickup_invoice_payment::Query for CSV Done----------
+2025-02-04 14:07:19.9909 Info ---------Collection data pickup_invoice_payment---------------
+2025-02-04 14:07:22.1145 Info Collect data pickup_invoice_payment not found
+2025-02-04 14:07:22.1145 Info Converting invoice_payment_2_20250204140658.csv to csv...
+2025-02-04 14:07:22.1145 Info Convert invoice_payment_2_20250204140658.csv to csv done
+2025-02-04 14:07:22.1230 Info End Job BV1-PICKUP - pickup_invoice_payment JobId: 149a81865bc549b48f94488a43bab0c3. Duration 2 seconds
+2025-02-04 14:07:22.1230 Info =====================================================
+2025-02-04 14:07:22.1230 Info task pickup_invoice_payment Done
+2025-02-04 14:07:22.1230 Info task pickup_invoice_credit_note
+2025-02-04 14:07:22.1230 Error Logger file C:\args\BV1\Config\NLog_pickup_invoice_credit_note.config does not exist.
+2025-02-04 14:07:22.1230 Info Starting Job BV1-PICKUP - pickup_invoice_credit_note JobId: 149a81865bc549b48f94488a43bab0c3 => pickup_invoice_credit_note
+2025-02-04 14:07:22.7302 Info ----------pickup_invoice_credit_note::Query for CSV----------
+2025-02-04 14:07:22.7302 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2025-01-01 00:00:00, Filter Date End:2025-02-04 14:06:58
+2025-02-04 14:07:22.7332 Info ----------pickup_invoice_credit_note::Query for CSV Done----------
+2025-02-04 14:07:22.7332 Info ---------Collection data pickup_invoice_credit_note---------------
+2025-02-04 14:07:23.5176 Info Collect data pickup_invoice_credit_note not found
+2025-02-04 14:07:23.5176 Info Converting invoice_credit_note_2_20250204140658.csv to csv...
+2025-02-04 14:07:23.5176 Info Convert invoice_credit_note_2_20250204140658.csv to csv done
+2025-02-04 14:07:23.5176 Info End Job BV1-PICKUP - pickup_invoice_credit_note JobId: 149a81865bc549b48f94488a43bab0c3. Duration 1 seconds
+2025-02-04 14:07:23.5176 Info =====================================================
+2025-02-04 14:07:23.5176 Info task pickup_invoice_credit_note Done
+2025-02-04 14:07:23.5176 Error Logger file C:\args\BV1\Config\NLog_pickup_transaction.config does not exist.
+2025-02-04 14:07:53.6769 Info Is Upload S3: True
+2025-02-04 14:07:53.6869 Info Call method: UploadCsvToS3Async
+2025-02-04 14:07:53.7101 Info Processing Upload next_gen/bv1/inbound/hms/transaction transaction_9452_20250204140658.zip to S3
+2025-02-04 14:07:55.0752 Info Upload to S3 src-export-misi-qa transaction_9452_20250204140658.zip Success.
+2025-02-04 14:07:55.0782 Info Process Upload transaction_9452_20250204140658.zip to S3 Done
+2025-02-04 14:07:55.0782 Info Processing Upload next_gen/bv1/inbound/hms_backup/transaction transaction_9452_20250204140658.zip to S3
+2025-02-04 14:07:55.2164 Info Upload to S3 src-export-misi-qa transaction_9452_20250204140658.zip Success.
+2025-02-04 14:07:55.2164 Info Process Upload transaction_9452_20250204140658.zip to S3 Done
+2025-02-04 14:07:57.9588 Info delete temp file csv invoice_credit_note_9452_20250204140658.csv
+2025-02-04 14:07:57.9588 Info delete temp file csv invoice_payment_9452_20250204140658.csv
+2025-02-04 14:07:57.9588 Info delete temp file csv payment_9452_20250204140658.csv
+2025-02-04 14:07:57.9588 Info delete temp file csv po_9452_20250204140658.csv
+2025-02-04 14:07:57.9588 Info delete temp file csv po_credit_note_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv po_credit_note_product_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv po_movement_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv po_movement_product_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv po_product_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv so_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv so_invoice_9452_20250204140658.csv
+2025-02-04 14:07:57.9663 Info delete temp file csv so_invoice_product_9452_20250204140658.csv
+2025-02-04 14:07:57.9821 Info delete temp file csv so_movement_9452_20250204140658.csv
+2025-02-04 14:07:57.9821 Info delete temp file csv so_movement_product_9452_20250204140658.csv
+2025-02-04 14:07:57.9821 Info delete temp file csv so_product_9452_20250204140658.csv
+2025-02-04 14:11:01.3234 Info move file transaction_9452_20250204140658.zip to backup
+2025-02-04 14:11:01.3293 Info exec so_9452_20250204140658.csv in 3.0881498 seconds
+2025-02-04 14:11:01.3293 Info exec so_product_9452_20250204140658.csv in 1.0959328 seconds
+2025-02-04 14:11:01.3293 Info exec so_invoice_9452_20250204140658.csv in 1.1480646 seconds
+2025-02-04 14:11:01.3293 Info exec so_invoice_product_9452_20250204140658.csv in 1.2457174 seconds
+2025-02-04 14:11:01.3293 Info exec so_movement_9452_20250204140658.csv in 0.9195948 seconds
+2025-02-04 14:11:01.3293 Info exec so_movement_product_9452_20250204140658.csv in 0.9455817 seconds
+2025-02-04 14:11:01.3293 Info exec po_9452_20250204140658.csv in 1.1681367 seconds
+2025-02-04 14:11:01.3293 Info exec po_product_9452_20250204140658.csv in 1.2979715 seconds
+2025-02-04 14:11:01.3293 Info exec po_credit_note_9452_20250204140658.csv in 0.9544918 seconds
+2025-02-04 14:11:01.3293 Info exec po_credit_note_product_9452_20250204140658.csv in 1.0068277 seconds
+2025-02-04 14:11:01.3293 Info exec po_movement_9452_20250204140658.csv in 0.9571969 seconds
+2025-02-04 14:11:01.3293 Info exec po_movement_product_9452_20250204140658.csv in 0.9284254 seconds
+2025-02-04 14:11:01.3417 Info exec payment_9452_20250204140658.csv in 1.3511274 seconds
+2025-02-04 14:11:01.3417 Info exec invoice_payment_9452_20250204140658.csv in 2.7222209 seconds
+2025-02-04 14:11:01.3417 Info exec invoice_credit_note_9452_20250204140658.csv in 1.391057 seconds
+2025-02-04 14:11:01.3417 Info exec pickup_9452_20250204140658.zip in 242.3916373 seconds

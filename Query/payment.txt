@@ -1,0 +1,58 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+IF EXISTS(
+    SELECT TOP 1 1 FROM Receipt Where (Receipt.ReceiptModDate > @startjob AND (@endjob IS NULL OR Receipt.ReceiptModDate <= @endjob))
+    AND LEFT(Receipt.ReceiptLegalNumber ,1) in ('B', 'C', 'O')
+)
+BEGIN
+    SELECT
+        distinct
+        rtrim(Receipt.ReceiptCode) as receipt_code,
+        FORMAT(Receipt.ReceiptDate,'yyyy-MM-dd') as receipt_date,
+        rtrim(ReceiptType.ReceiptTypeCode) as receipt_type,
+        rtrim(Receipt.ReceiptCollection) as is_payment_collection,
+        rtrim(PaymentForm.PaymentFormCode) as payment_form_code,
+        rtrim(Receipt.ReceiptLegalNumber) as receipt_legal_number,
+        RTRIM(ISNULL(CONVERT(VARCHAR(32), HASHBYTES('MD5', ua.UserAccountcode), 2), '')) AS salesman_code,
+        RTRIM(e.EmployeeFirstName + ' ' + e.EmployeeLastName) AS salesman_name,
+        rtrim(Receipt.ReceiptConfirmationNumber) as confirmation_no,
+        rtrim(Customer.CustomerCode) as customer_code,
+        rtrim(GeoTreeArea_2.GeoTreeAreaCode) AS sales_point_code,  
+        rtrim(GeoTreeArea_3.GeoTreeAreaCode) AS area_code, 
+        rtrim(ISNULL(FORMAT(Receipt.ReceiptDueDate, 'yyyy-MM-dd'), '')) as receipt_due_date,
+        rtrim(Receipt.ReceiptReferenceNumber) as receipt_reference_number,
+        rtrim(Receipt.ReceiptAmountDocCur) as receipt_amount,
+        rtrim(Receipt.ReceiptState) as receipt_status,
+        rtrim(ISNULL(CancellationReason.CancellationReasonDescription, '')) as cancellation_reason,
+        rtrim('') as ayo_receipt_code,
+        CONVERT(VARCHAR,Receipt.ReceiptModDate,	120) as updated_at
+    FROM
+        Receipt
+    INNER JOIN ReceiptType WITH (NOLOCK) ON Receipt.Receipt_ReceiptTypeId = ReceiptType.ReceiptTypeId
+    INNER JOIN PaymentForm WITH (NOLOCK) ON Receipt.Receipt_PaymentFormId = PaymentForm.PaymentFormId
+    INNER JOIN Customer WITH (NOLOCK) ON Receipt.Receipt_CustomerId = Customer.CustomerId
+    INNER JOIN CustomerGeoTreeArea WITH (NOLOCK) ON Customer.CustomerId = CustomerGeoTreeArea.CustomerGeoTreeArea_CustomerId 
+    INNER JOIN GeoTree WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeId = GeoTree.GeoTreeId 
+    INNER JOIN GeoTreeArea WITH (NOLOCK) ON CustomerGeoTreeArea.CustomerGeoTreeArea_GeoTreeAreaId = GeoTreeArea.GeoTreeAreaId 
+    INNER JOIN GeoTreeArea AS GeoTreeArea_1 WITH (NOLOCK) ON GeoTreeArea.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_1.GeoTreeAreaId 
+    INNER JOIN GeoTreeArea AS GeoTreeArea_2 WITH (NOLOCK) ON GeoTreeArea_1.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_2.GeoTreeAreaId 
+    INNER JOIN GeoTreeArea AS GeoTreeArea_3 WITH (NOLOCK) ON GeoTreeArea_2.GeoTreeArea_GeoTreeAreaId = GeoTreeArea_3.GeoTreeAreaId
+    LEFT JOIN  CancellationReason WITH (NOLOCK) ON Receipt.Receipt_CancellationReasonId = CancellationReason.CancellationReasonId
+    LEFT JOIN  Visit v WITH (NOLOCK) on Receipt.Receipt_VisitId = v.VisitId
+    LEFT JOIN  Journey j WITH (NOLOCK) on j.JourneyId = v.Visit_JourneyId
+    LEFT JOIN  Employee e WITH (NOLOCK) on e.EmployeeId = j.Journey_EmployeeId
+    LEFT JOIN  UserAccount ua WITH (NOLOCK) on ua.UserAccountId = e.Employee_UserAccountId
+    WHERE 
+    (Receipt.ReceiptModDate > @startjob AND (@endjob IS NULL OR Receipt.ReceiptModDate <= @endjob))
+    AND LEFT(Receipt.ReceiptLegalNumber ,1) in ('B', 'C', 'O')
+    AND GeoTree.GeoTreeCode ='SALESTREE' 
+    AND RTRIM(Receipt.ReceiptState) IN ('I','O','X')
+END
+ELSE
+BEGIN
+	SELECT '' receipt_code,'' receipt_date,'' receipt_type,'' is_payment_collection,'' payment_form_code,'' receipt_legal_number,'' salesman_code,'' salesman_name,'' confirmation_no,'' customer_code,'' sales_point_code,'' area_code,'' receipt_due_date,'' receipt_reference_number,'' receipt_amount,'' receipt_status,'' cancellation_reason,'' ayo_receipt_code,'' updated_at WHERE 1=0
+END	

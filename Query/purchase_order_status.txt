@@ -1,0 +1,11 @@
+SELECT
+	rtrim(po.PurchaseOrderCode) purchase_order_code,
+	rtrim(cn.CreditNoteCode) credit_note_code,
+	rtrim(cn.CreditNoteLegalNumber) credit_note_legal_number,
+	rtrim(po.PurchaseOrderStatus) status,
+	CONVERT(varchar,po.PurchaseOrderModDate,120) updated_at
+FROM
+	dbo.PurchaseOrder po with (nolock)
+inner join dbo.CreditNote cn with (nolock) on 
+	cn.CreditNote_PurchaseOrderId = po.PurchaseOrderId
+where po.PurchaseOrderModDate  > '$$FILTER_DATE$$'

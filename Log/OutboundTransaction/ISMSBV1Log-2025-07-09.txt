@@ -1,0 +1,38 @@
+2025-07-09 10:52:09.7003 Info -------------------------------------Running parallel job for data transaction aa01d7542b484eb0b1cf6bf4a61f9020-------------------------------------
+2025-07-09 10:52:16.8408 Info task sales_order
+2025-07-09 10:52:24.7941 Info task sales_order Done
+2025-07-09 10:52:24.8020 Info task sales_order_product
+2025-07-09 10:52:29.2425 Info task sales_order_product Done
+2025-07-09 10:52:29.2547 Info task sales_order_invoice
+2025-07-09 10:52:31.8696 Info task sales_order_invoice Done
+2025-07-09 10:52:31.8790 Info task sales_order_invoice_product
+2025-07-09 10:52:34.6300 Info task sales_order_invoice_product Done
+2025-07-09 10:52:34.6300 Info task sales_order_movement
+2025-07-09 10:52:37.1309 Info task sales_order_movement Done
+2025-07-09 10:52:37.1309 Info task sales_order_movement_product
+2025-07-09 10:52:38.3041 Info task sales_order_movement_product Done
+2025-07-09 10:52:38.3041 Info task purchase_order
+2025-07-09 10:52:44.8642 Info task purchase_order Done
+2025-07-09 10:52:44.8642 Info task purchase_order_product
+2025-07-09 10:52:46.4721 Info task purchase_order_product Done
+2025-07-09 10:52:46.4721 Info task purchase_order_credit_note
+2025-07-09 10:52:47.8947 Info task purchase_order_credit_note Done
+2025-07-09 10:52:47.8947 Info task purchase_order_credit_note_product
+2025-07-09 10:52:49.2885 Info task purchase_order_credit_note_product Done
+2025-07-09 10:52:49.2885 Info task purchase_order_movement
+2025-07-09 10:52:50.2895 Info task purchase_order_movement Done
+2025-07-09 10:52:50.2895 Info task purchase_order_movement_product
+2025-07-09 10:52:51.4924 Info task purchase_order_movement_product Done
+2025-07-09 10:52:51.4924 Info task payment
+2025-07-09 10:52:57.4279 Info task payment Done
+2025-07-09 10:52:57.4413 Info task invoice_payment
+2025-07-09 10:54:21.6773 Info task invoice_payment Done
+2025-07-09 10:54:21.6773 Info task invoice_credit_note
+2025-07-09 10:54:30.8859 Info task invoice_credit_note Done
+2025-07-09 10:58:55.1474 Info Is Upload S3: True
+2025-07-09 10:58:55.1474 Info Upload to S3 started
+2025-07-09 10:59:02.4429 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10963_20250709105208.zip Success.
+2025-07-09 10:59:02.4429 Info ✅ Process Upload transaction_10963_20250709105208.zip to S3 Success
+2025-07-09 10:59:02.5961 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_10963_20250709105208.zip Success.
+2025-07-09 10:59:02.5971 Info ✅ Process Upload transaction_10963_20250709105208.zip to S3 Success
+2025-07-09 10:59:02.5971 Info Upload to S3 Completed

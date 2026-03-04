@@ -1,0 +1,15 @@
+2024-11-25 12:49:44.7135 Info Starting Job BV1-TRANSACTION - purchase_order_credit_note JobId: f60a445388e64d5b83171aed4efb0e7d => purchase_order_credit_note
+2024-11-25 12:49:45.4371 Info ----------purchase_order_credit_note::Query for CSV----------
+2024-11-25 12:49:45.4442 Info Query from The database : SMSIndonesia_TEG_BV1 is processing. Filter Date Start:2024-10-26 12:49:45, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:49:45.4442 Info Query from The database : SMSIndonesia_SRW_BV1 is processing. Filter Date Start:2024-10-26 12:49:45, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:49:45.4442 Info Query from The database : SMSIndonesia_SRG_BV1 is processing. Filter Date Start:2024-10-26 12:49:45, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:49:45.4606 Info Query from The database : SMSIndonesia_TEW_BV1 is processing. Filter Date Start:2024-10-26 12:49:45, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:49:45.4606 Info Query from The database : SMSIndonesia_SBW_BV1 is processing. Filter Date Start:2024-10-26 12:49:45, Filter Date End:2024-11-25 12:48:22
+2024-11-25 12:49:45.4606 Info ----------purchase_order_credit_note::Query for CSV Done----------
+2024-11-25 12:49:45.4606 Info ---------Collection data purchase_order_credit_note---------------
+2024-11-25 12:49:45.9048 Info Collect data found purchase_order_credit_note 108
+2024-11-25 12:49:45.9139 Info Converting po_credit_note_9336_20241125124821.csv to csv...
+2024-11-25 12:49:45.9139 Info Convert po_credit_note_9336_20241125124821.csv to csv done
+2024-11-25 12:49:45.9139 Info End Job BV1-TRANSACTION - purchase_order_credit_note JobId: f60a445388e64d5b83171aed4efb0e7d. Duration 1 seconds
+2024-11-25 12:49:45.9284 Info =====================================================
+2024-11-25 12:49:45.9284 Info task purchase_order_credit_note Done

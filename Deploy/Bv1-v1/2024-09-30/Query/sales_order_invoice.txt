@@ -1,0 +1,40 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+select rtrim(i.InvoiceCode) as invoice_code, 
+RTRIM(so.SalesOrderCode) as sales_order_code,
+rtrim(st.SalesTypeCode) as sales_type, 
+RTRIM(i.InvoiceLegalNumber) as invoice_legal_number 
+, RTRIM(c.CustomerCode) as customer_code, 
+FORMAT(i.InvoiceIssueDate,'yyyy-MM-dd') as invoice_issue_date,
+FORMAT(i.InvoiceDueDate,'yyyy-MM-dd') as invoice_due_date
+, RTRIM(pl.PriceListCode) as price_list_code 
+, RTRIM(i.InvoiceNetAmountDocCur) as invoice_net_amount
+, RTRIM(i.InvoiceStatus) as status
+, RTRIM(ISNULL(cr.CancellationReasonDescription,'')) as cancellation_reason,
+CONVERT(VARCHAR,i.InvoiceModDate,120) as updated_at
+from Invoice i  WITH (nolock)
+inner join SalesOrder so WITH (NOLOCK) on i.Invoice_SalesOrderId =so.SalesOrderId 
+inner join SalesType st WITH (NOLOCK) on so.SalesOrder_SalesTypeId =st.SalesTypeId 
+inner join Customer c WITH (NOLOCK) on so.SalesOrder_CustomerId = c.CustomerId 
+inner join PriceList pl WITH (NOLOCK) on i.Invoice_PriceListId  =pl.PriceListId 
+INNER JOIN SalesOrderProduct sop WITH (NOLOCK) ON so.SalesOrderId = sop.SalesOrderProduct_SalesOrderId
+INNER JOIN ProductConversionRule pcr WITH (NOLOCK) ON sop.SalesOrderProduct_ProductConversionRuleId = pcr.ProductConversionRuleId
+INNER JOIN Product p WITH (NOLOCK) ON pcr.ProductConversionRule_ProductId = p.ProductId
+INNER JOIN ProductManufacturer pm WITH (NOLOCK) ON p.Product_ProductManufacturerId = pm.ProductManufacturerId
+left join CancellationReason cr WITH (NOLOCK) on cr.CancellationReasonId =i.Invoice_CancellationReasonId 
+WHERE 
+((RTRIM(so.SalesOrderStatus) ='E' AND RTRIM(i.InvoiceStatus) = 'I') OR
+(RTRIM(so.SalesOrderStatus) ='S' AND RTRIM(i.InvoiceStatus) = 'O') OR
+(RTRIM(so.SalesOrderStatus) ='I' AND RTRIM(i.InvoiceStatus) = 'I') OR
+(RTRIM(so.SalesOrderStatus) ='C') OR
+(RTRIM(so.SalesOrderStatus) ='X' AND RTRIM(i.InvoiceStatus) = 'X'))
+AND (i.InvoiceModDate > @startjob AND (@endjob IS NULL OR i.InvoiceModDate <= @endjob)) 
+AND RTRIM(pm.ProductManufacturerCode) NOT IN ('HMS', 'PMI')--LEFT(i.InvoiceLegalNumber,1) in ('B','C','O')
+order by so.SalesOrderCode  desc;

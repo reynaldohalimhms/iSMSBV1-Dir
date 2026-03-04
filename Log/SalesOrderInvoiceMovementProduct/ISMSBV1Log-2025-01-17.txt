@@ -1,0 +1,10 @@
+2025-01-17 08:41:31.6514 Info Starting Job BV1-TRANSACTION - sales_order_movement_product JobId: 8eca9219eb904de1a2e24adf6316d097 => sales_order_movement_product
+2025-01-17 08:41:32.2654 Info ----------sales_order_movement_product::Query for CSV----------
+2025-01-17 08:41:32.2654 Info Query from The database : SMSIndonesia_SUW_BV1 is processing. Filter Date Start:2025-01-14 09:50:00, Filter Date End:2025-01-17 08:41:19
+2025-01-17 08:41:32.2654 Info ----------sales_order_movement_product::Query for CSV Done----------
+2025-01-17 08:41:32.2654 Info ---------Collection data sales_order_movement_product---------------
+2025-01-17 08:41:32.5839 Info Collect data sales_order_movement_product not found
+2025-01-17 08:41:32.5839 Info Converting so_movement_product_9441_20250117084118.csv to csv...
+2025-01-17 08:41:32.5839 Info Convert so_movement_product_9441_20250117084118.csv to csv done
+2025-01-17 08:41:32.5839 Info End Job BV1-TRANSACTION - sales_order_movement_product JobId: 8eca9219eb904de1a2e24adf6316d097. Duration 0 seconds
+2025-01-17 08:41:32.5839 Info =====================================================

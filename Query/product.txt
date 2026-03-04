@@ -1,0 +1,31 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+IF(YEAR(@endjob) ='1753')
+BEGIN
+	SET @endjob = NULL
+END
+
+SELECT
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(Product.ProductDescription) as product_description,
+	rtrim(ProductFamily.ProductFamilyCode) as product_family_code,
+	rtrim(ProductFamily.ProductFamilyDescription) as product_family_description,
+	rtrim(ProductSubFamily.ProductSubFamilyCode) as product_sub_family_code,
+	rtrim(ProductSubFamily.ProductSubFamilyDescription) as product_sub_family_description,
+	CASE 
+		WHEN product.ProductVisibilityTo IS NULL OR product.ProductVisibilityTo >= GETDATE() THEN 'A'
+		ELSE 'I'
+	END	product_status,
+	CONVERT(VARCHAR,productmoddate,	120) as updated_at
+	
+FROM	Product WITH (NOLOCK)
+INNER JOIN ProductManufacturer WITH (NOLOCK) ON
+	Product.Product_ProductManufacturerId = ProductManufacturer.ProductManufacturerId
+INNER JOIN ProductSubFamily WITH (NOLOCK) ON
+	Product.Product_ProductSubFamilyId = ProductSubFamily.ProductSubFamilyId
+INNER JOIN ProductFamily WITH (NOLOCK) ON
+	Product.Product_ProductFamilyId = ProductFamily.ProductFamilyId
+where ProductManufacturercode = 'SCL' AND ProductSaleable = 1 --and (productmoddate >= @startjob AND (@endjob IS NULL OR productmoddate <= @endjob )) 
+order by
+	ProductCode

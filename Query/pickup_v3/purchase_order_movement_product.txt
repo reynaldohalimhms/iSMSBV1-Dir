@@ -1,0 +1,78 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+DECLARE @startjob_log DATETIME2 
+DECLARE @endjob_log DATETIME2
+
+SET @startjob = DATEADD(HOUR, -3, @startjob);
+SET @endjob = DATEADD(MINUTE, -30, @endjob);
+
+SET @startjob_log = DATEADD(HOUR, -3, @startjob)
+SET @endjob_log = GETDATE()
+
+DROP TABLE IF EXISTS #ChangedDataFilter;
+DROP TABLE IF EXISTS #LogAgg;
+
+------------------------------------------------------------
+-- 1) collect all data base on filter job
+------------------------------------------------------------
+SELECT DISTINCT m.MovementId
+INTO #ChangedDataFilter
+FROM Movement m
+INNER JOIN PurchaseOrder po WITH (NOLOCK) ON m.Movement_PurchaseOrderId = po.PurchaseOrderId
+WHERE m.MovementModDate > @startjob AND m.MovementModDate <= @endjob
+
+------------------------------------------------------------
+-- 2) collect aggrate data log
+------------------------------------------------------------
+SELECT transaction_code, max(last_updated_at) last_updated_at
+INTO #LogAgg
+FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog WITH (NOLOCK)
+WHERE transaction_type IN ('movement', 'movementproduct')  and last_updated_at between @startjob_log and @endjob_log
+GROUP BY
+	transaction_code
+HAVING
+COUNT(DISTINCT transaction_type) >= 2;
+
+------------------------------------------------------------
+-- 3) main query
+------------------------------------------------------------
+WITH Base AS (
+    SELECT
+        rtrim(po.PurchaseOrderCode) 								as purchase_order_code, 
+		rtrim(m.MovementCode) 										as movement_code, 
+		rtrim(MovementEndPoint.MovementEndPointStockStatus) 		as movement_qty_status,
+		rtrim(MovementProduct.MovementProductQuantity) 				as movement_qty,
+		rtrim(Product.ProductCode) 									as product_code, 
+		CONVERT(VARCHAR,MovementProduct.MovementProductModDate,120) as updated_at,
+		po.PurchaseOrderModDate 									as po_updated_at
+    FROM 
+	  MovementProduct WITH (NOLOCK) 
+	  JOIN ProductConversionRule WITH (NOLOCK) ON MovementProduct.MovementProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId 
+	  JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId 
+	  JOIN MovementProductList WITH (NOLOCK) ON MovementProduct.MovementProduct_MovementProductListId = MovementProductList.MovementProductListId 
+	  JOIN MovementEndPoint WITH (NOLOCK) ON MovementProductList.MovementProductListId = MovementEndPoint.MovementEndPoint_MovementProductListId 
+	  JOIN Movement m WITH (NOLOCK) ON MovementEndPoint.MovementEndPointId = m.MovementFrom_MovementEndPointId
+	  JOIN #ChangedDataFilter d On d.MovementId = m.MovementId
+	  JOIN ISMSINTDB_ID.dbo.iSMSBV1_MovementByJob ismlj WITH (NOLOCK) ON ismlj.movement_code = m.MovementCode 
+      JOIN PurchaseOrder po WITH (NOLOCK) ON m.Movement_PurchaseOrderId = po.PurchaseOrderId
+    WHERE 
+    ISNULL(ismlj.plant_code,'') <> ''
+	and isnull(ismlj.movement_type_code,'') <> ''
+    AND(ISNULL(ismlj.sales_order_code,'') = '' 
+    AND ISNULL(ismlj.purchase_order_code,'') <> '')
+    AND (ismlj.updated_at BETWEEN @startjob AND @endjob)
+)
+select 
+b.purchase_order_code,b.movement_code,b.movement_qty_status,b.movement_qty,b.product_code,b.updated_at
+from Base b
+LEFT JOIN #LogAgg ilog on ilog.transaction_code = b.movement_code
+WHERE ilog.transaction_code IS NULL
+OR (NOT EXISTS ( SELECT 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK) WHERE last_updated_at between @startjob_log and @endjob_log 
+and log.transaction_code = b.movement_code AND log.transaction_type IN ('movement', 'movementproduct')	
+)
+OR ilog.last_updated_at < b.po_updated_at)
+OR NOT EXISTS ( SELECT TOP 1 1 FROM ISMSINTDB_ID.dbo.iSMSBV1_PickupDataLog log WITH (NOLOCK) --WHERE last_updated_at between @startjob_log and @endjob_log 
+	WHERE log.transaction_code = b.purchase_order_code AND log.transaction_type IN ('purchaseorder')	
+)
+GROUP BY b.purchase_order_code,b.movement_code,b.movement_qty_status,b.movement_qty,b.product_code,b.updated_at

@@ -1,0 +1,41 @@
+DECLARE @startjob DATETIME = '$$FILTER_DATE_START$$'
+DECLARE @endjob DATETIME = '$$FILTER_DATE_END$$'
+
+SET @startjob = DATEADD(SECOND, -10, @startjob);
+SET @endjob = DATEADD(SECOND, 10, @endjob);
+
+IF EXISTS(
+	SELECT TOP 1 1 FROM CreditNote cn
+	WHERE
+	(cn.CreditNoteModDate > @startjob AND (@endjob IS NULL OR cn.CreditNoteModDate <= @endjob)) 
+	AND LEFT(cn.CreditNoteLegalNumber,1) in ('B', 'C', 'O')
+)
+BEGIN
+	SELECT
+	distinct
+	rtrim(PurchaseOrder.PurchaseOrderCode) as purchase_order_code,
+	rtrim(CreditNote.CreditNoteCode) as credit_note_code,
+	rtrim(Product.ProductCode) as product_code,
+	rtrim(PurchaseOrderProduct.PurchaseOrderProductNetAmountDocCur) as price,
+	rtrim(PurchaseOrderProduct.PurchaseOrderProductQuantity) as quantity,
+	CONVERT(VARCHAR,PurchaseOrderProduct.PurchaseOrderProductModDate,120) as updated_at
+	FROM
+	PurchaseOrder 
+	INNER JOIN PurchaseOrderProduct ON PurchaseOrder.PurchaseOrderId = PurchaseOrderProduct.PurchaseOrderProduct_PurchaseOrderId
+	INNER JOIN ProductConversionRule WITH (NOLOCK) ON PurchaseOrderProduct.PurchaseOrderProduct_ProductConversionRuleId = ProductConversionRule.ProductConversionRuleId
+	INNER JOIN Product WITH (NOLOCK) ON ProductConversionRule.ProductConversionRule_ProductId = Product.ProductId
+	INNER JOIN CreditNote ON CreditNote.CreditNote_PurchaseOrderId = PurchaseOrder.PurchaseOrderId
+	WHERE
+	(
+	(RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'E'	AND RTRIM(CreditNote.CreditNoteStatus) = 'I')	OR
+	(RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'X'	AND RTRIM(CreditNote.CreditNoteStatus) = 'X') OR 
+	RTRIM(PurchaseOrder.PurchaseOrderStatus) = 'C'
+	) 
+	AND (CreditNote.CreditNoteModDate > @startjob AND (@endjob IS NULL OR CreditNote.CreditNoteModDate <= @endjob)) 
+	AND LEFT(CreditNote.CreditNoteLegalNumber,1) in ('B', 'C', 'O')
+	AND (RTRIM(PurchaseOrder.PurchaseOrderReferenceNumber) = 'BV1' or LEFT(PurchaseOrder.PurchaseOrderReferenceNumber,1)='O') 
+END
+ELSE 
+BEGIN
+	select '' purchase_order_code,'' credit_note_code,'' product_code,'' price,'' quantity,'' updated_at where 1=0
+END

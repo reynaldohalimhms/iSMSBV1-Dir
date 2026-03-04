@@ -1,0 +1,76 @@
+2025-08-25 16:16:03.6848 Info -------------------------------------Running parallel job for data transaction c9545c6f5a794bd78c6a07179ff54482-------------------------------------
+2025-08-25 16:16:08.4705 Info 1-task pickup_so
+2025-08-25 16:16:14.4648 Info 1-task pickup_so Done
+2025-08-25 16:16:14.4648 Info 2-task pickup_so_product
+2025-08-25 16:16:20.4839 Info 2-task pickup_so_product Done
+2025-08-25 16:16:20.4958 Info 3-task pickup_so_invoice
+2025-08-25 16:16:21.9421 Info 3-task pickup_so_invoice Done
+2025-08-25 16:16:21.9503 Info 4-task pickup_so_invoice_product
+2025-08-25 16:16:22.9510 Info 4-task pickup_so_invoice_product Done
+2025-08-25 16:16:22.9510 Info 5-task pickup_so_movement
+2025-08-25 16:16:24.0172 Info 5-task pickup_so_movement Done
+2025-08-25 16:16:24.0172 Info 6-task pickup_so_movement_product
+2025-08-25 16:16:25.1396 Info 6-task pickup_so_movement_product Done
+2025-08-25 16:16:25.1396 Info 7-task pickup_po
+2025-08-25 16:16:34.6582 Info 7-task pickup_po Done
+2025-08-25 16:16:34.6582 Info 8-task pickup_po_product
+2025-08-25 16:16:36.0664 Info 8-task pickup_po_product Done
+2025-08-25 16:16:36.0664 Info 9-task pickup_po_credit_note
+2025-08-25 16:16:37.1834 Info 9-task pickup_po_credit_note Done
+2025-08-25 16:16:37.1834 Info 10-task pickup_po_credit_note_product
+2025-08-25 16:16:38.5782 Info 10-task pickup_po_credit_note_product Done
+2025-08-25 16:16:38.5782 Info 11-task pickup_po_movement
+2025-08-25 16:16:39.7360 Info 11-task pickup_po_movement Done
+2025-08-25 16:16:39.7467 Info 12-task pickup_po_movement_product
+2025-08-25 16:16:40.8083 Info 12-task pickup_po_movement_product Done
+2025-08-25 16:16:40.8249 Info 13-task pickup_payment
+2025-08-25 16:16:49.3872 Info 13-task pickup_payment Done
+2025-08-25 16:16:49.3872 Info 14-task pickup_invoice_payment
+2025-08-25 16:16:50.7453 Info 14-task pickup_invoice_payment Done
+2025-08-25 16:16:50.7453 Info 15-task pickup_invoice_credit_note
+2025-08-25 16:16:52.0666 Info 15-task pickup_invoice_credit_note Done
+2025-08-25 16:16:54.7090 Info Is Upload S3: True
+2025-08-25 16:17:02.2657 Info Upload to S3 started
+2025-08-25 16:17:04.2166 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_11212_20250825161603.zip Success.
+2025-08-25 16:17:04.2166 Info ✅ Process Upload transaction_11212_20250825161603.zip to S3 Success
+2025-08-25 16:17:04.3646 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_11212_20250825161603.zip Success.
+2025-08-25 16:17:04.3646 Info ✅ Process Upload transaction_11212_20250825161603.zip to S3 Success
+2025-08-25 16:17:04.3646 Info Upload to S3 Completed
+2025-08-25 16:18:23.8624 Info -------------------------------------Running parallel job for data transaction 26d8b2feda47489f929d89cb5b1d3ba5-------------------------------------
+2025-08-25 16:18:27.5236 Info 1-task pickup_so
+2025-08-25 16:18:33.2542 Info 1-task pickup_so Done
+2025-08-25 16:18:33.2708 Info 2-task pickup_so_product
+2025-08-25 16:18:39.2805 Info 2-task pickup_so_product Done
+2025-08-25 16:18:39.2805 Info 3-task pickup_so_invoice
+2025-08-25 16:18:40.7417 Info 3-task pickup_so_invoice Done
+2025-08-25 16:18:40.7531 Info 4-task pickup_so_invoice_product
+2025-08-25 16:18:41.8245 Info 4-task pickup_so_invoice_product Done
+2025-08-25 16:18:41.8418 Info 5-task pickup_so_movement
+2025-08-25 16:18:42.8766 Info 5-task pickup_so_movement Done
+2025-08-25 16:18:42.8766 Info 6-task pickup_so_movement_product
+2025-08-25 16:18:43.9708 Info 6-task pickup_so_movement_product Done
+2025-08-25 16:18:43.9801 Info 7-task pickup_po
+2025-08-25 16:18:52.9168 Info 7-task pickup_po Done
+2025-08-25 16:18:52.9168 Info 8-task pickup_po_product
+2025-08-25 16:18:54.3155 Info 8-task pickup_po_product Done
+2025-08-25 16:18:54.3155 Info 9-task pickup_po_credit_note
+2025-08-25 16:18:55.7291 Info 9-task pickup_po_credit_note Done
+2025-08-25 16:18:55.7291 Info 10-task pickup_po_credit_note_product
+2025-08-25 16:18:57.0890 Info 10-task pickup_po_credit_note_product Done
+2025-08-25 16:18:57.0890 Info 11-task pickup_po_movement
+2025-08-25 16:18:58.0675 Info 11-task pickup_po_movement Done
+2025-08-25 16:18:58.0737 Info 12-task pickup_po_movement_product
+2025-08-25 16:18:59.2455 Info 12-task pickup_po_movement_product Done
+2025-08-25 16:18:59.2455 Info 13-task pickup_payment
+2025-08-25 16:19:07.6639 Info 13-task pickup_payment Done
+2025-08-25 16:19:07.6720 Info 14-task pickup_invoice_payment
+2025-08-25 16:19:09.0102 Info 14-task pickup_invoice_payment Done
+2025-08-25 16:19:09.0102 Info 15-task pickup_invoice_credit_note
+2025-08-25 16:19:10.4045 Info 15-task pickup_invoice_credit_note Done
+2025-08-25 16:19:12.9220 Info Is Upload S3: True
+2025-08-25 16:19:25.6508 Info Upload to S3 started
+2025-08-25 16:19:26.6806 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_11212_20250825161823.zip Success.
+2025-08-25 16:19:26.6873 Info ✅ Process Upload transaction_11212_20250825161823.zip to S3 Success
+2025-08-25 16:19:26.8419 Info Upload to S3 dev-deep-ayo-src-export-misi transaction_11212_20250825161823.zip Success.
+2025-08-25 16:19:26.8419 Info ✅ Process Upload transaction_11212_20250825161823.zip to S3 Success
+2025-08-25 16:19:26.8419 Info Upload to S3 Completed
